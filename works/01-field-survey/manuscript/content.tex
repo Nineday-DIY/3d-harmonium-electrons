@@ -1,0 +1,109 @@
+\title{三维各向同性谐振阱库仑电子\\研究现状与未决问题}
+\author{Haoran Gu\\\texttt{guhr2023@lzu.edu.cn}}
+\date{2026 年 11 月 18 日}
+\maketitle
+
+\noindent\textbf{调研结论}\quad 弱阱中电子形成什么形状、这个形状允许哪些量子态、哪些态能被一个给定探针激发，是三个实验含义不同的问题。四电子已有跨越多个数量级的静态能量和强关联旋振理论，最缺的证据是同一个内部算符在共振附近各条线上的强度。对六电子，借助天体力学带证明的中心构型分类及其区间数据，可以确认正八面体是三维自由半径问题唯一的经典全局最低构型，相同粒子置换及整体转动视为等价。剩余的量子问题集中在两个宇称各有多少低能本征态，以及全同电子的交换能否把它们分开。
+
+搜索不同学科的术语改变了几处判断。2026 年获 APS 接受的离子工作已经把三阶耦合张量、频率失谐和两能级近似做成了多构型共振判据。量子点的加电子谱也已有准粒子波函数、构型重排和输运抑制的逐粒子数计算。高阶空间关联甚至可以在无相互作用的少费米子中出现。这三类成果为模型内还能解决的问题划出了比“有共振”“有重排”“出现多面体”更清楚的边界。
+
+\textbf{证据范围}\quad 检索截至本报告日期。核心合集追踪两篇指定种子，同时按模型名、观测量和物理机制检索出版社、arXiv 及公开索引。正文区分原文核读与作者摘要，并说明所核范围。开篇的量子问题为待测量的差距。
+
+\section{共同模型和可比的能量尺度}
+同质量、自旋 \(1/2\) 的 \(N\) 个电子处在同一个球形抛物阱中。写 \(C=e^2/(4\pi\varepsilon_{\rm d})\)，物理坐标为 \(\bm r_i\)，振子长为 \(\ell_0=\sqrt{\hbar/(m^*\omega_0)}\)，有效玻尔半径为 \(a_B^*=\hbar^2/(m^* C)\)。以 \(\bm x_i=\bm r_i/\ell_0\)、\(\hbar\omega_0\) 为坐标和能量单位，
+\begin{equation}
+ H_N=\sum_i\left(-\tfrac12\nabla_i^2+\tfrac12 x_i^2\right)
+       +\lambda\sum_{i<j}\frac1{|\bm x_i-\bm x_j|},
+ \qquad \lambda=\frac{\ell_0}{a_B^*}.
+\end{equation}
+大 \(\lambda\) 对应弱束缚、强关联。固定有效原子单位的文献常将阱频写作 \(\omega\)，此时 \(\lambda=\omega^{-1/2}\)，文献能量除以 \(\omega\) 才得到本报告的无量纲能量。三维且裸 \(1/r\)、阱频相同是直接数值比较的条件。文献中也有以谐振子\emph{两体相互作用}定义的 harmonium，还有吸引库仑、有限厚度、屏蔽和固定球面的模型。筛查时按哈密顿量辨认。
+
+质心 \(\bm X=N^{-1}\sum_i\bm x_i\) 精确分离，内部标量半径算符为 \(Q=\sum_i|\bm x_i-\bm X|^2\)。空间反演、总角动量 \(L\) 和总自旋 \(S\) 为好量子数。固定粒子数测量实验室均方半径时还会测到 \(N X^2\) 的质心贡献。跨粒子数的加电子算符则要把两个不同质量的质心波函数都放回同一实验室坐标。这样的区别会直接改变谱线强度。
+
+\section{有多精确，覆盖到哪些态}
+同一精度的总能量，对判断能量排序和预测谱线可能有完全不同的价值。下表的覆盖范围是各文献实际计算的范围。阶数、态和测量算符都是比较对象的一部分。
+
+\begin{longtable}{P{.12\linewidth}P{.44\linewidth}P{.34\linewidth}}
+\toprule 系统 & 已做到的量和范围 & 对新问题的约束\\ \midrule\endhead
+\(N=2\) & 质心分离后为相对径向方程。Taut 的多项式解对应离散阱频。Yao 等在任意耦合构造基态与激发态的形式解并讨论数值实现。\cite{tautTwoElectronsExternal1993,yaoFormallyExactPractically2024} & 可核验探针矩阵元、基组、单位和态跟踪。给定径向波函数仍须计算所选初末态的重叠。\\
+\(N=3\) & 显式关联计算对 \(^{2}P^{-}\)、\(^{4}P^{+}\) 给出 19 个阱频点。原子单位 \(\omega=0.01\) 两能量分别为 0.1819359、0.1829731 \(E_h\)。\cite{cioslowskiThreeelectronHarmoniumAtom2012} & 这一点就可区分早期近似给出的自旋翻转与高精度结果。任意 \(\omega\) 的排序还涉及两端展开、插值或定理。\\
+\(N=4\) & \(^{1}D^{+},\,^{3}P^{+},\,^{5}S^{-}\) 已有静态基准。例如 \(^{5}S^{-}\) 在 \(\omega=0.5\) 时总能量为 6.5871908 \(E_h\)。极弱阱还比较了五个态的振动种类。\cite{cioslowskiBenchmarkCalculationsLowestenergy2014,cioslowskiHarmoniumAtomsWeak2017} & 在目标五重态有基准可校准。去质心后同一扇区的激发谱及逐线 \(Q\) 权重需要另行求解。\\
+\(N=5\) & \(^{4}S,\,^{2}D,\,^{2}P\) 的 19 点覆盖 \(\omega=0.001\)--1000，弱阱共享前两项的趋势已报道。\cite{cioslowskiFiveSixelectronHarmonium2018} & 已发表的三态与作者在同一三角双锥真空中筛出的三个 \(L^\pi=0^-\) 自旋通道不同。比较自旋差须先对齐态。\\
+\(N=6\) & 2016 年在 \(\omega=0.01,0.5,10\) 比较 \(^{1}S^+,{}^{3}P^+,{}^{1}D^+\)。2018 年的六电子部分在 \(\omega=500,1000\) 报告上述偶态。\cite{strasburgerOrderThreeLowestenergy2016,cioslowskiFiveSixelectronHarmonium2018} & 2016 年弱阱的 \(E({}^{3}P^+)-E({}^{1}S^+)\) 最佳变分差约 \(133\,\mu E_h\)，经验外推约 \(70\,\mu E_h\)。两态都有角动量误差。数字所标的是跨自旋偶态差。\\
+\bottomrule
+\end{longtable}
+
+Varga 等的球形量子点计算已含三维 \(N=2\)--8 的部分数据。弱束缚下，有限壳模型与随机变分的差别可影响排序。采用哪套基组，必须由目标量要求的绝对误差决定。\cite{vargaStochasticVariationalApproach2001} 多参考能量和 2024 年长短程组态相互作用结果进一步扩展了能量基准。Scemama 与 Savin 两篇 2024 年工作有数据复用，其中一篇六电子图的图内标签与图注对单态标识还有出入。它们提供方法对照，同批波函数的两次能量后处理只算一次微观证据。\cite{telleria-allikaAufbauPrincipleSinglettriplet2023,scemamaModifiedExpressionHamiltonian2024,scemamaLongRangeConfigurationInteraction2024}
+
+\paragraph{一项容易误读的 2026 年结果}
+Sahni 与 Slamet 在出版正文第 2 页以该态自身的最低能量、径向无节点等特征使用“ground triplet”一词。第 4 页表 1 中，三维三重态的力常数为 \(4.88953\times10^{-4}\)，单态为 \(3.00891\times10^{-4}\)（文中单位）。第 7 页表 2 附近也明确区分了两个解析解的哈密顿量。要用能量差判定自旋排序，须在同一个 \(k\) 比较两条分支。三维无场两体问题有无节点的偶空间基态，而奇相对角动量还含正的离心项。\paper{https://digitalcommons.sacredheart.edu/phys_fac/17/}{Sahni 与 Slamet，圣心大学存档的 Wiley 出版版，表 1--2}
+
+\section{经典构型、费米统计和真实低能态}
+写 \(\bm x_i=\lambda^{1/3}\bm y_i\)，经典势是 \(\lambda^{2/3}U_N(\bm y)\)，其中
+\begin{equation}
+ U_N=\tfrac12\sum_i|\bm y_i|^2+\sum_{i<j}|\bm y_i-\bm y_j|^{-1}.
+\end{equation}
+改变耦合只改变经典长度和总能量尺度。四个电子在强关联极限形成正四面体，局部振动与转动受费米统计约束。不同自旋和宇称的最低态可以落在不同振动带中，四电子的 \(^{1}S^+\) 已提供实例。\cite{cioslowskiStrongcorrelationLimitFour2008,cioslowskiRovibrationalStatesWigner2016,cioslowskiHarmoniumAtomsWeak2017} 六电子正八面体有十二个正形状模。作者于 11 月 17 日另从 152 个起点做过有限搜索并核了模态标签。这些局部量和搜索终点本身给不出全部极小构型。\cite{cioslowskiCoulombCrystalsFew2008}
+
+\paragraph{来自天体力学的精确对应}
+在质心系，\(\partial U_N/\partial\bm y_i=0\) 要求
+\begin{equation}
+ \bm y_i=\sum_{j\ne i}\frac{\bm y_i-\bm y_j}{|\bm y_i-\bm y_j|^3}.
+\end{equation}
+Moczurad 与 Zgliczyński 在规范化中心构型方程中固定质心和尺度。等质量取 1 后，其空间论文式 (3) 正是上式。引力动力学和排斥电子共享的是\emph{归一化后的驻点方程}。两篇带区间认证的分类分别处理空间和平面构型，空间论文第 6 节明确列出 \(N=5\) 四类、\(N=6\) 九类非共面构型，平面及共线解另有覆盖。球面 Thomson 问题预设相同半径，这里所有半径均自由。
+\paper{https://doi.org/10.1007/s10569-020-09993-1}{空间分类，式 (2)--(4)、第 5--6 节}；
+\paper{https://doi.org/10.1007/s10569-019-9920-6}{平面分类及证明输出}
+
+论文按正交变换和相同粒子的置换识别几何类。确认哪个类达到最低势能，须还原相同规范比较总势。归一化驻点满足 \(\sum_i|\bm y_i|^2=\sum_{i<j}1/y_{ij}\)，所以只需一个标量就能比较经典驻点能量。若要研究电子交换，则须进一步区分正旋转、反射和标签交换。空间清单也给出几何对称性，可为这一步提供输入。即便唯一经典极小轨道已经确定，量子波函数在轨道附近的展宽、近简并态的数目、隧穿的符号与速率仍属不同的物理量。
+
+本轮实际逐行比较了作者随文公布的空间认证清单。作者计算采用每个质量 \(1/N\)、总质量 1。其坐标和质量加权惯量记为 \(q_i,I_m\)，还原成本文单位给出 \(y_i=N^{1/3}q_i\)、\(U_N=\tfrac32 N^{5/3}I_m\)（仅在驻点）。下表摘录区间共有的前几位数字，完整端点见《五、六电子经典驻点的能量区间》。箱序号是作者原始文件中的位置号。
+\begin{center}\small
+\begin{tabular}{llll}
+\toprule 粒子数与全数 & 最低类及其 \(U_N\) & 次低类及其 \(U_N\) & 箱序号\\ \midrule
+5，共 9 类 & 三角双锥 \(8.91003135\ldots\) & 方锥 \(8.91829284\ldots\) & 25，26\\
+6，共 18 类 & 正八面体 \(12.63907276\ldots\) & 三角柱 \(12.73221889\ldots\) & 44，59\\ \bottomrule
+\end{tabular}
+\end{center}
+六体共 9 类非共面、8 类严格平面和 1 类共线。任何全局极小都远离碰撞，并属于清单中的驻点。正八面体和三角双锥本身具有镜面对称性，镜像可通过正转动与置换识别。计算机辅助分类归原作者。本文的增量是对应阱模型、复核认证区间、比较全部分支并确认全局最低类。六体前两类实数能量差约 \(0.09314613\)。这个差值没有确定交换势垒的实际值、量子能级间隔或指定邻域外势能的抬升量。正式推导和可复核输入见《五、六电子经典驻点的能量区间》。
+
+\section{从伸缩振动到可见谱线}
+对谐阱和齐次 \(1/r\) 斥力，经典均匀伸缩振动的频率为 \(\sqrt3\,\omega_0\)。这是固定形状附近的经典结果。四面体的量子小振动中，全对称伸缩量子与两个 \(E\) 模的频率相配。2008 和 2016 年的电子工作分别给出强关联局部波函数和质量归一的频率与统计适配。\cite{henningExistenceVanishingBreathing2008,cioslowskiStrongcorrelationLimitFour2008,cioslowskiRovibrationalStatesWigner2016}
+
+可测的是强度分布。取目标扇区的最低态 \(0\)，用振子频率为单位，记 \(\Omega_n=E_n-E_0\)、\(w_n=|\langle n|Q|0\rangle|^2\) 和 \(m_k=\sum_{n>0}\Omega_n^k w_n\)。在完整内部谱和精确本征态条件下，\(m_3/m_1\) 是由 \(\Omega_n w_n\) 加权的频率平方平均。由维里关系，裸库仑时取内部动能 \(T\)、内部谐振势能 \(V\)，有 \(m_3/m_1=3+\langle T\rangle/\langle V\rangle\)。这个平均量高于 3，个别有强度的频率能否低于 \(\sqrt3\) 要看实际谱。McDonald 等的诊断与 Abraham 等的谱矩工作给出这类约束，后者明确了去除质心和多峰情况下的解释。\cite{mcdonaldTheoryQuantumBreathing2013,abrahamQuantumBreathingSystems2014,abrahamQuantumBreathingReview2014}
+
+Marquet 等推导离子链三阶库仑效应，Ding 等用两个离子实现单声子与双声子转换及可调共振双峰。\cite{marquetPhononPhononInteractions2003,dingQuantumParametricOscillator2017} 新检到的 Johnson 与 Ruzic 工作把这一思路推广到线性链和二维射频阱、Penning 阱离子晶体。作者稿 v3 第 II.6、III 节和附录的做法包括计算平衡点和三阶张量、按失谐筛选模三元组、用两能级模型估计转移幅度，并用动力学检查门保真度。APS 接受页标注 2026 年 10 月 26 日。由此，列一个 \(N\) 依赖的近共振模式清单已有明确前驱。对于同自旋电子，标量算符在反对称扇区中的强度、漏到其他态的总权重、以及局部混合如何影响可测响应，才是要与该工作的实际输出对齐的量。
+\paper{https://arxiv.org/html/2510.07590v3}{Johnson 与 Ruzic，v3 正文、图 4 及附录}；
+\paper{https://journals.aps.org/pra/accepted/10.1103/9bcn-q5kg}{APS 接受记录}
+
+\section{随粒子数变化的谱与空间关联}
+\paragraph{加成能、谱权重与电导}
+能量差给出向量子点加一个电子的能量代价。若同时问一条跃迁有多强，就要用 \(N\) 与 \(N+1\) 电子波函数形成的 Dyson 轨道，例如自旋分量 \(D_\sigma(\bm r)=\langle \Psi_N|\hat\psi_\sigma(\bm r)|\Psi_{N+1}\rangle\)。局域接触、指定注入轨道、对空间和自旋求和对应不同的权重。Rontani 与 Molinari 已用少电子对角化计算量子点的准粒子波函数，展示关联如何改变注入图样及强度。Cavaliere 等计算圆形薄盘 \(N\le7\) 的投影 Hartree--Fock 态和速率方程，图 6--7 逐项比较 \(4\leftrightarrow5\)、\(5\leftrightarrow6\)、\(6\leftrightarrow7\)。中心位置的占据、角动量差和自旋纹理均会造成额外输运抑制。因此，从两个经典多面体的相似度直接推出闭合三维阱中的谱权重，需要额外的微观论证。
+\paper{https://doi.org/10.1103/PhysRevB.71.233106}{Rontani 与 Molinari，PRB 71, 233106}；
+\paper{https://arxiv.org/abs/0911.2200}{Cavaliere 等，第 2.4、3.2.1 节}
+
+\paragraph{空间图样要与无相互作用对照}
+Holten 等用二维谐振阱和动量空间逐原子测量，在无相互作用少费米子中观测到高阶关联图样。Gajda 等也比较过三维无相互作用阱与库仑晶体。Fremling 与 Slingerland 展示，按参考模板对快照配准可能在构型密度中形成依赖模板的图样。三篇的统计量、模型和判读不同。三维电子模型中，一个更可比较的量是旋转、置换不变的粒间距离分布，配上同 \(N,S,L,\pi\) 的零耦合基准及有限耦合涨落。若要从单一构型推广到其他粒子数，先得说明哪一项变化超出了已知高阶费米关联。
+\paper{https://doi.org/10.1103/PhysRevLett.126.020401}{Holten 等，图 1--3}；
+\paper{https://arxiv.org/abs/2009.04840}{Gajda 等，三维阱一节}；
+\paper{https://doi.org/10.1038/s41598-020-60556-8}{Fremling 与 Slingerland}
+
+Shaju 等在移动量子点经过 Y 形结时分流至多五个电子，测高阶累积量，讨论几个粒子即可出现的库仑液体特征。实验的屏蔽环境、运动势阱和分流统计有明确作用。它提供了一个对少体结果具有跨领域意义的实例，也提示须先确定实验实际测量的统计量，才能与静态三维阱相连。
+\paper{https://doi.org/10.1038/s41586-025-09139-z}{Shaju 等，Nature，2025}；
+\paper{https://arxiv.org/abs/2408.14458v2}{作者稿 v2}
+
+\section{波函数、短程条件与近期方法}
+双电子的强关联自然轨道以及按角动量汇总的占据已经有解析工作。Cioslowski 的分波论文分别处理了固定耦合的大角动量尾部和弱束缚极限，表 1--2 展示渐近估计在不同角动量的精度差别。另一篇工作给出了二、三电子指定态的一体约化密度矩阵渐近。多电子自由转动分子的单电子密度也已有旋转投影理论，在固定 \(L,m\) 的纯态中取向依赖可以保留。因而，把两个已算粒子数的轨道占据重新拟合为一条曲线，还需要指出哪一项超出这些公式。
+\paper{https://doi.org/10.1007/s00214-015-1705-8}{Cioslowski，双电子分波与表 1--2}；
+\paper{https://pubmed.ncbi.nlm.nih.gov/25796228/}{Cioslowski，JCP 142, 114104，作者摘要}。\cite{cioslowskiOneelectronDensitiesFreely2017}
+
+Hofmann、Barth 与 Zwerger 用短程算符展开联结二、三维电子气的高动量分布、静态结构因子和共点对密度。那是短距离决定的静态尾。Hou 等在双电子 Hooke 原子中计算固定密度绝热连接的交换关联空穴，专门比较有限基组中尖点丢失对局域量和能量的影响。2026 年 Scemama 与 Savin 的绝热基组修正处理能量误差，其全极化极限须回到同自旋展开。基态能量显著改善时，一个弱跃迁的矩阵元仍可能没有分辨力。\cite{scemamaCorrectingBasisSet2026}
+\paper{https://doi.org/10.1103/PhysRevB.87.235125}{Hofmann 等，第 III--IV 节}；
+\paper{https://doi.org/10.1063/5.0173370}{Hou 等，JCP 160, 014103}
+
+双电子能量的极限精度本身也是成熟方向。Woods 等在作者稿 v2 用 harmonium 考察破缺对称的自相互作用修正如何恢复经典极限能量。Panas 的 v2 用两电子 harmonium 检验静态相关能的单模表示，正文对标量能量压缩和动力学多极点作了区分。这两项均不提供多电子逐线矩阵元。原始波函数和目标算符是把方法用于谱学的必要输入。\cite{woodsExactnessSymmetryBrokenSelfInteraction2026,panasStationarityOneModeConstraint2026}
+
+\section{值得进一步核实的问题}
+调查留下了三种物理上不同、而且可以操作的缺口。第一，少体强关联能否让一个在经典伸缩频率以下的内部激发获得可分辨强度，同时整体谱矩维持在经典值之上。第二，能否把已经穷举的空间几何和局部统计结构转化为严格的量子低窗态数，并找出交换对它的影响。第三，对于同一物理阱，能否从给定的初末态和加电子算符预言指定谱线的强度，而在另一个粒子数上作出可失败的预测。它们分别需要频率与权重、谱计数与宇称、跨粒子数波函数重叠三类证据。
+
+Ying 等在受限费米气体中用可解约化模型研究多体谱，在量子 Rabi 模型中用有效理论和数值提取标度与失效边界。近期的非对称极化子工作还展示了波函数试探形式如何通过具体观测量检验。这些方法可以分别用于检查局部自由度、有限耦合修正和探针矩阵元。三维排斥电子的守恒量和哈密顿量已足够定义上述三个问题。\cite{yingExactSolutionTrapped2008,liuUniversalScalingCritical2017,yingQuantumFisherInformation2024}
+\paper{https://doi.org/10.1103/nc6b-691t}{Qiao、Chen 与 Ying，PRA 114, 022457，2026}

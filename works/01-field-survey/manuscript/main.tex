@@ -1,0 +1,21 @@
+% !TEX program = xelatex
+% !TeX TXS-program:bibliography = txs:///biber
+% !TeX TXS-program:quick = txs:///compile | txs:///bibliography | txs:///compile | txs:///compile | txs:///view
+\documentclass[UTF8,fontset=fandol,a4paper,11pt]{ctexart}
+\setmainfont{FreeSerif}[Extension=.otf,UprightFont=*,BoldFont=FreeSerifBold,ItalicFont=FreeSerifItalic,BoldItalicFont=FreeSerifBoldItalic]
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,bm,booktabs,array,longtable,tabularx,enumitem}
+\usepackage[backend=biber,style=numeric,sorting=none,giveninits=true,maxbibnames=20]{biblatex}
+\addbibresource{references.bib}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!40!black,citecolor=blue!40!black,urlcolor=blue!40!black,bookmarksnumbered=true]{hyperref}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+\setlist{leftmargin=2em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[2]
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\paper}[2]{\href{#1}{#2}}
+\begin{document}
+\input{content.tex}
+\printbibliography[heading=bibintoc,title={参考文献}]
+\end{document}

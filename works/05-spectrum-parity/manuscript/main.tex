@@ -1,0 +1,102 @@
+% !TEX program = xelatex
+% !TeX TXS-program:bibliography = txs:///biber
+% !TeX TXS-program:quick = txs:///compile | txs:///bibliography | txs:///compile | txs:///compile | txs:///view
+\documentclass[UTF8,fontset=fandol,a4paper,11pt]{ctexart}
+\setmainfont{FreeSerif}[Extension=.otf,UprightFont=*,BoldFont=FreeSerifBold,ItalicFont=FreeSerifItalic,BoldItalicFont=FreeSerifBoldItalic]
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,bm,booktabs,tabularx,longtable,array,enumitem,xcolor}
+\usepackage[backend=biber,style=numeric,sorting=none,giveninits=true,maxbibnames=20]{biblatex}
+\addbibresource{references.bib}
+\definecolor{ink}{HTML}{183D4A}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark,fancyhdr}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small 三维 harmonium：内部谱与宇称}\fancyhead[R]{\small 专题文献报告}\fancyfoot[C]{\thepage}
+\setlength{\parskip}{4pt}\setlength{\emergencystretch}{3em}
+\setlist{nosep,leftmargin=2em}\allowdisplaybreaks[2]
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\state}[3]{{}^{#1}#2^{#3}}
+\title{\color{ink}三维谐振束缚库仑电子：\\四电子内部谱与六电子宇称通道\\[6pt]\large 既有结果和近期进展}
+\author{Haoran Gu\\\texttt{guhr2023@lzu.edu.cn}}
+\date{检索截至 2026 年 11 月 11 日（Asia/Shanghai）}
+\begin{document}\maketitle
+\begin{abstract}
+本文围绕共同各向同性谐阱中的三维排斥库仑电子，核对四电子 $\state{5}{S}{-}$ 内部响应与六电子 $\state{1}{S}{\pm}$ 通道所依赖的文献。四电子已有广泛频率下的总能基准及弱阱旋振分析；2024 年长短程分离计算也包含标作 $\state{5}{S}{}$ 的态，但这些结果与严格内部单极响应谱具有不同的证据层级。六电子的高精度弱阱比较涉及三个偶宇称态；局部八面体真空允许两个单态宇称通道，并不直接决定真实能级及排序。2026 年有限基组修正展示了同模型其他四电子态的计算，尚未直接验证所关注的全极化通道。全文区分文献数据、由对称性作出的识别以及作者的局部计算，并注明原文版本和已核范围。
+\end{abstract}
+\tableofcontents
+\section{对象、约定与证据范围}
+本文使用原子单位。目标体系的哈密顿量及内部单极算符为
+\begin{equation}
+ H=\sum_{i=1}^N\left(-\frac12\nabla_i^2+\frac12\omega^2 r_i^2\right)+\sum_{i<j}\frac1{|\mathbf r_i-\mathbf r_j|},\quad
+ \mathbf X=\frac1N\sum_i\mathbf r_i,\quad Q=\sum_i|\mathbf r_i-\mathbf X|^2 .
+\end{equation}
+相同频率的共同谐势使质心与内部运动分离；$Q$ 是平移不变的自旋无关、偶宇称旋转标量。此处 $L$ 是总轨道角动量，$S$ 是总自旋，宇称 $\pi$ 独立标明。A 指 $N=4$、$S=2$、$L^\pi=0^-$、质心基态的内部 $Q$ 响应；B 关注 $N=6$、$S=L=0$ 的两种宇称。$Q$ 保持 $S,L,\pi$，所以不同自旋或宇称的能量差本身不构成所定义的 $Q$ 线性响应。
+
+研究范围和证据类型需要同时限定。静态总能、某一近似的能量误差、旋振渐近式、局部对称性允许以及具有矩阵元的真实谱，分别回答不同问题。尤其，所引用的总能一般包含质心基态能量，原文若没有明确标注质心量子数，不以能量表自动证明其处理方式。局部费米统计允许也只给出运动学存在性，不给实际谱序。
+
+2020 年至检索日的公开检索使用 harmonium、Hooke atom、harmonically confined electrons、harmonic trap 和 quantum dot 等别名，并按维度、相互作用、电子数、态标签与观测量筛选；早期文献作为指定问题的直接前驱。各原文阅读只覆盖正文中明确标出的章节和图表。公开检索的展示结果并非数据库穷尽；摘要、标题或一般方法声明不能单独证明特定目标态已计算。 2026 年 11 月 11 日的 Web of Science Core Collection 题名查询 \texttt{TI=(harmonium OR "Hooke* atom*") AND PY=(2020-2026)} 返回 30 条，本轮读取全部题名与 UT，只有部分条目进一步核摘要或原文；标题筛查不等同于完整原文审查。A、B 两组 Web of Science 定向检索分别返回 28、26 条，机制补检返回 11 条；三组均读取全部题名与 UT，部分进一步核摘要或原文。本轮机制补检未新增直接目标态谱。另对四篇既有核心论文采用 OpenAlex 前向引文索引作不限起年的补检，并对四篇近期论文再作一轮有界补检；这些索引结果不视为施引全集。
+
+\section{四电子：基准总能、弱阱旋振与内部响应}
+\subsection{有限频率上的 \texorpdfstring{$\state{5}{S}{-}$}{奇宇称五重 S 态} 总能}
+Cioslowski、Strasburger 和 Matito 的 2014 年基准对三维四电子的最低 $\state{1}{D}{+}$、$\state{3}{P}{+}$ 与 $\state{5}{S}{-}$ 态采用显含相关的 Gaussian lobe 波函数。原文第 II 节式(10)--(11)结合费米反对称与空间投影；对五重态使用 $O_h$ 的 $A_{1u}$ 投影，保留奇宇称。该离散群投影不等同于显式完整球对称角动量投影，原文并未在本次所核部分明确质心量子数。\cite{cioslowskiBenchmarkCalculationsLowestenergy2014}
+
+其表 IX 对 $\state{5}{S}{-}$ 列出 19 个频率，范围 $\omega=0.001$ 至 $1000$。例如 $\omega=0.5$ 的总能为 $6.5871908\,E_h$，$\omega=0.001$ 为 $0.0617312\,E_h$。作者还利用离散数值与强、弱耦合渐近构造插值。作者给出能量精度估计；其参数适用范围与严格误差界须区分。此基准给出目标量子数相关的静态能量，不直接给 $Q$ 的跃迁强度。
+
+Amovilli 与 March 2011 年已对共同谐阱中的四电子裸库仑体系采用量子蒙特卡洛，比较作者标记的 $^{3}P_g$ 与 $^{5}S_u$ 态并讨论弱阱四面体局域化；这些静态总能和能量分量不等同于内部 $Q$ 激发权重。本报告补读了有关方法与结果。\cite{amovilliHookeanAtomFour2011}
+Akbari 等 2012 年的解析部分取外阱 $k=0$，采用粒子对二次势，对 $S=2$ 五重态构造一、二阶约化密度矩阵；在另一部分，作者利用既有四电子库仑量子蒙特卡洛数据、位力关系及强关联渐近式，对弱阱静态能量分量作经验拟合。两部分采用不同相互作用；这些结果不提供目标内部 $Q$ 谱。\cite{akbariFourElectronsInteracting2012}
+\subsection{弱阱结果：旋转和振动的区分}
+2017 年四电子弱关联至强关联研究进一步比较五个态，并将数值推进到更弱阱。其表 I 对 $\state{5}{S}{-}$ 在 $\omega=10^{-4}$ 给 $E=0.0127205\,E_h$，并重新计算 $\omega=0.001$ 的能量；表 II、IV 又列 $\state{1}{S}{+}$、$\state{1}{G}{+}$ 数据。数值表是若干具体频率点，不能直接替代整个内部激发谱。\cite{cioslowskiHarmoniumAtomsWeak2017}
+
+作者将弱阱行为与局域维格纳分子的旋振描述相联系，并在同阶分析中保留非谐贡献和 Watson 项。必须注意，其比较的五态并非全属于同一振动真空：$\state{1}{S}{+}$ 对应振动激发 $\nu=1$。因此不同态之间的能差不能一概解释成同一真空上的纯转动分裂。2016 年的一般旋振框架及三、四电子例子提供统计适配和谱结构的前驱，而其一般形式不等于六电子许可表。\cite{cioslowskiRovibrationalStatesWigner2016}
+
+经典四电子平衡构型和局部模式已经研究：2008 年论文给出四面体的呼吸、挤压与形变模式，并在其边长变量中列出相应力常数。\cite{cioslowskiStrongcorrelationLimitFour2008} 作者的质量归一 Hessian 计算给出呼吸与二重形变模频率比 $2{:}1$；这属于局部谐模式信息，不能直接对边长坐标中的力常数开方而忽略质量矩阵。 该文给出强关联极限的波函数与密度；谐频率本身不能确定简并激发壳中的非谐混合或响应强度，本次所核范围未定位该壳的有效哈密顿量。
+
+\subsection{从能级到内部单极谱}
+对固定对称性与质心基态，内部线性谱所需信息不仅有本征能量，还包括 $|\langle n|Q|0\rangle|^2$；零矩阵元的态不出现在该探针的谱中。经典频率或局部谐激发壳不单独确定有限参数下真实峰位、混合或强度。上述 2014 和 2017 年文献本次所核的能量表、旋振讨论和相关章节未给出 A 指定的严格内部 $Q$ 谱；这一判断限定于所核范围。
+
+\section{六电子：低态次序与两种单态宇称}
+\subsection{2016 年弱阱三态比较}
+Strasburger 对六电子弱阱采用显含相关 Gaussian lobe 波函数，比较 $\state{1}{S}{+}$、$\state{3}{P}{+}$、$\state{1}{D}{+}$。\cite{strasburgerOrderThreeLowestenergy2016} 这三个均为偶宇称，比较范围不覆盖 $\state{1}{S}{-}$，也不是全自旋、全宇称的穷尽搜索。文中结合变分结果与基于 $L^2$ 污染的经验外推，讨论精细能差；外推不构成严格误差界。
+
+在 $\omega=0.01$，表 I 给出的外推值分别约为 $0.66399(2)$、$0.66406(1)$ 和 $0.66469(1)\,E_h$，前两者中心值相差 $70\,\mu E_h$。最佳变分数据给相应 $P-S$ 差 $133\,\mu E_h$。外推改变量与比较的细小能差同量级，不能把两套估计的同一排序直接升级为严格证明。作者对 singlet 排序的讨论应放在其弱阱、三态比较语境中理解；其他频率处表中排序不同，不能推广为全频率的全扇区基态结论。\cite{strasburgerOrderThreeLowestenergy2016}
+
+2018 年五、六电子高精度工作对六电子给出 $\state{3}{P}{+}$、$\state{1}{D}{+}$ 和 $\state{1}{S}{+}$ 的能量及一体性质，计算仅覆盖 $\omega=500,1000$ 两个强阱点，不延伸 2016 年的 $\omega=0.01$ 弱阱比较。\cite{cioslowskiFiveSixelectronHarmonium2018} 它们与奇宇称单态能隙、两个宇称通道是否同时处于真实低能窗，是不同的命题。
+
+\subsection{局部允许与真实谱}
+作者针对经典八面体构型的最低局部振动真空，使用置换对称和自旋表象的统计投影，得到 $S=0,L=0$ 的正、负宇称通道各有一个允许态。这个结论来自作者的局部计算。允许态是局部表示空间中的非零通道，并不证明真实全电子态在相同低能窗、能级近简并，或某一宇称成为基态。不同宇称之间的能量差也不由偶宇称 $Q$ 直接连接。
+
+\section{近期多参考计算与方法进展}
+\subsection{2023 年同模型静态多参考应用与基准比较}
+Telleria-Allika 等对三维球形 Hooke 原子的多个偶数电子体系比较单重态与三重态。其相互作用写作 $e^{-\lambda_{ee}r}/r$：$\lambda_{ee}$ 是 Yukawa 屏蔽参数，取零时保留裸 $1/r$，并非关闭相互作用；裸库仑算例取 $\omega^2=0.25$，即 $\omega=0.5$。这不是弱阱渐近极限。作者用 CASSCF 和多参考二阶微扰计算静态能量，并与既有显含相关基准比较；其中 MRMP2 修正不是变分近似。\cite{telleria-allikaAufbauPrincipleSinglettriplet2023}
+
+正式版表 3 的四电子 MRMP2(4,13) 单重、三重态能量分别为 $6.390085$ 和 $6.352024\,E_h$；表 4 的六电子 MRMP2(6,13) 分别为 $12.082804$ 和 $12.046141\,E_h$。表 4 标题误写“四电子”，但第 3.3 节及 CAS(6,$N_{\rm orb}$) 表明该表讨论六电子。本次所核这些结果以自旋多重度标态，未见对应计算态的 $L^\pi$ 或质心量子数诊断；不能以引用基准的态标签代替这一诊断。它们不是 A 的五重态内部 $Q$ 谱，也不是 B 的两个单态宇称之差，更不构成全自旋、全宇称基态证明。本报告核读该文的四、六电子结果。
+
+
+\subsection{长短程分离与四、六电子态}
+Scemama 和 Savin 2024 年采用光滑长程模型 $\operatorname{erf}(\mu r)/r$，再依据短程波函数行为修正能量。其物理库仑极限是 $\mu\to\infty$；该极限与 $\omega\to0$ 的弱阱强关联极限是不同的。\cite{scemamaModifiedExpressionHamiltonian2024,scemamaLongRangeConfigurationInteraction2024}
+
+Modified 正式版第 3.1 节使用 $\omega=0.5$，第 3.3.3 节和图 5 给四电子 $\state{3}{P}{}$、$\state{1}{D}{}$、$\state{1}{S}{}$、$\state{5}{S}{}$ 的能量误差。作者称五重态以 $sp^3$ 组态为主；由该组态识别奇宇称，但原文此处未显式标注 $\pi$。表 2 的 $\mu=\infty$ 五重态有限基组外推 FCI 总能为 $6.58730\,E_h$，对照 2014 年文献参考值 $6.58719\,E_h$。这构成与 A 对应五重态的能量方法重叠；奇宇称是上述组态识别，质心处理尚未核清。图中误差以该大基组 $E(\infty)$ 为参照，文献最佳值与基组 FCI 的差别另以水平线表示。图 9 的 $\state{3}{P}{}\to\state{5}{S}{}$ 能差跨自旋，不能当作 $Q$ 响应。
+
+六电子方面，Modified 正式版第 4929 页表 2 与第 4931 页图 7 明确列 $\state{3}{P}{}$ 和 $\state{1}{D}{}$，没有提供 B 的奇宇称单态；LongRange 声明复用前作数据，其图内也标 $\state{1}{D}{}$。LongRange 正式版第 2.3 节明确复用前文数据，采用 CIPSI 处理多电子体系，故不能作为独立数值复验。其二阶渐近表达的下界性质限定在接近物理相互作用的适用区域，文中提示小 $\mu$ 可能失效；这些算例没有给出同参数下两个单态宇称的比较。正式版图 3（第 6320 页）图内四电子标 $\state{5}{S}{}$、图注印 $\state{4}{S}{}$；图 5（第 6321 页）图内六电子标 $\state{1}{D}{}$、图注印 $\state{1}{S}{}$。同样冲突也见于已核预印本 v1；引用这些图时须区分图内标签与图注。\cite{scemamaLongRangeConfigurationInteraction2024}
+
+另一篇工作考察三维有限深高斯阱中 $N=4,6$ 的单重与三重态：其 Yukawa 屏蔽参数取零，保留裸库仑排斥；作者比较深阱外推与相同曲率 Hooke 模型。有限深高斯外势不同于共同谐势，所给静态能量对照不是 A 的内部 $Q$ 谱或 B 的两种单态宇称差。\cite{telleria-allikaFewElectronSystems2023}
+\subsection{2026 年基组误差修正}
+Scemama 与 Savin 2026 年论文提出绝热连接基组误差修正：有限基组波函数用于计算物理哈密顿量期望，再以同点对密度和局部尺度参数构造短程修正。正式版第 IV.1、IV.7 节及图 7--8 的 harmonium 算例为 $N=2$ 和 $N=4$、$\omega=0.5$；四电子展示 $\state{3}{P}{}$、$\state{1}{D}{}$ 与 $\state{1}{S}{}$，未展示 $\state{5}{S}{}$ 或 $N=6$。正式版第 V.2 节与预印本 v2 的对应论述一致：作者说明所展示的大 $\mu$ 领先阶修正没有处理同自旋关联，假设哈密顿量期望承担该部分并承认不精确；这不是底层 CI 不含同自旋关联的断言，也不意味着整套方法在五重态失效。作者的独立补充材料还列出三电子 $\state{2}{P}{}$ 数据；所核表 S2--S6 及 S17--S20 的四电子结果仍为 $\state{3}{P}{}$、$\state{1}{D}{}$ 和 $\state{1}{S}{}$，未见五重态或六电子目标算例。该工作因而是方法进展，而非对 A 全极化通道或 B 两种宇称差的直接数值验证。\cite{scemamaCorrectingBasisSet2026}
+
+\subsection{有限温近邻}
+Dornheim 和 Yan 2022 年使用直接路径积分 Monte Carlo 研究二维和三维谐阱，原文第 2.1 节与图 4 涉及三维 $N=4,6$ 自旋极化电子的有限温转动惯量及结构。\cite{dornheimAbnormalQuantumMoment2022} 这些量包含热态贡献，不等同于固定 $\state{5}{S}{-}$ 内部 $Q$ 的离散谱，也不是六电子两个自旋单态宇称的比较。
+
+\section{主要命题与证据}
+\begin{longtable}{P{0.24\textwidth}P{0.67\textwidth}}
+\toprule 研究命题 & 已核证据与适用范围\\\midrule\endhead
+A：四电子目标扇区 & 2014 年已有作者标记为 $\state{5}{S}{-}$ 的一系列静态总能；2024 年在 $\omega=0.5$ 给标作 $\state{5}{S}{}$ 的计算。后者奇宇称为本文对主组态的识别，质心标记未核。\\
+A：内部共振与强度 & 谐频率与旋振渐近已有前驱；所核能量和旋振结果不直接给固定扇区的内部 $Q$ 峰强和真实谱投影。\\
+B：局部两宇称允许 & 作者对八面体最低局部真空统计投影给两个非零通道；它是条件性局部结论，不是已计算真实低谱。\\
+B：微观低态比较 & 2016 年结果比较三个偶宇称态，外推与变分数值反映细小能差的敏感性；所检证据未建立 $\state{1}{S}{-}$ 与 $\state{1}{S}{+}$ 的真实能隙。\\
+近期数值方法 & 2024 年两文数据相关，不能当独立复验；2026 年修正的展示态不包括目标五重态及六电子，不能由一般适用性代替目标态算例。\\\bottomrule
+\end{longtable}
+
+这些结果分别限定了可直接复用的信息：已有的静态总能、弱阱渐近与其他体系的耦合前驱均有具体出处；内部响应矩阵元和六电子奇宇称单态的真实谱则不能从上述证据直接读出。有限检索和局部核读的缺口不构成对未检文献的否定。
+\printbibliography[heading=bibintoc,title={参考文献}]
+\end{document}
+
+

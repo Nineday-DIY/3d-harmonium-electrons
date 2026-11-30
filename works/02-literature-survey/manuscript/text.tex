@@ -1,0 +1,452 @@
+% !TEX root = report.tex
+\section{同一个相互作用模型的两条研究传统}
+
+将原子中的核吸引替换成谐振束缚，并保留电子间的库仑排斥，会得到一类既有可解结构、又保留关联困难的多体模型。在量子化学语境中，它常称为 Hooke 原子、Hooke's atom、hookium 或 harmonium；在凝聚态语境中，近似抛物约束的人工原子及量子点往往使用同一类 Hamiltonian。名称不能单独确定模型：一些被称作 harmonium 的可解模型采用粒子间的谐振相互作用，另一些量子点论文包含硬壁、杂质、屏蔽或自旋轨道耦合。本文只在明确模型之后比较它们。
+
+Kestner与Sinanoğlu的1962年原文将核吸引替换为共同球谐振势，保留电子间的$1/r_{12}$排斥，先分离质心，再通过径向数值积分与匹配取得双电子基态参照，并比较Hartree--Fock型轨道与显式关联因子。\cite{kestnerStudyElectronCorrelation1962} 题名中的“可解”在这里不能理解为任意阱强度都有有限多项式解。此后，一条线索围绕特殊解析态、自然轨道及密度泛函约束发展；另一条围绕半导体量子点的离散谱、加成能、自旋填充和外磁场发展。Taut在1993、1994年分别系统构造三维振子及二维磁场问题的特殊解析态；二维量子点的系统面貌可由Reimann与Manninen的综述追踪。\cite{tautTwoElectronsExternal1993,tautTwoElectronsHomogeneous1994,reimannElectronicStructureQuantum2002} 后续文献还记载了Santos1968的早期解析线索，但本次没有取得其原文，因而不据上述年代顺序裁定特殊解的首次发现。\cite{karwowskiBiconfluentHeunEquation2014}
+
+这两条传统不能简单地按“解析的三维”与“数值的二维”划分。二维少电子谱也存在特殊解析点；三维既有三至六电子的高精度基准，也有八、十电子壳层与更大粒子数热结构的近似研究。共同的问题是：在泡利约束下，电子如何从振子壳层支配的状态逐渐形成强关联结构；自旋与角动量的谱如何重排；哪些观测能看到关联；不同计算方法如何互相校准。
+
+\begin{table}[htbp]
+\centering\small
+\caption{代表性发展线索。年代不用于裁定优先权；具体来源与条件见后文。}
+\begin{tabularx}{\textwidth}{@{}P{20mm}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}\toprule
+阶段 & 二维量子点方向 & 三维 harmonium 及共同方法方向\\\midrule
+1960年代至1990年代 & 双电子磁场谱、壳层填充、复合费米子与自旋密度响应 & 双电子关联模型、特殊解析解；由精确密度检验交换关联势\\
+1990年代末至2000年代 & 系统扩散蒙特卡洛及勘误、局域化与热有序；边缘重构、旋转电子分子和涡旋 & 一般阱频率的双电子基态；多电子强关联、显式关联基组及转动--振动描述\\
+2010年代 & 低激发谱、耦合簇与蒙特卡洛互校、严格关联电子泛函 & 三至六电子精细基准；Heun表示、一阶矩阵泛函、大粒子数及有限温近似\\
+2020年代 & 神经波函数的静态与动态计算、参数共享和有限温新算法 & 八/十电子壳层；二维/三维热性质对照、解析表示与半经典泛函约束\\\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{阅读线索与证据范围}
+
+第2--3节建立共同模型及双电子基准，第4--6节解释零场二维、高场二维和三维的不同低能结构，第7--9节连接响应、热性质及计算方法，第10节比较维数与极限。下表先给出主要成果之间的关系；它是后文的导航，所列数值均沿用原文的单位和状态集合。
+
+本文区分文献结果、精确变换和条件性的综合比较。作者的大规模数值没有在本次独立重算；基础公式及新增归一化、极限说明经独立检查。原文定位按实际阅读的出版版或作者稿登记，在线全文与本地全文采用同一证据标准；只读摘要的内容在相应处说明。检索范围和尚未解决的问题集中在末节。
+
+\begingroup\small
+\begin{longtable}{@{}P{23mm}P{54mm}P{67mm}@{}}
+\caption{领域地图：物理问题、代表结果及可比较的范围。}\label{tab:map}\\
+\toprule 问题 & 代表结果与方法联系 & 模型、参数及限制\\\midrule\endfirsthead
+\toprule 问题 & 代表结果与方法联系 & 模型、参数及限制\\\midrule\endhead
+特殊解与一般参数 & 有限多项式用于校准；Heun/因子化表示还需边界量子化与数值求值；连续频率基态已有传统基准 & 双电子，二维或三维分别处理；形式表示不等于任意参数的有限闭式解。\cite{tautTwoElectronsExternal1993,karwowskiBiconfluentHeunEquation2014,cioslowskiGroundStateHarmonium2000,matitoPropertiesHarmoniumAtoms2010,yaoFormallyExactPractically2024}\\
+二维壳层与局域化 & 扩散蒙特卡洛将自旋、加成能及成对结构联系起来；更正后撤回四电子违反Hund规则的旧结论 & 零场圆阱，早期$N\leq13$、$\lambda=1.89$；渐进局域化至$N=20$、$r_s\lesssim18$。固定节点仍是近似。\cite{pederivaDiffusionMonteCarlo2000,pederivaErratumDiffusionMonte2003,ghosalIncipientWignerLocalization2007}\\
+高场相关低能态 & 复合费米子用相关基底组织角动量序列；投影分子态强调内禀几何；两者均可呈现局域关联 & 二维强场/最低朗道能级；须对齐角动量、极化和Zeeman项，比较能量与条件关联。\cite{jeonCompositeFermionTheory2004,jeonCompositefermionCrystallitesQuantum2004,yannouleasTrialWaveFunctions2002}\\
+三维精细谱 & 四电子蒙特卡洛前驱与后续显式关联基准相互衔接；高精度交叉依赖所比较的态 & $N=4$，$^3P^+$与$^5S^-$交叉约为$\omega=0.0240919$；$N=6$的2018基准仅给两个强束缚点。\cite{amovilliHookeanAtomFour2011,cioslowskiBenchmarkCalculationsLowestenergy2014,cioslowskiFiveSixelectronHarmonium2018}\\
+三维更多电子 & 多组态自洽场/微扰计算扩展到八、十电子壳层及单重--三重态能隙 & 球阱裸库仑子情形，$\omega^2=0.25$；基组、活性空间及状态集合均限制结论。\cite{telleria-allikaAufbauPrincipleSinglettriplet2023}\\
+可观测响应 & 电荷偶极质心线、内部单极谱矩及自旋偶极具有不同相互作用敏感性 & 二维多组态时变计算核到$N=2,3,4,6$；矩比上界不等于完整谱，单峰解释还需强度集中。\cite{serraSpinDensityLongitudinal1999,mcdonaldTheoryQuantumBreathing2013,abrahamQuantumBreathingSystems2014}\\
+热结构与大粒子数 & 直接路径积分、平均$N=100$的热映射、满壳层动能/交换与经典静电壳模型分别互补 & 符号统计、有效阱、指定行列式及先经典后大$N$是不同边界；不能拼成任意耦合大$N$量子解。\cite{dornheimAbnormalQuantumMoment2022,wrightonFinitetemperatureQuantumEffects2016,loosHarmonicallyTrappedJellium2012,cioslowskiAsymptoticEquivalenceShellmodel2013}\\
+泛函与多体方法 & 精确密度反演检验势，固定一阶矩阵检验关联分量；耦合簇/蒙特卡洛互校连接传统计算与神经变分 & 经典Kohn--Sham基准为双电子；耦合簇实例为二维闭壳层$N=6,12,20$，激发截断与节点误差不同。\cite{lauferTestDensityfunctionalApproximations1986,filippiComparisonExactApproximate1994,cioslowskiRobustValidationApproximate2015,pedersenlohneInitioComputationEnergies2011}\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\section{模型、尺度和可比较的量}
+\subsection{运动维数与相互作用势应分别说明}
+
+零场基础模型写作
+\begin{equation}\label{eq:model}
+ H_d=\sum_{i=1}^{N}\left[-\frac{\hbar^2}{2m}\nabla_i^2+
+ \frac12m\omega_0^2r_i^2\right]+
+ C\sum_{i<j}\frac{1}{|\rvec_i-\rvec_j|},\qquad
+ \rvec_i\in\mathbb R^d,\quad d=2,3,
+\end{equation}
+其中 $C=e^2/(4\pi\varepsilon)$。裸电子模型取 $m=m_e$、$\varepsilon=\varepsilon_0$；半导体有效质量模型则使用相应的 $m^*$ 与介电参数。电子总波函数，包括自旋，必须反对称；固定总自旋、固定自旋投影及全自旋极化是不同的限制。
+
+式\eqref{eq:model} 的二维情形仍使用 $1/r$。这是将三维电磁相互作用限制到平面运动的常用量子点理想化，并不是二维 Poisson 方程的对数 Green 函数。改用 $-\log r$ 会改变长距离行为、尺度变换及集体振动，不能沿用本文的库仑结果。实际准二维器件还具有有限厚度、门电极屏蔽和材料结构；把这些自由度投影出去后，有效作用在短距离处可能偏离严格的 $1/r$。Tarucha 等的实验是横向软约束近似谐振的准二维器件，不是对严格二维点粒子 Hamiltonian 的直接实现。\cite{taruchaShellFillingSpin1996}
+
+经典库仑团簇、Yukawa 屏蔽团簇和离子实验对于几何、振动及维数过渡有参考作用，但不能提供电子的交换统计或微观自旋排序。\cite{cioslowskiCoulombCrystalsFew2008,radzvilaviciusDimensionalTransitionsSmall2012} 本文把这些模型作为有条件的邻接材料；吸引的电子--正电粒子模型、多阱系统及接触相互作用不作为主体模型的直接证据。
+
+\subsection{两种常见单位制与强弱关联的方向}
+
+采用振子长度、振子能量和有效 Bohr 半径
+\begin{equation}\label{eq:units}
+ \ell_0=\sqrt{\frac{\hbar}{m\omega_0}},\qquad
+ E_0=\hbar\omega_0,\qquad a_B^*=\frac{\hbar^2}{mC},\qquad
+ \lambda=\frac{C}{\ell_0\hbar\omega_0}=\frac{\ell_0}{a_B^*},
+\end{equation}
+令 $\mathbf x_i=\rvec_i/\ell_0$，则
+\begin{equation}\label{eq:oscillator}
+ \frac{H_d}{\hbar\omega_0}=\sum_i\left(-\frac12\nabla_{x_i}^2+\frac12x_i^2\right)
+ +\lambda\sum_{i<j}\frac1{|\mathbf x_i-\mathbf x_j|}.
+\end{equation}
+这一约定与二维/三维路径积分蒙特卡洛（path-integral Monte Carlo，PIMC）的直接比较，以及近期圆形量子点研究所用模型相同。\cite{dornheimAbnormalQuantumMoment2022,perezfadonInteractioninducedSymmetryBreaking2025} 在固定材料参数下，弱束缚使$\ell_0$增大、$\lambda$增大，关联相对于振子能变强；不能把更大的阱频率解释成更强的电子关联。
+
+三维量子化学文献通常使用原子单位 $\hbar=m=C=1$，写作 $\tfrac12\omega^2r^2+1/r$。此时 $\lambda=\omega^{-1/2}$，振子单位能量为物理原子单位总能量除以 $\omega$。因而不同论文的 $\omega$ 与 $\lambda$ 不能直接比较数值大小。$r_s$、经典平均粒距和阱尺度定义的耦合参数也不是同一个量；下文保留各文献的原参数，不给没有经过核对的“普适临界耦合”。
+
+\subsection{质心分离、统计条件和计算检查}
+
+共同二次势和只依赖粒子间相对位置的相互作用，允许精确分离
+\begin{equation}\label{eq:cm}
+ \mathbf R=\frac1N\sum_i\rvec_i,\quad \mathbf P=\sum_i\pvec_i,\qquad
+ H=\frac{P^2}{2Nm}+\frac12Nm\omega_0^2R^2+H_{\rm int}.
+\end{equation}
+内部运动由$N-1$组Jacobi坐标描述。质心零点能是$d\hbar\omega_0/2$，并不随电子数乘上$N$。文献可能保留这项，也可能只报告相对运动能量；比较总能量前必须对齐。三维转动--振动（下称旋振）理论还会进一步分离整体取向和内部形变。\cite{cioslowskiRovibrationalStatesWigner2016}
+
+均匀电场的偶极耦合正比于 $\sum_i\rvec_i=N\mathbf R$，在上述条件下只直接驱动质心。这说明：一个具有很强内部关联的量子点，仍可能在均匀偶极谱中显示不随相互作用改变的质心线。看到简单偶极线不能据此断定电子近乎独立。非谐势、空间不均匀探针、不同束缚频率或附加耦合会改变这一结论；均匀磁场中的广义 Kohn 性质也应保留共同荷质比等条件。
+
+对式\eqref{eq:model} 的束缚本征态，还可由坐标伸缩得到
+\begin{equation}\label{eq:virial}
+ 2\langle T\rangle=2\langle V_{\rm trap}\rangle-\langle V_{ee}\rangle.
+\end{equation}
+它与能量的变分上界、已知可解点及基组/时间步收敛共同提供计算检查。维里关系满足得好，仍不能单独证明节点、波函数或微小能差准确。
+
+\section{双电子：特殊解析点为什么持续重要}
+
+双电子模型通过式\eqref{eq:cm} 化为一个质心振子和相对坐标 $\rvec=\rvec_1-\rvec_2$ 的问题：
+\begin{equation}\label{eq:relative}
+ H_{\rm rel}=-\frac{\hbar^2}{m}\nabla_r^2+
+ \frac14m\omega_0^2r^2+\frac{C}{r}.
+\end{equation}
+因此它既不是没有相互作用的振子，也不需要一般$N$电子的全部配置空间。球对称或圆对称还允许按角动量分块。Taut的构造需要同时满足两个级数终止条件：一个给出能量与多项式次数的关系，另一个给出允许频率的代数方程。三维偶、奇相对角动量$l$分别配单重、三重自旋态；二维相应条件由相对角动量$m$的奇偶决定。\cite{tautTwoElectronsExternal1993,tautTwoElectronsHomogeneous1994} 磁场下还须加入轨道及自旋Zeeman能，因此某一角动量扇区中的无径向节点特殊态，不自动是全部扇区的全局基态。“存在一列特殊可解点”也不等于任意参数都有有限多项式解。本次核读原始构造并独立代回最低两阶多项式；二维磁场论文的独立勘误正文仍未核读，故不认证其完整特殊频率表。
+
+作为独立检查，三维原子单位、$\omega_0=1/2$ 时有单重态空间波函数
+\begin{equation}\label{eq:exactexample}
+ \Psi(\rvec_1,\rvec_2)=\mathcal N
+ \exp\!\left[-\frac{r_1^2+r_2^2}{4}\right]
+ \left(1+\frac{r_{12}}2\right),\qquad E=2\ \text{Hartree}.
+\end{equation}
+此处 $\mathcal N$ 为归一化常数。直接代回式\eqref{eq:relative} 给出相对能量 $5/4$，质心能量为 $3/4$。空间波函数对电子交换对称，因此应与反对称的自旋单重态配对。这个例子也能检查单位、约化质量和质心零点能是否处理一致；不能把同一波函数不加改变地用于二维。
+
+维数改变的一个直接后果是电子重合处的尖点条件（cusp）。非零的相对 $s$ 波振幅 $f(r)$ 满足
+\begin{equation}\label{eq:cusp}
+ \frac{f'(0)}{f(0)}=\frac{mC}{(d-1)\hbar^2},\qquad d=2,3.
+\end{equation}
+这是消去径向方程中 $1/r$ 奇性得到的条件：三维系数为 $1/(2a_B^*)$，二维为 $1/a_B^*$。条件施加于波函数的相应分量，不是直接施加于成对概率密度；对于不含径向测度 $r^{d-1}$、且合并点非零的相应成对密度，其对数导数多一倍。同自旋电子在合并点的消失分量也不能直接代入此式。这些区别会影响 Jastrow 因子及数值基组的构造。
+
+双电子模型在密度泛函和自然轨道研究中尤其有用，因为高精度波函数同时提供密度、能量分解和一阶约化密度矩阵。Giesbertz 与 van Leeuwen 从可分结构、正则性及自然振幅讨论占据数是否为零，说明库仑尖点与谐振粒子间作用产生不同的谱尾行为。\cite{giesbertzNaturalOccupationNumbers2013,giesbertzLongrangeInteractionsSign2013} 本文明确采用以下约定：归一化空间单重态展开为 $\Psi(\rvec_1,\rvec_2)=\sum_k c_k\phi_k(\rvec_1)\phi_k(\rvec_2)$，其中 $\sum_k|c_k|^2=1$。两个对应自然自旋轨道各占据 $|c_k|^2$；迹为2的自旋求和空间一阶矩阵则有占据数 $n_k=2|c_k|^2$。自然振幅可以有符号，占据数非负，排序后的占据曲线不能单独确定某条轨道的振幅是否过零。
+
+\subsection{从特殊多项式到一般参数的表示与求值}
+
+特殊参数点并不是一般阱频率研究的起点和终点。Cioslowski与Pernal在2000年的原文已把三维双电子单重基态组织为高精度径向变分计算、移位与缩放的紧凑表示、两端渐近及插值。\cite{cioslowskiGroundStateHarmonium2000} 在原子单位下，强阱端总能量的前两项为$3\omega+\sqrt{2/\pi}\,\omega^{1/2}$，对应振子和领先库仑修正；弱阱端为$3\,2^{-4/3}\omega^{2/3}+(3+\sqrt3)\omega/2$，对应经典分离距离、相对径向零点及质心零点。紧凑表示和拟合精度不应写成连续频率的有限闭式精确解。
+
+该文还报告$\omega_{\rm crit}\simeq0.04011624$附近球对称体积数密度$\rho(r)$由原点最大变为有限半径最大。\cite{cioslowskiGroundStateHarmonium2000} 这是积分为2的体积密度，不能与$4\pi r^2\rho(r)$的径向概率峰混淆；原文同时强调基态波函数没有不连续变化。该例把密度形状、关联增强和热力学相变三种不同概念具体地区分开来。该文关于自然振幅变号与零占据的历史解释也须结合后续非零性分析，不能直接从两个极限中的符号推断一条占据曲线必定过零。\cite{giesbertzNaturalOccupationNumbers2013,giesbertzLongrangeInteractionsSign2013}
+
+Matito等2010年以全配置相互作用（full configuration interaction，FCI）校准可推广的Gaussian基组流程：先按每个角动量通道的径向函数数目外推，再按角动量截断外推，估计连续空间能量。\cite{matitoPropertiesHarmoniumAtoms2010} 原文明确指出外推不保留变分上界，$\omega\lesssim0.03$的困难来自所用等比指数Gaussian基组的线性相关，不能作为FCI或双电子径向求解的普遍精度下限。其Hamiltonian阱项为$\omega^2r_i^2/2$，故与用$k$表示弹性常数的论文比较时应取$k=\omega^2$。
+
+Karwowski 与 Witek 将径向方程组织为双合流Heun方程，并明确给出包含库仑harmonium的子情形。\cite{karwowskiBiconfluentHeunEquation2014} 原文第4节的形式解还须满足无穷远边界，由连接系数的零点确定能量；特殊多项式只是满足终止条件的一类。这个框架解释了特殊解与一般形式解的关系，也显示“写成已命名特殊函数”与“稳定算出本征值”是两个步骤。
+
+Yao、Yin与Li的2024年工作以$z=r/(r+c)$将半无限相对距离映射到有限区间，再把径向波函数写成角向幂、高斯尾部、非整数幂因子及调制函数$G(z)$的乘积。\cite{yaoFormallyExactPractically2024} 其原Hamiltonian中的库仑系数记作$g$时，频率缩放为1后的有效强度为$g/\sqrt\omega$；$c>0$是表示中的参数。能量仍由边界条件和截断方程数值求得，效率比较针对文中所选Heun级数、振子基组和Gaussian FCI实现。
+
+本次从原薛定谔方程核对了其线性$G$方程，但出版页46139--46140式(7)及系数表按所列变量定义存在局部代数不一致：系数组实际对应$z(1-z)\beta'(r)$，正文却定义$u=(1-z)\beta'(r)$，其中$\beta'=\phi'/\phi$是$s$波径向函数$\phi$的对数导数。其式(10)给出的非零起点根为负，与排斥库仑正规$s$波的正尖点斜率冲突，精确可解特例也不能满足按该$u$定义理解的印刷式。本文因此不采用这组递推；这一检查不否定后面的线性因子化结构，亦不代替作者代码和全部数值的核验。\cite{yaoFormallyExactPractically2024} 原文对一处级数收敛半径达到端点的判断明确采用假设和数值支持，尚不能作为任意参数、全部激发态的统一收敛定理。后续Li与Li利用相关因子化表示计算密度和自然占据。\cite{liExactConstraintDensity2025} 这条线索改进双电子表示与求值，并不意味着一般多电子体系获得有限闭式解。
+
+\section{零场二维量子点：壳层、关联和局域化}
+\subsection{从振子壳层进入可观测的加成谱}
+
+二维圆形振子的单粒子能量为 $(2n+|l|+1)\hbar\omega_0$。加入自旋简并后，闭壳层电子数首先为 $2,6,12,20,\ldots$。相互作用会改变能量和自旋填充，但壳层结构仍是理解弱至中等关联量子点的重要起点。实验通常测量电子加入量子点所需的电化学势，其离散差分与
+\begin{equation}\label{eq:addition}
+ \Delta_2 E(N)=E(N+1)-2E(N)+E(N-1)
+\end{equation}
+有关。Tarucha 等的垂直量子点实验在 $N=2,6,12$ 观察到显著壳层特征，并讨论了弱磁场下的自旋填充。\cite{taruchaShellFillingSpin1996} 这把连续空间模型与可测谱联系起来，但器件的电容、厚度、势形及能量换算仍须进入具体比较。
+
+壳层内的交换倾向可产生类似Hund规则的平行自旋填充。Koskinen等早期的自旋密度泛函理论（spin-density-functional theory，SDFT）研究使用二维均匀电子气的局域自旋密度参数化，并以不预加空间对称限制的平面波基求解。其计算覆盖至$N=46$；原文表I在$r_s=1.51a_B^*$下，将$N=24,34$的最低近似解标为净自旋为零的自旋密度波，而$N=16$仍以Hund型$S=2$配置最低。\cite{koskinenHundsRulesSpin1997} 这些例子表明同一近似内已有壳层交换与空间自旋纹理的竞争。破缺对称Kohn--Sham解并不自动成为精确总自旋、角动量本征态，也不证明精确有限体系必定自发选定同样的纹理；后续多体计算需要同时检验能量、自旋和空间关联。
+
+Pederiva、Umrigar与Lipparini的扩散蒙特卡洛（diffusion Monte Carlo，DMC）研究把$N\leq13$的圆形量子点基态、低激发、加成能及Hartree--Fock（HF）/局域自旋密度近似（LSDA）放在同一比较中；主算例取$\hbar\omega_0=0.28$有效Hartree，即$\lambda\simeq1.89$。2003年勘误纠正了若干数值和输入，撤回原来关于$N=4$违反Hund规则的判断。\cite{pederivaDiffusionMonteCarlo2000,pederivaErratumDiffusionMonte2003} 更正后，壳层闭合与壳内自旋填充仍是理解加成谱的重要结构；DMC的意义在于检验这些结构经过关联修正后是否保留，而非把单粒子规则视为无需验证的定理。
+
+强关联时，关联能、角动量和局域几何也参与竞争。二维三电子提供了简洁的例子：Mikhailov按总角动量和自旋作精确对角化，研究谱、成对关联及热容，并报告特定耦合约定下的最低态自旋重排。\cite{mikhailovQuantumdotLithiumZero2002} 这是固定$N=3$、$B=0$的结果，不能把其交叉数值作为多电子量子点的普适临界值。
+
+\subsection{什么证据支持维格纳分子图像}
+
+束缚减弱时，电子分开能降低库仑排斥，量子波包逐渐围绕经典候选构型形成强关联。有限团簇常称为维格纳分子（Wigner molecule）。其判据必须说明观测对象：径向密度出现壳层、条件概率显示多边形峰值、低谱形成旋振带，以及对局域弱扰动产生强响应，分别检验不同性质。
+
+圆对称 Hamiltonian 的确定角动量本征态，其单粒子密度可以始终圆对称。把一个电子条件固定后看到其他电子的角向峰，并不与这一对称性冲突。相反，不受限 Hartree--Fock（UHF）可以在有限体系中选定一个取向，直接给出破缺对称的密度。Reusch、Häusler 与 Grabert 对二维量子点的 UHF 和量子蒙特卡洛（quantum Monte Carlo，QMC）比较表明，能量的相对准确并不保证密度中的结晶程度可靠；平均场可以过早地产生定向局域图像。\cite{reuschWignerMoleculesQuantum2001}
+
+Harju、Siljamäki与Nieminen使用包含关联的变分蒙特卡洛（variational Monte Carlo，VMC）波函数，并与DMC、对角化及路径积分数据比较，具体研究了六电子弱束缚量子点的条件概率与几何。\cite{harjuWignerMoleculesQuantum2002} 中心一电子加外五边形的经典候选，为理解其强关联结构提供参照；在有限耦合下仍须由量子结果确定局域程度。这里的基本联系是“经典极小值--量子波包--条件关联”，不是把电子固定在经典点上后就已解决量子问题。
+
+Ghosal等把系统DMC研究扩展至$N\leq20$、$r_s\lesssim18$，通过径向环密度、成对角向关联和加成能追踪渐进的维格纳局域化。\cite{ghosalIncipientWignerLocalization2007} 随密度降低，条件关联中的位置结构逐渐增强；它与壳层填充、自旋和加成谱仍需联合解释，不能仅用一张破缺对称密度图宣布形成刚性晶体。这也把零场“壳层”和“分子”连接为同一有限体系在不同关联区间的描述。该有限范围的DMC结果包含节点近似，不能提升为任意耦合下的Hund定理。
+
+有限体系的结构可随耦合平滑演变，也可因不同对称量子数的能级交叉出现基态重排。这两种情况都不能不加限定地称作热力学极限的晶体相变。即便论文题名使用 solid、crystallization 或 transition，也需要回到它实际采用的结构指标、温度、粒子数与有限尺寸定义。Mikhailov 的预印本和发表版在相关题名上已有措辞变化；本文使用发表题名，并按实际读到的预印本版本定位。
+
+\subsection{有限温有序带来额外的尺度}
+
+Filinov、Bonitz 与 Lozovik 的 PIMC 研究以二维谐振阱中的有限电子团簇为对象，区分径向壳层有序和壳间角向冻结。\cite{filinovWignerCrystallizationMesoscopic2001} 壳层上的电子可保持各自径向分布，同时不同壳层仍相对转动，因此“已形成壳层”不等于整个团簇具有稳定角向取向。作者报告的有序/熔化边界依赖电子数、温度和所用判据，并包含零温外推的量子熔化讨论。其价值在于显示局域化不只有一个尺度；相关图不能未经转换就与零温 VMC 或全极化 PIMC 的图拼接成同一相图。
+
+从方法上说，零温 DMC、有限温 PIMC 和按有限基组对角化得到的谱可以互补，却不天然提供相同的误差控制。固定节点误差、热激发以及基组截断应分别处理。对于不同方法所报的“结晶起点”，先核对这些条件比比较单一数值更有意义。
+
+\section{二维磁场与转动：从壳层重排到涡旋}
+\subsection{Fock--Darwin 谱与双电子磁场问题}
+
+对电荷 $-e$ 的电子取对称规范 $\mathbf A=B(-y,x)/2$，令 $\omega_c=eB/m>0$，轨道单粒子能量为
+\begin{equation}\label{eq:fd}
+ \epsilon_{nl}=(2n+|l|+1)\hbar\Omega+\frac{\hbar\omega_c}{2}l,
+ \qquad \Omega=\sqrt{\omega_0^2+\frac{\omega_c^2}{4}}.
+\end{equation}
+这里 $n=0,1,\ldots$，$l\in\mathbb Z$ 是有符号的 $L_z/\hbar$ 本征值；另需加入材料依赖的 Zeeman 能。某些文献反向定义角动量或磁场方向，会写出相反符号，比较时必须映射。式\eqref{eq:fd} 本身不只适用于弱场，但有效质量和抛物束缚仍是模型条件。
+
+磁场同时改变轨道尺度与角动量竞争。Merkt等将二维双电子问题分成质心与相对运动，计算库仑作用和垂直磁场共同改变的离散谱。\cite{merktEnergySpectraTwo1991} Wagner等进一步给出清楚的交换机制：相对角动量$m$为偶数或奇数时，空间态分别配单重态或三重态；在忽略自旋Zeeman项的算例中，增大磁场使最低$m$依次取$0,-1,-2,\ldots$，产生单重--三重交替。计入负有效$g$因子的Zeeman项后，三重态区域扩大，足够强场下单重态区域可以消失。\cite{wagnerSpinsingletspintripletOscillationsQuantum1992} 因而交替的存在和终止都依赖自旋项，不能从Fock--Darwin轨道谱单独判断。均匀偶极光场只耦合质心，内部自旋重排还须通过磁化、磁化率等不同观测量探测。
+
+\subsection{最大密度液滴、分数态与相关基底}
+
+在强垂直磁场、全自旋极化且最低朗道能级（LLL）占主导的条件下，最大密度液滴（MDD）是研究高场量子点的基准。随着磁场或角动量增大，其边缘会重构；这与零场由弱束缚驱动的局域化具有联系，但参数路径和可用近似不同。Reimann 等用电流自旋密度泛函研究 MDD 边缘的相图和电荷调制，提供了具体的高场重构图像。\cite{reimannQuantumDotsMagnetic1999}
+
+超过MDD后，有限分数量子霍尔液滴的重要组织方式是复合费米子（composite fermion，CF）表示：以附加成对零点的相关因子和朗道能级投影构造多电子基底，将复杂的电子角动量序列联系到较简单的有效填充。Kamilla与Jain研究低Zeeman能条件下的自旋结构；Jeon等则在高场抛物阱中将CF相关基底与少电子精确对角化比较。\cite{kamillaCompositefermionDescriptionCorrelated1995,jeonCompositeFermionTheory2004} 必须分别保留极化假设、总角动量和所用CF激发阶数；零阶基底中某些基态能量表现良好，并不保证激发间隙同样可靠。
+
+CF与分子图像也不是互斥的两个相。Jeon等在大角动量的少电子CF态中得到与精确态相近的晶粒状条件关联，构造时不必预先固定一个经典晶格。\cite{jeonCompositefermionCrystallitesQuantum2004} 因此液体状相关因子、实验室系的确定角动量和内禀局域结构可以同时出现，判断时应比较条件概率和谱，而不只看表示的名称。
+
+\subsection{对称性恢复与不同试探态怎样比较}
+
+旋转电子分子（rotating electron molecule，REM）方法从具有局域环形构型的 UHF 波函数出发，再通过角动量投影恢复圆对称性。Yannouleas 与 Landman 的2002年原文在高场/LLL 模型中构造这一类试探波函数，并将其与少电子的能量及密度结果比较。\cite{yannouleasTrialWaveFunctions2002} 其意义是把内禀局域结构与实验室系中的确定角动量态连接起来，而不是把破缺对称密度直接当作精确本征态。投影恢复对称性也不能自动消除所选内禀构型、变分空间或 LLL 截断带来的近似。
+
+同作者2003年的直接对照说明了多指标比较的必要性：在全极化六电子LLL液滴的指定大角动量下，REM和Jastrow--Laughlin（JL）试探态的能量都可接近精确对角化，但波函数重叠、径向密度及自然轨道占据的误差并不等同。以文中非负角动量标记$L=75$为例，JL在能量和重叠上优于REM；在$L=105,135$时，REM的重叠更好，并能呈现精确态的内外环结构。\cite{yannouleasTwodimensionalQuantumDots2003} 这些是指定$N,L$和试探态的比较，JL不代表所有改进CF相关基底；与式\eqref{eq:fd}的有符号$l$比较时还须映射角动量方向。它们支持的结论是：能量、密度和波函数相关结构需同时检验，不能由一种指标推出一种表示的普遍优势。
+
+\subsection{涡旋的证据与转动类比的边界}
+
+Saarikoski 等在抛物束缚、垂直磁场和自旋极化电子模型中，结合密度泛函及精确对角化研究 MDD 之后的涡旋团簇。\cite{saarikoskiVortexClustersQuantum2004,saarikoskiStabilityVortexStructures2005} 条件波函数的相位与零点、条件相关以及变形势下的密度凹陷能呈现涡旋信息；对称精确态的总密度则可能被量子涨落平均得十分平滑。因此，不能仅从平均密度缺乏明显孔洞断言没有额外涡旋，也不能把任何密度孔洞都归因于一个确定的涡旋。
+
+机械转动在旋转系中引入 $-\Omega_{\rm rot}L_z$，与磁场问题的角动量项存在对应。从零磁场裸谐振阱出发，稳定束缚要求 $|\Omega_{\rm rot}|<\omega_0$；保持原参数不变就把 $B$ 换成 $\Omega_{\rm rot}$ 并不成立。Reimann等2006年的论文直接研究二维旋转Hamiltonian，在高角动量谱、给定总角动量的最低能量线（yrast线）和成对/涡旋关联中联系旋转液体与局域结构。\cite{reimannRotatingQuantumLiquids2006} 这是一条明确的模型桥梁，但该文不是在完全相同参数下直接扫描外磁场的计算。LLL投影、粒子统计、角动量扇区及相互作用形式，都必须保留在比较中。
+
+\section{三维多电子：从几何和旋振到高精度电子结构}
+\subsection{经典极小值给出起点，不给出完整电子态}
+
+对振子单位的强耦合模型作尺度变换 $\mathbf x_i=\lambda^{1/3}\mathbf y_i$，可得
+\begin{equation}\label{eq:semiclassical}
+ \frac{H}{\hbar\omega_0\lambda^{2/3}}=
+ -\frac{h^2}{2}\sum_i\nabla_{y_i}^2+U(\mathbf y),\qquad
+ h=\lambda^{-2/3},\quad
+ U=\frac12\sum_i y_i^2+\sum_{i<j}\frac1{|\mathbf y_i-\mathbf y_j|}.
+\end{equation}
+这将强耦合问题变成一个小有效量子参数的问题。先求 $U$ 的极小值，再求横向振动，是构造强关联近似的自然途径。对于三、四电子，相应的典型经典极小几何是等边三角形和正四面体。\cite{cioslowskiWignerMoleculesStrongcorrelation2006,cioslowskiStrongcorrelationLimitFour2008,cioslowskiCoulombCrystalsFew2008}
+
+若固定 $N$，极小值集合在除去整体转动后孤立，且横向 Hessian 严格为正，则所选构型的局部最低振动带（或另经核验的孤立低带）、固定角动量中的典型能阶为
+\begin{equation}\label{eq:scales}
+ \frac{E}{\hbar\omega_0}:\quad
+ \lambda^{2/3}\ \text{（经典势能）},\qquad
+ 1\ \text{（振动）},\qquad
+ \lambda^{-2/3}\ \text{（转动及可能的非谐修正）}.
+\end{equation}
+在物理原子单位、改变阱频率的写法中，依次对应 $\omega^{2/3}$、$\omega$ 和 $\omega^{4/3}$。这里强调的是条件下的阶数；式\eqref{eq:scales} 不是任意谱窗、粒子数或临界软模附近均匀有效的完整余项定理。零模、竞争构型、激发振动态及随耦合增长的角动量，都可能改变展开的使用方式。
+
+\subsection{为什么三维需要完整的旋振与置换处理}
+
+经典几何只说明势能怎样降低。量子电子还要满足置换反对称性；整体取向不应与内部形变混为一谈。Cioslowski 的2016年工作用 Eckart 参考系及宇称适配的原始波函数，在三维球对称束缚和角向无关的相互作用下建立强局域化旋振框架，最后加入自旋并作适当反对称化。\cite{cioslowskiRovibrationalStatesWigner2016} 该框架允许一般中心势和若干屏蔽作用；本文引用的具体比较仍以谐振束缚、排斥 $1/r$ 为准。
+
+一个关键结果是，不同自旋与空间表示的低能态不一定能放进同一个最低振动真空。原文以三、四电子说明这一点，特别指出四电子 $^1S^+$ 态与 $^1D^+$ 态在弱束缚下的差异涉及 $E$ 对称振动。由此可见，按某个刚性多面体列出允许角动量，仍不足以得到所有电子态的最低能量或排序。
+
+三维整体取向由三维转动群描述，二维圆形量子点主要使用平面角动量；它们的表示、宇称和允许交换路径不同。不能把三维多面体转子公式中的维数改成2，就替代二维环形构型的统计分析。共同之处在于“几何--振动--取向--置换”的组织方式，不同之处则必须由各自的构型空间和费米边界确定。
+
+自由转动对实验室密度的含义也依赖所选量子态。Cioslowski在小振幅、谐振动的强局域极限中，将三维一电子密度写成径向Gaussian与态依赖角函数的有限组合；四电子$L=0$态的密度为球形，某些$L=2$、固定磁量子数$m$的纯态却有角依赖。\cite{cioslowskiOneelectronDensitiesFreely2017} 一般而言，对完整$m$多重态作等权混合可保证旋转不变，不能把二维确定$L_z$态的圆对称结论直接移用于三维任意确定$L,m$的纯态。径向平均、磁子态平均和完整密度分别保留不同信息；单个径向峰也不足以排除不同的内禀位置。
+
+\subsection{高精度基准怎样扩展到三至六电子}
+
+三电子的双重态与四重态研究把原子式的总角动量、自旋分类与强弱关联两端连接起来。早期FCI基准强调基组优化和外推；后续显式关联计算则提供总能量、分量及自然轨道等更丰富资料。\cite{cioslowskiBenchmarkFullConfiguration2011,cioslowskiThreeelectronHarmoniumAtom2012} “FCI”只在给定单粒子基组内完备；达到连续空间的基准还需要基组收敛或外推证据。
+
+随机变分与壳模型也较早进入三维谐振电子问题。Varga等的作者稿在有效原子单位$\omega=0.01,0.5,10$下给出$N=2$--8的若干低态；$N=3$--6比较显式关联Gaussian随机变分、振子壳模型及有效作用修正，$N=7,8$仅列壳模型结果。\cite{vargaStochasticVariationalApproach2001} 部分低态互校接近，但弱阱下较大粒子数和较高激发的差别明显；四电子弱阱表格中，随机变分与壳模型甚至给出相反的$^3P^+/{}^5S^-$次序。因此不能沿用作者稿中“基态始终不变”的概括，早期广覆盖数据须与后来的精细能差基准分别评价。
+
+Sundqvist等2002年以三个Gaussian的自旋适配变分HF和有限温费米路径积分研究球形谐振阱。其PIMC显式累积同自旋置换符号，覆盖$10^{-3}\leq q\leq1$、$k_BT=0.3\hbar\omega_0$；与本文耦合的映射为$q=(2\lambda)^{-4/3}$，所以小$q$对应强关联。\cite{sundqvistPhaseTransitionsFewelectron2002} 作者比较不同自旋配置的总能量、径向分布和成对结构，但明确指出三电子低$q$能差既小于数值分辨率，又小于所用热能，PIMC未能确认HF预测的自旋交叉。文中非相互作用振子的能量测试也不是全部相互作用数据的统一误差界；同自旋反对称采样与严格投影到低自旋纯$S^2$扇区还需区别。近似取向密度中的对称变化应保留其变分和有限尺寸条件。
+
+后续三电子基准提供了可直接对照的一点：$\omega=0.01$时，$^2P^-$和$^4P^+$能量分别约为$0.1819359$和$0.1829731$ Hartree，双重态较低；此点对应$q\simeq0.01842$，已在旧HF所预测的高自旋区域。\cite{cioslowskiThreeelectronHarmoniumAtom2012} 这一有限点对照说明早期变分自旋反转不能作为准确基态结论，但本身也不是全频率无交叉的证明。
+
+四电子方面，Amovilli与March的2011年工作已通过完全活性空间自洽场（CASSCF）、VMC和DMC比较弱束缚下的四面体维格纳分子与低能自旋态。\cite{amovilliHookeanAtomFour2011} 原文参数为$k=\omega^2$；对照后续数据须先做这一转换。2014年的显式关联基组研究在更宽束缚范围提高能量及分量精度，并报告强束缚$^3P^+$与弱束缚$^5S^-$最低态在$\omega\approx0.0240919$交叉。\cite{cioslowskiBenchmarkCalculationsLowestenergy2014} 这是一条由传统QMC到更精细基准的互校链；DMC统计误差棒并不包含未知节点偏差，交叉也只属于所比较的态和模型。
+
+2017年的弱束缚研究进一步把多种四电子态的数值能量、密度与强关联渐近比较。\cite{cioslowskiHarmoniumAtomsWeak2017} 能量接近经典加零点振动形式，与密度已充分呈现渐近结构，并不必须发生在同一参数范围。不同态的收敛也可以显著不同。渐近模型的价值因此不仅是提供一个领先系数，还在于解释为什么某些态较早接近分子图像，另一些态需要额外振动或仍有明显量子修正。
+
+五、六电子的2018年工作展示了计算难度与模型覆盖必须分开记录。五电子 $^4S^-$、$^2D^-$、$^2P^-$ 的计算覆盖 $\omega=0.001$ 至 $1000$ 的宽范围；六电子 $^3P^+$、$^1D^+$、$^1S^+$ 的这套高精度数据则只在 $\omega=500,1000$ 两个强束缚点给出。\cite{cioslowskiFiveSixelectronHarmonium2018} 将该文概括为“已全面解决六电子任意耦合”会丢掉最重要的覆盖边界。它通过总能量、电子排斥能分解、自然自旋轨道及占据数来检验近似方法，也说明基准资料的丰富程度不只由粒子数决定。
+
+六电子弱阱并非只有空白。Strasburger在2016年比较$^1S^+$、$^3P^+$、$^1D^+$三态，在$\omega=0.01$给出外推能量约$0.66399(2)$、$0.66406(1)$、$0.66469(1)$ Hartree，提示单重$S$态可能低于三重$P$态。\cite{strasburgerOrderThreeLowestenergy2016} 但原文同时警告：约$70\,\mu\mathrm{Hartree}$的最小间隙与最后一次扩基改善同阶，按$\langle L^2\rangle$偏差作线性外推缺少理论保证，括号数字不能看作覆盖全部系统误差的严格界。因此这是一条有具体数据、仍需谨慎判断的弱阱排序证据，与2018强阱高精度点互补；两者不能拼成已完整确定的六电子相图。
+
+\subsection{更多电子的壳层与相关计算}
+
+Telleria-Allika等研究三维球形Hooke原子的$N=2,4,6,8,10$系列，将构造原理、轨道填充与单重--三重态能隙放在同一比较中。\cite{telleria-allikaAufbauPrincipleSinglettriplet2023} 在本文采用的裸库仑子情形，屏蔽参数为零且$\omega^2=0.25$；同文Yukawa分支另属屏蔽模型。多电子结果使用CASSCF和二阶多参考Møller--Plesset微扰（MRMP2），其精度控制与前述少电子显式关联基准不同。
+
+八电子主计算得到单重态低于三重态，符合$1s^2 1p^6$闭壳层的预期。十电子则揭示相关与表示选择的竞争：主基组及活性空间的结果偏向三重态，但改变基组会影响$1d/2s$填充，甚至改变自旋排序；扩大活性空间也显示更明显的敏感性。\cite{telleria-allikaAufbauPrincipleSinglettriplet2023} 因而这项工作把三维图景推进到八、十电子，同时明确告诉读者哪些量还依赖近似。比较了单重态和三重态，不等于搜索了全自旋集合的绝对基态；更多电子的覆盖与少电子的精细能差应分开评价。
+
+\subsection{转动、自旋和交换的三种尺度不能混写}
+
+若费米边界迫使不同自旋扇区具有不同的最低允许转动，则能差可以出现在式\eqref{eq:scales} 的代数阶；若某一态必须激发振动，差异甚至会出现在振动阶。只有当相关扇区共享足够多的局部渐近项之后，跨局域构型的交换或隧穿才可能决定更小的差分。没有这些条件，不能把所有自旋劈裂统称为指数小。
+
+反过来，具有相同最低允许角动量，也不保证各态有限耦合下等能。非谐修正、振转耦合、不同局域通道和交换过程仍可能分裂它们。有效电荷--自旋与口袋态方法提供了处理局域化后交换的工具，\cite{jeffersonEffectiveChargespinModels1996,hauslerLowEnergyProperties1996} 但其交换常数、基底和适用低能窗必须由具体连续空间模型确定。此处的综合判断是：低能统计选择规则、实际最低态和交换幅度应分别建立证据，不能互相替代。
+
+\section{共同的动力学和有限温问题}
+\subsection{电荷偶极、自旋响应与内部激发}
+
+共同谐振阱的质心分离约束的是均匀电场耦合的电荷偶极，而不是全部激发谱。电荷探针$D_\rho=\sum_i x_i$只直接作用于质心；自旋偶极$D_s=\sum_i x_i\sigma_i^z$还区分不同自旋的运动，内部单极探针则改变云团宽度。由此可以同时出现简单的Kohn线、对相互作用敏感的自旋激发和内部呼吸分量。
+
+Serra等采用时变局域自旋密度近似，比较电荷与纵向自旋响应。其二维抛物阱算例包括$N=5,25$，对应$\hbar\omega_0=4.28,2.78\,\mathrm{meV}$；零场自旋偶极在文中算例中低于电荷偶极，并随电子数变化。\cite{serraSpinDensityLongitudinal1999} 这将静态自旋填充问题连接到可观测谱。该文也计算disk势，其中的210电子结果不属于同一谐振模型；不同势形会改变电荷偶极的Kohn约束。
+
+更高多极、旋转和异构激发又构成另一层结构。Blundell与Chacko对六电子低自旋、转动、振动及异构激发作了系统配置相互作用研究。虽称“准二维”，其Hamiltonian实际采用二维位置和裸$1/r$作用，没有厚度参数或横向子带平均。\cite{blundellExcitedStatesIncipient2011} 作者以圆对称平均场生成单粒子基组，再逐级纳入至六重激发并外推能量截断；最终结果属于CI，而非平均场本征值。在$r_s$约12--16个有效Bohr半径的两个算例，总能量相对精度估计约为$10^{-4}$；在$r_s=50a_B^*$时，振动能差的外推误差显著增大，不能沿用前述总能量精度。
+
+成对关联与允许自旋图样支持量子低谱和经典正常模的定性对应，但能量及部分模式次序仍有差异；中等密度还出现中心加五边形$(1,5)$与外六电子$(0,6)$结构的混合。\cite{blundellExcitedStatesIncipient2011} 经典异构、振动、转动能标分别按$r_s^{-1}$、$r_s^{-3/2}$、$r_s^{-2}$变化，清楚分层只在更低密度极限成立。因此不能先把有限耦合谱完全分成互不混合的“刚性转动”和“独立振动”，再用经典频率替换所有量子峰。
+
+\subsection{呼吸模不是单一的普适频率}
+
+调制阱强度可激发云团宽度和内部结构。Bauch等利用双电子时变Schrödinger方程，在一维及二维讨论质心与相对运动的两个呼吸分量：质心相关分量频率为$2\omega_0$，内部呼吸频率随耦合、维数及统计改变。\cite{bauchQuantumBreathingMode2009} 对共同各向同性谐振阱内裸$1/r$经典平衡构型的均匀伸缩，频率为$\sqrt3\,\omega_0$，与无相互作用振子的$2\omega_0$不同。这个伸缩模极限不意味着任意耦合量子谱只有一个内部峰。
+
+一维结果还需要额外区分：严格奇异的$1/|x|$与软化作用具有不同的重合点行为。Bauch等第IV.A节专门讨论软化对对称态呼吸频率的影响，故其一维曲线不能作为二维/三维裸库仑模型的直接定量结果。
+
+上述工作也说明了动力学验证所需的实际内容：作者对时间步、空间范围和振子基组作收敛检查，双电子精确数值结果与更多粒子的时变 Hartree--Fock 结果处于不同证据等级。单一峰的频率、两个分量的权重及是否存在其他激发不能相互代替。本文不把一、二维原文的定量曲线直接推广成三维任意 $N$ 的动力学结论。
+
+后续工作把这一问题发展为静态能量与动态响应之间的定量联系。McDonald等由算符运动方程提出呼吸频率与能量分量的关系，并与二维$N=2,3,4,6$的多组态时变Hartree--Fock计算比较；$N=2$另以相对运动方程直接核对。\cite{mcdonaldTheoryQuantumBreathing2013} 其模型还允许软化相互作用，因此使用裸库仑极限时必须明确去掉软化参数。Abraham等的求和规则及随后综述进一步说明，这类关系的严格内容是谱矩和频率上界，识别为一个峰的位置还需要谱强度集中。\cite{abrahamQuantumBreathingSystems2014,abrahamQuantumBreathingReview2014}
+
+具体地，在振子单位中，对零温内部基态取内部单极算符
+\[
+ Q=\sum_i|\mathbf x_i-\mathbf X|^2,\qquad
+ m_k=\sum_{\nu>0}(\Delta\epsilon_\nu)^k
+       |\langle\nu|Q|0\rangle|^2,\qquad
+ \mathbf X=N^{-1}\sum_i\mathbf x_i,
+\]
+其中$\Delta\epsilon_\nu=(E_\nu-E_0)/(\hbar\omega_0)$。对共同各向同性谐振阱、裸库仑作用，精确基态期望值满足
+\[
+ \Omega_{31}\equiv\sqrt{\frac{m_3}{m_1}}
+ =\sqrt{4-\frac{\langle V_{ee}\rangle}{2\langle V_{\rm rel}\rangle}},
+ \qquad V_{\rm rel}=\frac12Q,
+ \qquad V_{ee}=\lambda\sum_{i<j}\frac1{|\mathbf x_i-\mathbf x_j|}.
+\]
+这里$\Omega_{31}$以$\omega_0$为单位，$m_1>0$且相关谱矩须有限。比值$m_3/m_1$是正频平方的非负加权平均，因此$\Omega_{31}$给出$Q$能激发的最低正频的上界；只有强度集中于同一频率时才等于该峰。它不约束探针无法耦合的自旋或角动量能隙。若以近似波函数估计期望值，所得数字也不自动继承严格上界性质。未去质心的$\sum_i x_i^2$还含$2\omega_0$分量，原文的修正矩正是把这部分解析扣除。\cite{abrahamQuantumBreathingSystems2014,abrahamQuantumBreathingReview2014} 由此，静态能量分量、谱矩、最低可见频率和完整谱权重构成相互联系而层次不同的动力学信息。
+
+\subsection{直接 PIMC 提供二维与三维的同模型比较}
+
+Dornheim与Yan的2022年工作在同一振子单位Hamiltonian下，直接比较二维及三维全自旋极化电子的有限温性质。\cite{dornheimAbnormalQuantumMoment2022} 相互作用形式、无量纲耦合及统计限制保持一致，运动空间改变；其以阱中心为参照的双粒子相关函数，还能减少非均匀径向密度对结构指标的混淆。
+
+原文把有限系统的转动响应写成
+\begin{equation}\label{eq:ncri}
+ \gamma=1-\frac{I}{I_{\rm cl}},
+\end{equation}
+其中$I$是对无穷小转动的量子响应，$I_{\rm cl}$是对应密度分布的经典惯量。某些有限费米体系中$I>I_{\rm cl}$，使$\gamma$为负。预印本使用“反常超流分数”的措辞，正式出版题名改为“反常量子转动惯量”。这里的$\gamma$应按非经典转动惯量（nonclassical rotational inertia，NCRI）的相对偏离理解，不能据此宣称小电子团簇具有通常意义的无黏滞超流。
+
+该文在指定粒子数、温度及耦合下，发现费米和玻色系统可具有相近的静态结构，而转动响应却很不同；维数改变还会改变相关壳层和低谱结构。这说明静态局域化与转动惯量之间没有无需条件的一一对应。此结论不能被扩写为任何参数下两者都毫无关联，或玻色近似总能给出电子的动力学。
+
+\subsection{较大粒子数的近似热结构}
+
+Wrighton、Dufty与Dutta研究三维未极化、自旋$1/2$、巨正则平均粒子数$\bar N=100$的谐振库仑体系，将衍射和交换编码进有效经典温度、相互作用与外阱，再以液态理论求热密度和壳结构。\cite{wrightonFinitetemperatureQuantumEffects2016} 这条路线把经典库仑球与量子热结构连接起来，能够处理比直接费米路径积分通常更大的团簇。
+
+其关键结果也显示近似的敏感性：改进有效阱所用的量子输入后，初步近似中某些额外壳层消失，部分算例主要表现为密度的近似自相似收缩。\cite{wrightonFinitetemperatureQuantumEffects2016} 因而较大$N$的径向结构能作为物理趋势和映射方法的检验，却不能当作100电子精确费米PIMC。小体系直接QMC提供严格得多的模型控制，较大体系的经典映射提供覆盖范围，两者的关系应由重叠参数区的密度和热观测量检验。
+
+\subsection{符号问题是误差条件，不只是运行时间}
+
+直接费米 PIMC 需要在有符号权重之间作抵消。若用绝对权重作为采样系综，则
+\begin{equation}\label{eq:sign}
+ \langle A\rangle_F=\frac{\langle As\rangle_{|w|}}{\langle s\rangle_{|w|}},
+ \qquad S=\langle s\rangle_{|w|}=\frac{Z_F}{Z_{|w|}}.
+\end{equation}
+相应自由能差可使平均符号随逆温度及粒子数指数减小。Dornheim 的2019年方法研究具体讨论了温度、尺寸、相互作用与维数对符号问题的影响，以及严重抵消时估计量分布的非高斯行为。\cite{dornheimFermionSignProblem2019}
+
+常见的 $1/(S\sqrt{M_{\rm eff}})$ 误差放大关系，是在有效独立样本、有限方差和比值分母稳定等条件下的尺度估计；协方差、观测量和重尾都会影响实际结果。直接 PIMC 在无节点约束及离散化收敛后可提供高质量有限温基准，却不能仅因算法名带有“直接”就忽略这些统计条件。固定节点 DMC 和受限路径方法则以不同形式引入节点近似，两类误差不能混报为同一种 Monte Carlo 误差棒。
+
+\section{模型如何检验电子结构理论}
+\subsection{从精确密度反演势：经典Kohn--Sham基准}
+
+模型用于密度泛函理论的一个基础传统，是先从精确或高精度波函数取得密度，再反演Kohn--Sham（KS）势及交换关联势。Laufer与Krieger的1986年研究在双电子谐振加库仑模型中数值求解相对径向方程，形成连续阱强度下的密度和势基准；其结论明确区分总能量、交换/关联分量、势及KS本征值的误差。\cite{lauferTestDensityfunctionalApproximations1986} Kais等1993年工作进一步利用特殊可解态取得解析密度并反演势，同时比较BLYP、BP等近似的自洽密度与能量；密度较接近并不保证交换关联势准确。\cite{kaisDensityFunctionalsDimensional1993}
+
+Filippi、Umrigar与Taut在相同精确密度上比较局域密度近似与广义梯度近似的能量和势，从而使输入密度误差与泛函本身的误差分开。\cite{filippiComparisonExactApproximate1994} 这与自洽求解近似Kohn--Sham方程互补：前者固定输入检查泛函，后者还检验近似势所生成的密度。随后的一阶矩阵泛函测试与严格关联电子方法延续了这一思路，分别改变基本变量或采用的关联极限。
+
+\begin{table}[htbp]
+\centering\small
+\caption{同一精确密度上的能量分量比较。摘录Filippi等表I，保留原精度；$k=\omega^2$，能量单位为Hartree。\cite{filippiComparisonExactApproximate1994}}
+\begin{tabular}{@{}llrrr@{}}\toprule
+$k$ & 泛函/参照 & $E_x$ & $E_c$ & $E_{xc}$\\\midrule
+$0.25$ & 精确KS & $-0.5151$ & $-0.0385$ & $-0.5536$\\
+$0.25$ & LDA（Perdew--Wang） & $-0.4410$ & $-0.0862$ & $-0.5272$\\
+$\simeq3.6\times10^{-6}$ & 精确KS & $-0.0195$ & $-0.0064$ & $-0.0259$\\
+$\simeq3.6\times10^{-6}$ & LDA（Perdew--Wang） & $-0.0174$ & $-0.0108$ & $-0.0282$\\\bottomrule
+\end{tabular}
+\end{table}
+
+表中交换与关联误差部分抵消，使$E_{xc}$看起来比各分量更准确；尤其不能由一个较好的总能量推出正确的关联机制。原文图3--4还显示所测近似势在空间分布上的明显偏差。该比较针对当时选定的泛函及两个束缚强度，不构成所有现代广义梯度近似的普遍排序。
+
+\subsection{能量分解与自然轨道比单一总能量更敏感}
+
+谐振阱能够连续改变关联强度，并避免核吸引奇点，因此成为高精度计算的方便试验场。FCI、显式关联高斯（explicitly correlated Gaussian，ECG）基组与随机变分方法（stochastic variational method，SVM），各自在基组规模、对称性、优化和外推方面有不同代价。\cite{rontaniFullConfigurationInteraction2006,vargaStochasticVariationalApproach2001,mitroyTheoryApplicationExplicitly2013} 第6节所述三维SVM/壳模型数据提供了具体互校实例；有效相互作用、外推和不同几何的结果仍需分别核对其变分性质与适用模型。
+
+扩大电子数的传统路径包括耦合簇（coupled cluster，CC）。Pedersen Lohne等先将双电子相对运动信息变换为有限振子空间的有效二体相互作用，再以CC单、双激发及三重激发修正计算二维闭壳层$N=6,12,20$、$L=S=0$、$\omega=0.28,0.5,1.0$原子单位的能量。\cite{pedersenlohneInitioComputationEnergies2011} 有效相互作用改善壳数收敛，三重修正使结果显著接近DMC参照。对角化在这里提供局部输入，CC处理更大配置空间的关联，DMC提供不同近似结构的比较；数值接近并不意味着全部结果落在DMC统计误差棒内，更不构成严格联合误差界。
+
+在一阶约化密度矩阵理论中，自然自旋轨道及占据数为基本信息。Cioslowski、Piris与Matito对若干三、四电子态的14种近似一阶矩阵泛函进行检验，把高精度一阶矩阵$\Gamma$输入近似泛函，再比较排斥能的关联分量$U=\langle V_{ee}\rangle-J[\Gamma]-K[\Gamma]$；其中$J$和$K$分别是用同一$\Gamma$构造的直接项和交换项，$K$取负号。\cite{cioslowskiRobustValidationApproximate2015} 这里的$U$不是精确总能量减自洽HF总能量所定义的总关联能。固定输入的设计减少了自洽密度错误的混杂，可暴露不同关联区间和自旋态中的泛函缺陷。
+
+总能量中的误差抵消、正确的弱/强关联极限，以及轨道占据分布的正确性，是相互关联但不同的要求。五、六电子基准发现某些在更小模型上未显露的泛函问题，\cite{cioslowskiFiveSixelectronHarmonium2018} 说明增加状态类型和一阶矩阵信息，可能比只增加一个总能量点更有检验价值。
+
+\begingroup\small
+\begin{longtable}{@{}P{25mm}P{59mm}P{60mm}@{}}
+\caption{计算方法怎样互校：变分性质与误差来源必须对齐。}\label{tab:methods}\\
+\toprule 方法 & 可提供的参照 & 主要误差与适用条件\\\midrule\endfirsthead
+\toprule 方法 & 可提供的参照 & 主要误差与适用条件\\\midrule\endhead
+FCI/ECG/SVM & 给定对称扇区和有限变分空间的Rayleigh--Ritz能量上界；特殊精确态校准 & 连续空间仍需基组/非线性优化收敛；外推值不自动保留上界。\cite{matitoPropertiesHarmoniumAtoms2010,mitroyTheoryApplicationExplicitly2013}\\
+CC及有效相互作用 & 以双电子信息加速有限空间收敛；闭壳层实例至20电子与DMC互校 & 通常不具严格变分上界；基组、激发截断和有效相互作用近似分别评估。\cite{pedersenlohneInitioComputationEnergies2011}\\
+VMC/固定节点DMC & VMC精确期望值及理想固定节点能量给费米基态上界；目标扇区上界还需完整的对称性约束 & 统计误差之外有优化、时间步/种群和节点误差；小统计误差不等于小总偏差。\cite{pederivaDiffusionMonteCarlo2000,pederivaErratumDiffusionMonte2003,amovilliHookeanAtomFour2011}\\
+直接费米PIMC & 给定统计集合、离散化收敛后的有限温观测量，无需固定节点 & 平均符号、有效样本数、比值估计与温度限制；不是零温变分能量法。\cite{dornheimFermionSignProblem2019}\\
+密度/一阶矩阵泛函 & 固定精确输入可单独检验泛函；自洽计算同时检验密度 & 泛函误差与输入/自洽误差不同，近似总能量一般不具对精确能量的上界。\cite{filippiComparisonExactApproximate1994,cioslowskiRobustValidationApproximate2015}\\
+神经波函数VMC & 扩大可优化表示，可比较能量及条件关联，部分方法共享参数 & 训练/采样与表示误差；有限样本估计可低于精确值，变分上界指精确期望值。\cite{nordhagenEfficientSolutionsFermionic2023,zaklamaLargeElectronModel2026}\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection{半经典极限与密度泛函的精确约束}
+
+Li 与 Li 的2025年研究在固定外势的辅助问题中改变 $\hbar$，讨论三维双电子 harmonium 的半经典能量、密度与近似泛函。\cite{liExactConstraintDensity2025} 这一极限与弱阱频率路径通过坐标和能量尺度联系，但不能把两种图中的横坐标、能量单位和密度直接混在一起。原文明确对 $\hbar\ne1$ 的密度和泛函计算作尺度映射；其讨论的有限经典能量约束，也依赖总势具有适当下界及极小值等条件。
+
+该文报告若干常用半局域近似在这一极限出现错误的能量行为，并把自然占据分布作为联系实际分子关联的一种指标。后者依赖所选映射及具体数据，不是从一个双电子阱得到一般分子关联程度的唯一测量。严格关联电子（strictly correlated electrons，SCE）理论则从固定密度的强相互作用约束搜索构造泛函，与沿指定外势改变 $\hbar$ 的路径并不相同。
+
+Mendl、Malet 与 Gori-Giorgi 的2014年原始工作直接研究二维圆谐振量子点：在有效 Hartree 单位下，取 $N=1,\ldots,10$、$\omega\in[0.001,1]$，并保持 $1/r$ 相互作用。\cite{mendlWignerLocalizationQuantum2014} 其零阶 KS-SCE 近似为
+\begin{equation}\label{eq:sce}
+ F[\rho]\simeq T_s[\rho]+V_{ee}^{\rm SCE}[\rho],
+\end{equation}
+其中 $F$ 是给定密度的 $T+V_{ee}$ 普适约束搜索泛函，$T_s$ 是非相互作用动能泛函，$V_{ee}^{\rm SCE}$ 是在给定密度下使电子排斥最小的泛函。利用协同运动函数（co-motion functions）描述严格关联的位置关系，再进行自洽 Kohn--Sham 计算，可在保持圆对称密度的同时得到低密度环结构。作者展示 $N=10$、$\omega=0.001$ 的内外环约为 $2+8$ 分布，并比较加成能及 QMC 密度；这说明平均密度的空间对称性与强位置关联能够共存。
+
+圆对称密度大幅简化了协同运动函数，但角度最小化仍可能落入局域极小；SCE项本身不含自旋信息，对某些粒子数不能选出正确的极化基态。这个近似在相应极限分别保留非相互作用动能和严格关联排斥的主导结构，可解释环密度的形成；下一阶能量、微小自旋差及有限耦合密度仍需修正，圆对称环密度也未包含全部角向关联。
+
+Woods 等2026年预印本进一步研究破缺对称的 Perdew--Zunger 自相互作用修正，并用取向平均联系局域密度和球对称密度。\cite{woodsExactnessSymmetryBrokenSelfInteraction2026} 本文采用 arXiv:2607.22488v1 PDF 的 III--IV 节及附录A定位，区分作者在双电子模型上的数值展示与更普遍的理论主张。原文附录报告在一个小 $\hbar$ 参数点 r2SCAN-PZSIC 的数值不稳定，故不能把摘要的准确性措辞当成所有参数与所有实现均已收敛的保证。球面平均恢复密度，也不自动证明波函数、低能谱和时间解释全部等价。
+
+\section{近期方法扩展及其证据边界}
+\subsection{神经波函数：从每个体系优化到参数共享}
+
+神经网络在这里可以是连续空间多电子波函数的变分表示，而不只是拟合已有能量数据。Nordhagen 等2023年工作比较传统和受限 Boltzmann 机表示的 VMC 波函数，研究二维圆形量子点，并讨论到数十电子的计算与实现。\cite{nordhagenEfficientSolutionsFermionic2023} 反对称性、Jastrow 关联、采样和优化方式仍决定结果；网络可表达能力不等于实际训练已经找到精确基态。
+
+2025年圆形量子点的研究使用神经变分方法讨论相互作用诱导的对称性破缺，并把密度、条件关联和局域扰动联系起来。\cite{perezfadonInteractioninducedSymmetryBreaking2025} 本文复用其 arXiv:2410.01652v1 的实际已核范围；不把预印本的页码当作正式出版版定位。其一个解释上的提醒是：角动量简并态的线性组合也会产生角向密度调制，必须辨别这种干涉与强库仑局域化的响应。
+
+Zaklama、Geier 与 Fu 的 Large Electron Model 预印本采用随 Hamiltonian 参数和粒子数变化的条件网络，在二维自旋极化谐振库仑模型中研究基态的参数共享与泛化。\cite{zaklamaLargeElectronModel2026} 本次核读的是2026年6月1日的 v2，模型、训练范围和结果定位于其式(12)--(14)与表I。作者报告对未见参数及粒子数的测试，并展示至 $N=50$ 的结果；这既不是独立重复验证，也不意味着任意几何、任意自旋、有限温和激发态已被同一个网络精确解决。“Universal”是题名和方法定位，应与原文实际测试域分开。
+
+\subsection{实时淬火与有限温推断是不同任务}
+
+Nys 等2024年工作将时变变分波函数用于二维谐振阱内全极化电子的相互作用淬火，具体比较 $N=6,18$、库仑系数从1变为2的协议。\cite{nysAbinitioVariationalWave2024} 原文通过时间演化残差与成对关联等量评估动力学；它提供了把高表达波函数用于非平衡连续电子体系的直接例子。基态能量的变分性质不能自动保证长时间传播的误差界，文中协议与验证时间应保留。
+
+Xiong 与 Xiong 的2025年方法则构造符号自由的辅助传播子，并利用非相互作用费米体系的能量偏移推断目标能量，以二维谐振量子点作对照。\cite{xiongPseudofermionPropagatorApproach2025} 辅助系统没有原符号抵消，不等于它的所有观测量都与目标费米体系相同；从辅助量到目标量的关系仍需要依据和检验。本文据作者实际对照域介绍这一方法，没有将其表述为一般费米符号问题已被消除。
+
+这些工作共同表明，谐振库仑电子体系依然是多体方法的活跃检验场。但它们分别解决基态变分、参数共享、实时动力学或有限温能量推断，不能用其中一类任务的成功替代其他任务的验证。
+
+\subsection{附加耦合检验模型结构的保留程度}
+
+Huang等2021年的双电子光腔研究保留了一个明确可分结构：在其长波偶极Pauli--Fierz模型中，光场只耦合电子质心，相对运动仍与质心--光子部分分离。\cite{huangTwoElectronsHarmonic2021} 因而可复用相对运动的库仑问题，同时研究质心与光子的耦合能谱；这一结论依赖共同谐振束缚、相同电荷及所用偶极近似，并保留偶极自能项。自旋轨道、屏蔽、非谐性和多阱也需各自核对改变了哪些结构，不能仅凭“谐振量子点”的名称合并结果。
+
+\section{二维与三维之间可以确认的联系}
+
+\begin{longtable}{@{}P{28mm}P{56mm}P{56mm}@{}}
+\caption{在相互作用均为 $1/r$ 时，二维与三维的共同结构与比较限制。}\label{tab:dimensions}\\
+\toprule 比较对象 & 可以共同使用的结构 & 不能省略的维数条件\\\midrule\endfirsthead
+\toprule 比较对象 & 可以共同使用的结构 & 不能省略的维数条件\\\midrule\endhead
+无量纲化与质心 & 式\eqref{eq:units}--\eqref{eq:cm} 的共同尺度及质心可分性 & 测度、单粒子简并及质心零点能不同；有限厚度还可能改变有效相互作用\\
+双电子特殊解 & 分离质心、按角动量处理径向问题 & 径向离心项及 cusp 系数不同，特殊可解参数不能直接移用\\
+强耦合结构 & 在非退化局域极小条件下由几何、振动及转动组织低能描述 & 平面多边形与空间多面体、转动群及置换边界不同；软模和竞争构型需另查\\
+密度和局域化 & 条件/成对关联可显示被整体转动平均的内禀结构 & 观察到相同径向壳层不足以推定相同角向相关、自旋或转动惯量\\
+有限温 PIMC & 同一 Hamiltonian 及振子单位下可直接对照热性质 & 原文全极化、有限 $N$、可达温度与平均符号是条件；不能推广成任意自旋扇区\\
+磁场和涡旋 & 角动量分块及转动表述提供方法联系 & 主要二维强场/LLL 结果不是任意三维球形电子阱的对应定理\\
+电子结构基准 & 高精度能量、分量、密度矩阵共同检验近似 & 使用二维与三维交换关联泛函时不能混用同一个均匀气体输入或拟合参数\\
+\bottomrule
+\end{longtable}
+
+\subsection{固定粒子数强关联与大粒子数是不同极限}
+
+固定$N$、逐渐减弱阱频率所得到的几何--振动--转动展开，处理一个有限团簇的低谱。大$N$的连续密度描述则改变壳层数、空间尺度及适用的统计近似，不能把前者的余项自动视为对$N$一致。
+
+Loos与Gill对二维、三维全极化满壳层振子行列式解析计算非相互作用动能和库仑交换，并研究壳层数增大时的有限尺寸修正；其Thomas--Fermi动能系数和Dirac交换系数趋向同维均匀费米气体的值。\cite{loosHarmonicallyTrappedJellium2012} 这是局域泛函与束缚费米气体之间的具体联系，研究对象是指定振子轨道的动能/交换，尚不包含任意耦合下的完整相关基态。全极化的满壳层计数也不同于前文含双自旋简并的$2,6,12,20$序列。
+
+Cioslowski与Albin2013年的“渐近等价”有另一明确对象：先忽略动能，求径向外阱中经典库仑点电荷的静电极小，再考察$N\to\infty$。\cite{cioslowskiAsymptoticEquivalenceShellmodel2013} 作者把外阱定标为$N W(r)$、约化密度归一化为1，以光滑化的同心壳模型得到连续静电能和局域Madelung修正。二维、三维的壳模型系数分别与惯用六角、体心立方晶格局域密度常数相差约0.3\%、0.4\%；这是系数比较与变分上界，既不是精确重现晶格常数，也不是所有有限$N$总能量的统一误差条。原文没有控制全部振荡余项，一般非径向势的推广还明确属于猜想。
+
+这一路线中的“壳”是经典电荷的几何分层，不是费米单粒子轨道的满壳层；模型中也没有交换统计和量子动能。因此它补充了连续静电与离散几何之间的联系，不能充当任意耦合的量子大$N$定理。第7节较大$N$的有效经典热映射又采用不同近似：它比较有限温密度，而非零温某个对称扇区的精细能级。
+
+上述比较包含精确变换、条件性的渐近对应及具体数值研究三种层次。二维和三维 PIMC 的共同模型提供了最直接的维数对照；低能旋振和对称性恢复提供的是组织方式上的联系，需要分别解决各自的统计约束。本文没有找到并核实一个把一般 $N$、全谱及任意耦合的二维问题直接变成三维问题的映射，也不据此宣称这种结果不存在。
+
+\section{检索范围与尚未解决的证据缺口}
+
+本报告检索与原文核查截止于2026年11月9日。前两轮的宽检索、独立二维/三维入口、综述及原始论文引文线索共同形成覆盖；Scite、Consensus、arXiv、出版社与作者/机构来源用于发现和核读，Crossref、DataCite用于书目身份核验。本次主要依新增原件补核早期解析、经典KS反演、三维和二维低谱、有限温交换及大粒子数近似，补入内部呼吸谱矩、六电子弱阱排序及自由转动密度。报告不评价课题创新性或选择研究路线。
+
+Web of Science方面，本次复用项目已保存的两批完整题录导出，共50+121条、171个唯一入藏号，其中160条有互异DOI。既有筛查覆盖全部题名、170条可用摘要及现有关键词，并检查指定的参考文献线索。所提供主题表达式组合了harmonium、Hooke原子、球形量子点与breathing、monopole、vibration等词，偏向旋振和响应；它没有覆盖几篇已知呼吸模种子，不能代表全部二维/三维领域的系统检索。导出文件也不能独立核实查询字段、实际索引年限和全部筛选设置。本次将其用于定向补漏，不宣称重新执行了查询或完成全部双向引文筛查。
+
+原件核读已解决此前Blundell--Chacko的模型辨别、Sundqvist的交换处理、壳模型的经典极限，以及Kestner、Cioslowski--Pernal等只据摘要介绍的问题。仍影响证据完整性的事项为：
+
+\begin{itemize}
+\item 早期解析史：Taut原始构造和低阶特例已经核读、代回，但1994磁场论文独立勘误的具体影响仍未核清；Santos1968仍只有后续论文中的明确书目线索，不能裁定首创或认证完整特殊频率表。
+\item 一般表示：Yao2024的线性调制方程及局部印刷不一致已分别检查，但作者代码、是否已有正式更正、全参数统一收敛和全部激发态数值仍未核验。局部代数检查不代替整套算法认证。
+\item 精细能隙与热统计：六电子弱阱最小间隙受基组和经验外推限制；Sundqvist原文没有足以独立重建低自旋纯态投影、时间片外推及完整符号误差的资料。本报告没有重算作者的CI或PIMC。
+\item 经典大$N$与检索覆盖：壳模型的振荡余项及一般非径向猜想未获统一证明；所复用WoS集是局部线索集，尚需与更宽检索及直接施引互补。文献存在、附件齐全与论断已经核实分别登记。
+\end{itemize}
+
+有限厚度、对数作用、屏蔽、多阱、自旋轨道、相对论及更广开系统属于需改变主体Hamiltonian的邻接范围，本报告未作等深度调查；已讨论的光腔扩展明确列出保留的可分结构。正文列出重点原文的具体结果和限制；本报告不宣称穷尽该领域。

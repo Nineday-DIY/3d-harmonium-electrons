@@ -1,0 +1,81 @@
+% !TEX program = xelatex
+% !TEX TXS-program:bibliography = txs:///biber
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=24mm,top=21mm,bottom=22mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,microtype}
+\usepackage[backend=biber,style=numeric-comp,sorting=none,giveninits=true,url=false,eprint=false,isbn=false]{biblatex}
+\setlength{\emergencystretch}{2em}
+\renewcommand*{\bibfont}{\small}
+\setlength{\bibitemsep}{1pt}
+\addbibresource{references.bib}
+\usepackage[hidelinks]{hyperref}
+\title{First-zero shifts of a spin--charge correlation in weakly coupled closed shells}
+\author{Haoran Gu\\\texttt{guhr2023@lzu.edu.cn}}
+\date{19 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the first positive zero of a signed combination of equal-time spin and charge structure factors for spin-$1/2$ fermions in a three-dimensional isotropic harmonic trap. For each fixed nontrivial filled shell, we compare ground states with a prescribed radial interaction and with bare Coulomb repulsion at the same coupling. Each potential is held fixed during its wave-number scan. Let $q_v$ and $q_C$ denote the corresponding dimensionless first-zero wave numbers. As the coupling tends to zero with the screening wave number $\kappa$ comparable to $q_C$, we obtain $(q_v^2-q_C^2)/2=-\log[\widehat v_\kappa(q_C)/\widehat v_C(q_C)]+o(1)$ for a class of potentials with uniformly positive Fourier ratio. A sign bound extending from the origin identifies both roots as first zeros. For a source proportional to $r e^{-\kappa r}$, the displacement reverses at the limiting ratio $\kappa/q_C=1/\sqrt3$. The displacement thus gives a theoretical readout of the prescribed interaction through one Fourier component of its screening source.
+\end{abstract}
+
+The Coulomb contact fixes the leading high-momentum tail of the static density structure factor \cite{kimballShortrangeCorrelationsStructure1975,hofmannShortdistancePropertiesCoulomb2013}. At high momentum the response can factor into a two-body function and a state-dependent matrix element \cite{bognerHighmomentumTailsLowmomentum2012}. First zeros also enter scattering analyses. In the plane-wave Helm model, the first diffraction zero of a one-body charge form factor fixes a diffraction radius \cite[Sec.~IV]{roca-mazaTheoreticalStudyElastic2008}.
+
+Telleria-Allika et al.\ compared real-space Coulomb holes for bare and Yukawa interactions in the eight-electron Hooke atom \cite[Sec.~3.8, Eqs.~(5)--(6) and Fig.~3]{telleria-allikaAufbauPrincipleSinglettriplet2023}. For each interaction, the singlet hole is the difference between the spin-summed pair-distance distributions from complete-active-space self-consistent-field and restricted Hartree--Fock calculations. Here we compare the first positive zeros of the same signed combination of spin and charge structure factors in two trapped ground states at matched shell filling and coupling. The bare Coulomb root eliminates the common leading contact coefficient. Controlling the sign from zero momentum to the root window and the slope within that window relates the displacement of the two first zeros to one Fourier component of the prescribed interaction.
+
+Fill oscillator shells through a fixed $J\ge1$ with $N=2\binom{J+3}{3}$ spin-$1/2$ fermions in an isotropic three-dimensional trap. Take oscillator length $\ell_0$ and energy $\hbar\omega_0$ as units, separate the center of mass, and let the interaction be $\lambda\sum_{i<j}v_\kappa(r_{ij})$, $\lambda=\ell_0/a_B^*$. The dimensionless physical pair distance is $r$. The bare potential is $v_C=1/r$. Write $C(q)$ and $S(q)$ for the spherically averaged equal-time charge and spin structure factors per particle, including self terms and summing all three spin components. Set
+\[
+D=S-\tfrac34+\frac{3}{4(N-1)}(C-1),\qquad q=k\ell_0,\qquad z=q^2/2.
+\]
+The singlet has $D(0)=0$. Let $t=z_C$ be the first positive zero for the bare interaction, $q_C=\sqrt{2t}$, and $z_v=q_v^2/2$ the first positive zero for the specified potential. In the bare weak-coupling problem the negative free term $-e^{-z}P_J(z)$ balances a positive correlation tail $\lambda K_J/z^2$, where $P_J$ is positive for $z>0$, of degree $2J$, and $K_J$ is proportional to the free opposite-spin contact. Thus $t\sim\log(1/\lambda)$.
+
+\paragraph{A form factor at the first zero.}
+Take $a_t=\kappa/q_C$ in a compact subset of $(0,\infty)$ while $\lambda\downarrow0$. Each scan holds the entire potential fixed. We obtain $v_\kappa$ by subtracting the Coulomb potential of the prescribed unit radial source $\rho_\kappa(r)=\kappa^3\rho_1(\kappa r)$ from $1/r$. Define
+$R(a)=1-\widehat\rho_1(1/a)$, the ratio $\widehat v_\kappa(q)/(4\pi/q^2)$ at $a=\kappa/q$. The same electrostatic relation underlies the inverse Mott--Bethe formula for atomic scattering factors \cite[Sec.~2]{thorkildsenNewBenchmarksModelling2023}.
+For the class specified below, assume that $R$ has a positive lower bound on this compact interval. Then
+\begin{equation}
+ z_v-t=-\log R(a_t)+O_J(t^{-1}+\lambda t^2).
+ \label{eq:shift}
+\end{equation}
+Constants may depend on the profile and the compact interval. The two first-zero positions give $\widehat\rho_\kappa(q_C)=1-\exp[-(z_v-t)]+O_J(t^{-1}+\lambda t^2)$ without fitting the leading contact coefficient. In wave number the shift is $(z_v-t)/q_C+O(q_C^{-3})$.
+
+The potentials $rv_E=(1+x/2)e^{-x}$ and $rv_H=(1+2x/3+x^2/6)e^{-x}$ with $x=\kappa r$ arise from normalized sources proportional to $e^{-x}$ and $x e^{-x}$, respectively. Both potentials are positive, decreasing and bounded by $1/r$. Evaluating the standard radial Fourier transform for these exponential sources \cite[Sec.~2]{kleemissRefinementXrayElectron2024} gives, with $p=a^2/(1+a^2)$, the form factors $p^2$ and $p^2(4p-1)/3$. At $a=1/\sqrt5$, Eq.~\eqref{eq:shift} gives leading shifts of $\log(36/35)$ and $-\log(325/324)$. At $a=1$ it gives $\log(4/3)$ and $\log(12/11)$. The Fourier transform of the hollow source vanishes at $q=\sqrt3\,\kappa$. Equation~\eqref{eq:shift} then gives a limiting reversal of the many-body first-zero displacement at $a_*=1/\sqrt3$. For a different smooth cloud, $v=\mathrm{erfc}(\mu r)/r$, taking $\mu/q_C=1/2$ gives $-\log(1-e^{-1})$.
+
+For fixed $\mu>0$, the difference from $1/r$ is smooth in the Cartesian pair coordinate. Its rapidly decreasing first-order Fourier response gives a first-zero shift smaller than any inverse power of $t$ in the fixed-range expansion. At fixed $\kappa$, finite-core profiles obey $t^2(z_v-t)\to-2\pi\rho_\kappa'(0^+)$ under the radial regularity conditions of the local coalescence expansion. For $E,H$ the fixed-range ratio of advance and delay magnitudes, $(z_E-t)/(t-z_H)$, is $3+6\kappa^2/t+O(t^{-2})$.
+
+\begin{center}
+\includegraphics[width=.94\linewidth]{crossover.pdf}
+\end{center}
+\noindent\textit{Screening scale and first-zero shift.} Curves give the weak-coupling limits. Off-axis symbols show computed enclosures of $z_v-t$ at $\lambda=10^{-12}$. Each horizontal bracket on the zero line encloses at least one value of $\kappa/q_C$ at which the hollow and bare first zeros coincide. The vertical dotted line marks the limiting threshold.
+
+\paragraph{Why a high-momentum coefficient locates a first zero.}
+Gori-Giorgi et al.\ modeled spin-resolved structure factors of the three-dimensional electron gas with exponential and algebraic terms \cite{gori-giorgiAnalyticStaticStructure2000}. Orel et al.\ used the contact and a local-density approximation to predict the large-momentum opposite-spin structure factor in a two-dimensional trap \cite[\href{https://arxiv.org/pdf/1109.6417v2}{author manuscript}, Sec.~V.B]{orelDensityDistributionTrapped2011}. Locating a first positive zero here requires control of $D$ at every smaller positive wave number.
+
+Consider $0\le v_\kappa\le1/r$ admitting a Gaussian superposition
+$(2/\sqrt\pi)\int_0^\infty W(\kappa^2/4A^2)e^{-A^2r^2}\,dA$, with bounded, almost everywhere continuous $W$. The oscillator Mehler kernel for a source pair and a measured pair has exponent $-z[1-\tau^2(1-\beta)c^2]$ with $\beta=(1+2A^2)^{-1}$, imaginary-time variable $0<\tau<1$, and unit pair-vector overlap $c$. Distinct pairs have $|c|\le1/2$. The finite low-shell projection contributes polynomial Gaussians. For the same pair the region $x=z(1-\tau^2)$, $y=z\beta$ finite carries the surviving response. The relative coordinates at both ends coalesce. The first-order response contains the same free-shell contact coefficient as the bare response. The remaining integral $\int_0^\infty e^{-y}W(a^2y)\,dy$ is precisely $R(a)$.
+
+For a uniform error bound, move the free reduced resolvent to the measured state. Conjugation by $e^{iq r_z}$ adds $q^2-2iq\partial_{r_z}$ to the oscillator, since the physical pair kinetic energy is $-\Delta_r$. Its large-$q$ inverse on the boosted free state starts with $q^{-2}$ times the state. The residual of a finite expansion can be bounded by arbitrarily high inverse powers on this polynomial Gaussian. Convolution of the free densities with $\widehat v_\kappa(q)$ has a controlled moment expansion because $|\partial_{\bf q}^j\widehat v_\kappa|\le C_j q^{-2-j}$ uniformly. The first-order readout is consequently $K_J z^{-2}[R(\kappa/q)+O_J(z^{-1})]$ with derivative $O_J(z^{-3})$. The Coulomb bound and the closed-shell gap give a uniform absolute $O_J(\lambda^2)$ state-expansion error for the readout and its first two wave-number derivatives. At sufficiently weak coupling the curvature remains negative near the origin, so $D(q)<0$ for all sufficiently small $q>0$. Free negativity on compact intervals and the eventual decrease of $z^2e^{-z}P_J(z)$ then exclude roots up to $t-M$ for a sufficiently large fixed $M$. At $z=t+h$ the normalized readout $t^2D/(\lambda K_J)$ equals $R(a_t)-e^{-h}+O_J(t^{-1}+\lambda t^2)$ and its slope converges to $e^{-h}$ on compact intervals. This yields the true first zero in Eq.~\eqref{eq:shift}.
+
+Coalescence relations constrain local pair-density coefficients \cite{silanesCuspConditionsNonCoulombic2000,kurokawaGeneralCoalescenceConditions2014,karwowskiTwoparticleCoalescenceConditions2022}. Let $g_0+g_2r^2+\cdots$ be the free signed pair density for $D$. A second-order momentum expansion yields a finite-shell shift of the reversal. For bounded $b$ and $a_t=a_*+b/t$,
+\[
+ z_H-t=\frac1t\left(\frac{\sqrt3\,b}{32}-\frac{3g_2}{16g_0}\right)
+       +O_J(t^{-2}+\lambda t^2).
+\]
+The curvature of the free signed pair density, including its triplet contribution, enters the first finite-shell correction. For sufficiently weak coupling the hollow-source threshold is locally unique near $1/\sqrt3$.
+
+\paragraph{Ground-state tests.}
+At $\lambda=10^{-12}$ the eight-electron bare root is near $41.345243$. For $\kappa=65/16$, $z_H\in(41.3435070,41.3435073)$ and $z_E\in(41.3894021,41.3894024)$. For $\kappa=291/32$, $z_H\in(41.4839425,41.4839427)$ and $z_E\in(41.7201461,41.7201463)$. The two ranges thus give $z_H<t<z_E$ and $t<z_H<z_E$, respectively. For twenty electrons at $\kappa=69/16$ the radial bounds give $z_H<t<z_E$. At cutoffs 128 and 144 the radial calculation bounds the omitted oscillator strengths, the terms from distinct pairs and the finite-coupling remainder. Each cutoff gives a continuous negative interval from $q=0^+$ to the root bracket and a positive slope throughout the bracket.
+
+Interpolation in $\kappa$ with a bound on the second derivative of the source extends these controls across each stated parameter interval. At its endpoints $D_H(t)$ has opposite signs. Continuity therefore gives at least one $z_H=t$ in each of the eight- and twenty-electron shells at $\lambda=10^{-12}$. The certified $a_t$ brackets are $(0.48781,0.48890)$ for eight electrons and $(0.47551,0.47649)$ for twenty. The first curvature correction moves the estimates from $0.57735$ to $0.49402$ and $0.48616$, respectively. Both estimates lie above their certified brackets. The number of coincidences within either bracket remains open.
+
+An independent eight-electron calculation contracts all 784 ordered combinations of a measured pair and a source pair in the first-order response. Together with a separate Hardy bound on the ground-state remainder, it verifies $D_E<0<D_H$ at one common wave number for $\lambda=10^{-12}$ and $\kappa=65/16$. At this point, specified by $z=41.345243$ inside the bare-root bracket, it gives $D_E\in[-1.266862,-1.265661]\times10^{-17}$ and $D_H\in[5.01168,5.13169]\times10^{-19}$.
+
+The largest leading-order advance for this hollow profile has magnitude $0.003082$ in $q^2/2$. For $N=8$ and fixed $\kappa=1$, bands of full width $\Delta q=4.376\times10^{-6}$, centered separately for each coupling, give common absolute margins $\inf_{q\in I}\min(-D_E,D_H)$ above $8.14\times10^{-18}$ at $\lambda=10^{-10}$ and $2.0719\times10^{-16}$ at $\lambda=10^{-8}$, where $I$ denotes the corresponding band. The latter band is centered at $q_0=7.868606890879$. A normalized one-dimensional Gaussian in scalar wave number, centered at $k=q_0/\ell_0$ with $\sigma_k\ell_0\le2.49\times10^{-7}$, gives a convolved margin above $1.3387\times10^{-16}$. At $\lambda=10^{-6}$ both readout intervals over the corresponding band include zero, leaving their signs undetermined.
+
+\paragraph{Interpretation.}
+In a homogeneous passive medium the static reducible density response satisfies $\chi(q,0)\le0$ and the test-charge interaction obeys $\widehat W/v_0=1+v_0\chi\le1$ for the same bare background \cite[\href{https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=620441}{NIST author manuscript}, Eqs.~(5), (7a) and (8a)]{pennTotaldielectricfunctionApproachElectron1995}. Moldabekov et al.\ use this response to construct the static test-charge potential of the uniform electron gas \cite[\href{https://arxiv.org/pdf/2009.09180v1}{author manuscript}, Sec.~3, Eqs.~(5)--(8)]{moldabekovScreeningTestCharge2022}. For $q>\sqrt3\kappa$, the prescribed hollow interaction has $\widehat v_H/v_0>1$, exceeding the static test-charge bound for a homogeneous passive medium with the same bare interaction. In the overlap with the fixed-range theorem, an integrable, nonnegative Fourier transform of the screening density implies $\rho(0)\ge\rho(r)$ and a nonnegative limiting coefficient $-2\pi\rho'(0^+)$. When the central slope vanishes, higher orders are needed to determine the direction of the shift.
+
+Bragg spectra in a strongly interacting atomic gas provide a precedent for separating the spin and density channels \cite{hoinkaDynamicSpinResponse2012}. Applying the present reading to a prepared closed shell would require a calibrated interaction and probe response. In the centered-Gaussian example, a sufficient absolute channel-error budget is $\epsilon_S+3\epsilon_C/28<1.3387\times10^{-16}$. With $a_B^*$ and the physical screening length fixed, tightening the trap drives $\kappa/q_C$ to zero. Following the joint limit at a positive ratio requires independent control of the interaction range.
+
+The matched first zeros give a theoretical readout of one Fourier component of the prescribed interaction in the joint weak-coupling limit. At $\lambda=10^{-12}$, continuous radial bounds establish at least one hollow--bare first-zero coincidence in the stated parameter interval for each of the eight- and twenty-electron shells. The independent eight-electron contraction verifies opposite signs for the solid and hollow sources at one common wave number.
+\printbibliography
+\end{document}

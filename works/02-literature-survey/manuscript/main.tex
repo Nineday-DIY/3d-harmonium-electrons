@@ -1,0 +1,44 @@
+% !TEX program = xelatex
+% !TeX TXS-program:bibliography = txs:///biber
+% !TeX TXS-program:quick = txs:///compile | txs:///bibliography | txs:///compile | txs:///compile | txs:///view
+\documentclass[UTF8,fontset=fandol,a4paper,11pt]{ctexart}
+% FreeSerif includes the extended Latin characters used in author names.
+\setmainfont{FreeSerif}[Extension=.otf,UprightFont=*,BoldFont=FreeSerifBold,ItalicFont=FreeSerifItalic,BoldItalicFont=FreeSerifBoldItalic]
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,bm,booktabs,tabularx,longtable,array,enumitem}
+\usepackage[backend=biber,style=numeric,sorting=none,giveninits=true,maxbibnames=20]{biblatex}
+\addbibresource{references.bib}
+% Journal articles use DOI; reading-version URLs remain in evidence records.
+% Online preprints retain their versioned arXiv URLs.
+\AtEveryBibitem{\ifentrytype{article}{\iffieldundef{doi}{}{\clearfield{url}\clearfield{urlyear}\clearfield{urlmonth}\clearfield{urlday}}}{}}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{183D4A}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark,fancyhdr,tocloft}
+\setlength{\cftbeforesecskip}{0pt}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\hypersetup{pdftitle={谐振束缚库仑电子体系：二维量子点与三维 harmonium 文献调查（原文补核修订版）},pdfsubject={二维与三维，解析与数值基准、低激发、响应、密度及经典大粒子数；原文补核}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small 谐振束缚库仑电子体系}\fancyhead[R]{\small 文献调查}\fancyfoot[C]{\thepage}
+\setlength{\parskip}{3pt}\setlength{\emergencystretch}{3em}
+\setlist{nosep,leftmargin=2em}
+\allowdisplaybreaks[2]
+\newcommand{\dd}{\mathop{}\!\mathrm d}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\rvec}{\mathbf r}
+\newcommand{\pvec}{\mathbf p}
+\newcommand{\modelnote}[1]{\par\noindent\textbf{模型与证据边界：}#1\par}
+\title{\color{ink}谐振束缚库仑电子体系\\[5pt]\large 二维量子点与三维 harmonium 的文献调查\\[5pt]原文补核修订版}
+\author{Haoran Gu\\\texttt{guhr2023@lzu.edu.cn}}
+\date{检索截止：2026年11月9日（Asia/Shanghai）}
+\begin{document}
+\maketitle
+\begin{abstract}
+共同谐振阱中的排斥库仑电子体系连接了半导体量子点、有限体系的维格纳局域化、量子化学基准及多体计算方法。本文以二维和三维运动、保留$1/r$相互作用的模型为共同对象，将特殊解析态与连续参数求值、零场壳层与自旋、高场复合费米子与旋转电子分子、三维精细基准与更多电子近似计算相联系。本次依原件补核早期解析与密度泛函、六电子低谱、三维有限温交换和经典大粒子数极限，并加入内部单极谱矩与自由转动密度的比较。重点区分能量准确度与细小能隙、谱矩上界与真实峰位、量子满壳层与经典几何壳层；对原文中发现的局部公式或概括与数据不一致之处明确限定使用范围。既有Web of Science题录筛查用于定向补漏，正文注明实际版本和所核范围。少量早期原文、独立勘误及广泛引文覆盖仍待补充，本报告不宣称穷尽领域或认证作者的全部数值计算。
+\end{abstract}
+\clearpage
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
+\input{text.tex}
+\clearpage
+\printbibliography[heading=bibintoc,title={参考文献}]
+\end{document}

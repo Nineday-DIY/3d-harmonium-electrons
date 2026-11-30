@@ -1,0 +1,25 @@
+\newif\ifderivationdetail
+\derivationdetailtrue
+\documentclass[UTF8,fontset=fandol,a4paper,11pt]{ctexart}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,bm,booktabs,tabularx,comment}
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+\addbibresource{references.bib}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{plain}
+\setlength{\parskip}{3pt}
+\emergencystretch=2em
+\allowdisplaybreaks[2]
+\newcommand{\dd}{\mathop{}\!\mathrm d}
+\newcommand{\DerivationVersion}{\ifderivationdetail 详细推导\else 思路流程\fi}
+\newcommand{\derivationstep}[2]{\section*{#1\quad #2}\phantomsection
+  \addcontentsline{toc}{section}{#1 #2}}
+\newcommand{\reason}[1]{\par\noindent\textbf{思路。}#1\par}
+\newcommand{\condition}[1]{\par\noindent\textbf{条件。}#1\par}
+\ifderivationdetail
+  \includecomment{detailcalc}
+\else
+  \excludecomment{detailcalc}
+\fi
+
+\input{content.tex}

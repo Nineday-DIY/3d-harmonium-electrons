@@ -1,0 +1,9 @@
+cff-version: "1.2.0"
+message: "For an individual work, use the citation on its work page."
+title: "三维谐振束缚库仑电子（3d-harmonium-electrons）"
+authors:
+  - family-names: "Gu"
+    given-names: "Haoran"
+    email: "guhr2023@lzu.edu.cn"
+url: "https://github.com/Nineday-DIY/3d-harmonium-electrons"
+version: "v1"

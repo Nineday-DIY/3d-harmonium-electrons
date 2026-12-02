@@ -1,0 +1,255 @@
+[
+  {
+    "t": 16.0,
+    "h": 0.0625,
+    "strength": 1,
+    "sector": "quartet",
+    "E": 3.2539628057734378,
+    "spectrum": [
+      [
+        3.2539628057734378,
+        0.0
+      ],
+      [
+        3.3628816776407975,
+        0.0
+      ],
+      [
+        3.3999726230054623,
+        0.0
+      ]
+    ],
+    "phase_shift": 0.5,
+    "bessel_order": 3,
+    "phase_fraction": 1.0,
+    "log_observable": -43.43024519377974,
+    "log_single_pair_jacobi_integral": -34.76590543678043,
+    "action_proxy": 2.7143903246112338,
+    "trace_signed_fraction": -0.9999999999999999,
+    "permutation_residual": 0.0,
+    "physical_exchange_residual": 2.493908454800558e-15,
+    "spin_raising_residual": 0.0,
+    "scaled_algebraic_residual": 6.4026917225601696e-15,
+    "physical_norm": 2525.8047103270387,
+    "transpose_defect": 1.7510595973236927e-05,
+    "mesh": [
+      0.0,
+      0.00390625,
+      0.01171875,
+      0.03515625,
+      0.1,
+      0.21,
+      0.34,
+      0.49,
+      0.62,
+      0.75,
+      0.88,
+      1.02,
+      1.18,
+      1.27,
+      1.37,
+      1.49,
+      1.6,
+      1.91,
+      2.32
+    ],
+    "degree": 4,
+    "quadrature": 7,
+    "cells": 1140,
+    "dof": 64824,
+    "nnz": 12071896,
+    "assembly_seconds": 8.634400599999935,
+    "factor_seconds": 13.292579200002365,
+    "elapsed_seconds": 27.7834950999968
+  },
+  {
+    "t": 12.0,
+    "h": 0.08333333333333333,
+    "strength": 1,
+    "sector": "quartet",
+    "E": 3.3001279907052075,
+    "spectrum": [
+      [
+        3.3001279907052075,
+        0.0
+      ],
+      [
+        3.445672948320676,
+        0.0
+      ],
+      [
+        3.492577695318589,
+        0.0
+      ]
+    ],
+    "phase_shift": 0.5,
+    "bessel_order": 3,
+    "phase_fraction": 1.0,
+    "log_observable": -31.29731802286213,
+    "log_single_pair_jacobi_integral": -23.352183446992264,
+    "action_proxy": 2.6081098352385106,
+    "trace_signed_fraction": 0.9999999999999997,
+    "permutation_residual": 0.0,
+    "physical_exchange_residual": 2.827049754880983e-15,
+    "spin_raising_residual": 0.0,
+    "scaled_algebraic_residual": 1.1844287347215341e-14,
+    "physical_norm": 3731.143634653507,
+    "transpose_defect": 1.5583707282220052e-05,
+    "mesh": [
+      0.0,
+      0.006944444444444444,
+      0.020833333333333332,
+      0.0625,
+      0.1,
+      0.21,
+      0.34,
+      0.49,
+      0.62,
+      0.75,
+      0.88,
+      1.02,
+      1.18,
+      1.27,
+      1.37,
+      1.49,
+      1.6,
+      1.91,
+      2.32
+    ],
+    "degree": 4,
+    "quadrature": 7,
+    "cells": 1140,
+    "dof": 64824,
+    "nnz": 12071896,
+    "assembly_seconds": 6.647098699992057,
+    "factor_seconds": 6.609534200004418,
+    "elapsed_seconds": 18.850830499999574
+  },
+  {
+    "t": 8.0,
+    "h": 0.125,
+    "strength": 1,
+    "sector": "quartet",
+    "E": 3.3952621521169046,
+    "spectrum": [
+      [
+        3.3952621521169046,
+        0.0
+      ],
+      [
+        3.614711553290754,
+        0.0
+      ],
+      [
+        3.684412305425411,
+        0.0
+      ]
+    ],
+    "phase_shift": 0.5,
+    "bessel_order": 3,
+    "phase_fraction": 1.0,
+    "log_observable": -19.703770078397813,
+    "log_single_pair_jacobi_integral": -12.77229827279836,
+    "action_proxy": 2.4629712597997266,
+    "trace_signed_fraction": -0.9999999999999993,
+    "permutation_residual": 0.0,
+    "physical_exchange_residual": 2.249221923893485e-15,
+    "spin_raising_residual": 0.0,
+    "scaled_algebraic_residual": 3.087248760595293e-13,
+    "physical_norm": 6494.032368229918,
+    "transpose_defect": 2.194717698564775e-06,
+    "mesh": [
+      0.0,
+      0.015625,
+      0.046875,
+      0.1,
+      0.140625,
+      0.21,
+      0.34,
+      0.49,
+      0.62,
+      0.75,
+      0.88,
+      1.02,
+      1.18,
+      1.265625,
+      1.27,
+      1.37,
+      1.49,
+      1.6,
+      1.91,
+      2.32
+    ],
+    "degree": 4,
+    "quadrature": 7,
+    "cells": 1330,
+    "dof": 76076,
+    "nnz": 14278432,
+    "assembly_seconds": 11.34710030000133,
+    "factor_seconds": 12.627997399991727,
+    "elapsed_seconds": 34.80438149999827
+  },
+  {
+    "t": 10.0,
+    "h": 0.1,
+    "strength": 1,
+    "sector": "quartet",
+    "E": 3.3377020875129144,
+    "spectrum": [
+      [
+        3.3377020875129144,
+        0.0
+      ],
+      [
+        3.512689669753974,
+        0.0
+      ],
+      [
+        3.567687365346287,
+        0.0
+      ]
+    ],
+    "phase_shift": 0.5,
+    "bessel_order": 3,
+    "phase_fraction": 1.0,
+    "log_observable": -25.40747312739617,
+    "log_single_pair_jacobi_integral": -17.918142443511194,
+    "action_proxy": 2.540747312739617,
+    "trace_signed_fraction": -1.0000000000000007,
+    "permutation_residual": 0.0,
+    "physical_exchange_residual": 2.6476281178902605e-15,
+    "spin_raising_residual": 0.0,
+    "scaled_algebraic_residual": 1.839475591145685e-14,
+    "physical_norm": 4799.792752236999,
+    "transpose_defect": 1.3873447323124249e-05,
+    "mesh": [
+      0.0,
+      0.010000000000000002,
+      0.030000000000000006,
+      0.09000000000000002,
+      0.1,
+      0.21,
+      0.34,
+      0.49,
+      0.62,
+      0.75,
+      0.88,
+      1.02,
+      1.18,
+      1.27,
+      1.37,
+      1.49,
+      1.6,
+      1.91,
+      2.32
+    ],
+    "degree": 4,
+    "quadrature": 7,
+    "cells": 1140,
+    "dof": 64824,
+    "nnz": 12071896,
+    "assembly_seconds": 9.077975699998206,
+    "factor_seconds": 8.787015800000518,
+    "elapsed_seconds": 25.464475800006767
+  }
+]

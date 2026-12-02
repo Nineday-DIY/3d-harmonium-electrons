@@ -1,0 +1,487 @@
+source	model	log_b	lambda	d	observable	estimate	low	high	interval_kind
+bounds/spectra.json	hard			0.0	E(S=0)		6.5	6.5	spectral_enclosure
+bounds/spectra.json	hard			0.0	E(S=1)		6.5	6.5	spectral_enclosure
+bounds/spectra.json	hard			0.0	E(S=2)		7.5	7.5	spectral_enclosure
+bounds/spectra.json	hard			0.0	Delta		1.0	1.0	spectral_enclosure
+bounds/spectra.json	hard			0.3	E(S=0)		6.5	7.5014	spectral_enclosure
+bounds/spectra.json	hard			0.3	E(S=1)		6.7803	7.34	spectral_enclosure
+bounds/spectra.json	hard			0.3	E(S=2)		7.5398	7.6562	spectral_enclosure
+bounds/spectra.json	hard			0.3	Delta		0.1996	1.1563	spectral_enclosure
+bounds/spectra.json	hard			0.34	E(S=0)		6.5	7.7169	spectral_enclosure
+bounds/spectra.json	hard			0.34	E(S=1)		6.8332	7.5158	spectral_enclosure
+bounds/spectra.json	hard			0.34	E(S=2)		7.5638	7.712	spectral_enclosure
+bounds/spectra.json	hard			0.34	Delta		0.0478	1.2121	spectral_enclosure
+bounds/spectra.json	hard			0.346	E(S=0)		6.5	7.7513	spectral_enclosure
+bounds/spectra.json	hard			0.346	E(S=1)		6.8416	7.5453	spectral_enclosure
+bounds/spectra.json	hard			0.346	E(S=2)		7.568	7.7224	spectral_enclosure
+bounds/spectra.json	hard			0.346	Delta		0.0225	1.2225	spectral_enclosure
+bounds/spectra.json	hard			0.35	E(S=0)		6.5	7.7745	spectral_enclosure
+bounds/spectra.json	hard			0.35	E(S=1)		6.8472	7.5653	spectral_enclosure
+bounds/spectra.json	hard			0.35	E(S=2)		7.5707	7.7294	spectral_enclosure
+bounds/spectra.json	hard			0.35	Delta		0.0052	1.2295	spectral_enclosure
+bounds/spectra.json	hard			0.3510000000000001	E(S=0)		6.5	7.7803	spectral_enclosure
+bounds/spectra.json	hard			0.3510000000000001	E(S=1)		6.8488	7.5703	spectral_enclosure
+bounds/spectra.json	hard			0.3510000000000001	E(S=2)		7.5716	7.7312	spectral_enclosure
+bounds/spectra.json	hard			0.3510000000000001	Delta		0.0012	1.2313	spectral_enclosure
+bounds/spectra.json	hard			0.352	E(S=0)		6.5	7.7861	spectral_enclosure
+bounds/spectra.json	hard			0.352	E(S=1)		6.85	7.5753	spectral_enclosure
+bounds/spectra.json	hard			0.352	E(S=2)		7.5722	7.733	spectral_enclosure
+bounds/spectra.json	hard			0.352	Delta		-0.0032	1.2331	spectral_enclosure
+bounds/spectra.json	hard			0.36	E(S=0)		6.5031	7.8335	spectral_enclosure
+bounds/spectra.json	hard			0.36	E(S=1)		6.8614	7.6161	spectral_enclosure
+bounds/spectra.json	hard			0.36	E(S=2)		7.5779	7.7477	spectral_enclosure
+bounds/spectra.json	hard			0.36	Delta		-0.0383	1.2447	spectral_enclosure
+bounds/spectra.json	hard			0.5	E(S=0)		6.7738	8.8207	spectral_enclosure
+bounds/spectra.json	hard			0.5	E(S=1)		7.0868	8.4785	spectral_enclosure
+bounds/spectra.json	hard			0.5	E(S=2)		7.7126	8.1023	spectral_enclosure
+bounds/spectra.json	hard			0.5	Delta		-0.766	1.3286	spectral_enclosure
+bounds/spectra.json	hard			1.0	E(S=0)		8.0877	14.7844	spectral_enclosure
+bounds/spectra.json	hard			1.0	E(S=1)		8.2877	13.8617	spectral_enclosure
+bounds/spectra.json	hard			1.0	E(S=2)		8.6878	11.1963	spectral_enclosure
+bounds/spectra.json	hard			1.0	Delta		-5.174	3.1087	spectral_enclosure
+bounds/spectra.json	hard			2.0	E(S=0)		12.0579	25.4851	spectral_enclosure
+bounds/spectra.json	hard			2.0	E(S=1)		12.1575	25.4851	spectral_enclosure
+bounds/spectra.json	hard			2.0	E(S=2)		12.3569	25.3071	spectral_enclosure
+bounds/spectra.json	hard			2.0	Delta		-13.1283	13.2493	spectral_enclosure
+bounds/spectra.json	hard			4.0	E(S=0)		24.4689	41.6104	spectral_enclosure
+bounds/spectra.json	hard			4.0	E(S=1)		24.508	41.6104	spectral_enclosure
+bounds/spectra.json	hard			4.0	E(S=2)		24.586	41.6104	spectral_enclosure
+bounds/spectra.json	hard			4.0	Delta		-17.0245	17.1416	spectral_enclosure
+bounds/spectra.json	hard			8.0	E(S=0)		66.5041	90.2056	spectral_enclosure
+bounds/spectra.json	hard			8.0	E(S=1)		66.5167	90.2056	spectral_enclosure
+bounds/spectra.json	hard			8.0	E(S=2)		66.5419	90.2056	spectral_enclosure
+bounds/spectra.json	hard			8.0	Delta		-23.6638	23.7016	spectral_enclosure
+bounds/spectra.json	yukawa	4	2086.53994890747	0.2	E(S=0)		6.5	7.9395	spectral_enclosure
+bounds/spectra.json	yukawa	4	2086.53994890747	0.2	E(S=1)		6.5573	7.7781	spectral_enclosure
+bounds/spectra.json	yukawa	4	2086.53994890747	0.2	E(S=2)		7.5	8.0943	spectral_enclosure
+bounds/spectra.json	yukawa	4	2086.53994890747	0.2	Delta		-0.2782	1.5944	spectral_enclosure
+bounds/spectra.json	yukawa	4	718.148767203983	0.5	E(S=0)		6.5	11.6367	spectral_enclosure
+bounds/spectra.json	yukawa	4	718.148767203983	0.5	E(S=1)		6.7795	11.0305	spectral_enclosure
+bounds/spectra.json	yukawa	4	718.148767203983	0.5	E(S=2)		7.5341	9.5778	spectral_enclosure
+bounds/spectra.json	yukawa	4	718.148767203983	0.5	Delta		-3.4965	3.0779	spectral_enclosure
+bounds/spectra.json	yukawa	4	313.88647815877687	1.0	E(S=0)		7.2185	19.4837	spectral_enclosure
+bounds/spectra.json	yukawa	4	313.88647815877687	1.0	E(S=1)		7.4848	18.418	spectral_enclosure
+bounds/spectra.json	yukawa	4	313.88647815877687	1.0	E(S=2)		8.0173	14.9409	spectral_enclosure
+bounds/spectra.json	yukawa	4	313.88647815877687	1.0	Delta		-10.4008	7.7225	spectral_enclosure
+bounds/spectra.json	yukawa	4	133.63127409893855	2.0	E(S=0)		9.7953	28.4006	spectral_enclosure
+bounds/spectra.json	yukawa	4	133.63127409893855	2.0	E(S=1)		9.9482	28.4006	spectral_enclosure
+bounds/spectra.json	yukawa	4	133.63127409893855	2.0	E(S=2)		10.2539	28.3074	spectral_enclosure
+bounds/spectra.json	yukawa	4	133.63127409893855	2.0	Delta		-18.1468	18.5122	spectral_enclosure
+bounds/spectra.json	yukawa	4	54.598150033144215	4.0	E(S=0)		15.5862	38.2945	spectral_enclosure
+bounds/spectra.json	yukawa	4	54.598150033144215	4.0	E(S=1)		15.6749	38.2945	spectral_enclosure
+bounds/spectra.json	yukawa	4	54.598150033144215	4.0	E(S=2)		15.8522	38.2945	spectral_enclosure
+bounds/spectra.json	yukawa	4	54.598150033144215	4.0	Delta		-22.4424	22.7084	spectral_enclosure
+bounds/spectra.json	yukawa	4	20.67009503249621	8.0	E(S=0)		21.6528	48.43	spectral_enclosure
+bounds/spectra.json	yukawa	4	20.67009503249621	8.0	E(S=1)		21.7276	48.43	spectral_enclosure
+bounds/spectra.json	yukawa	4	20.67009503249621	8.0	E(S=2)		21.877	48.43	spectral_enclosure
+bounds/spectra.json	yukawa	4	20.67009503249621	8.0	Delta		-26.5531	26.7773	spectral_enclosure
+bounds/spectra.json	yukawa	8	180390.90599748943	0.2	E(S=0)		6.5	7.5487	spectral_enclosure
+bounds/spectra.json	yukawa	8	180390.90599748943	0.2	E(S=1)		6.5739	7.3873	spectral_enclosure
+bounds/spectra.json	yukawa	8	180390.90599748943	0.2	E(S=2)		7.5	7.7035	spectral_enclosure
+bounds/spectra.json	yukawa	8	180390.90599748943	0.2	Delta		0.1126	1.2036	spectral_enclosure
+bounds/spectra.json	yukawa	8	66177.87200767337	0.5	E(S=0)		6.5	10.5586	spectral_enclosure
+bounds/spectra.json	yukawa	8	66177.87200767337	0.5	E(S=1)		6.8193	10.0906	spectral_enclosure
+bounds/spectra.json	yukawa	8	66177.87200767337	0.5	E(S=2)		7.5497	9.1964	spectral_enclosure
+bounds/spectra.json	yukawa	8	66177.87200767337	0.5	Delta		-2.541	2.6965	spectral_enclosure
+bounds/spectra.json	yukawa	8	30809.970383104614	1.0	E(S=0)		7.3008	18.3545	spectral_enclosure
+bounds/spectra.json	yukawa	8	30809.970383104614	1.0	E(S=1)		7.5546	17.2888	spectral_enclosure
+bounds/spectra.json	yukawa	8	30809.970383104614	1.0	E(S=2)		8.062	14.0996	spectral_enclosure
+bounds/spectra.json	yukawa	8	30809.970383104614	1.0	Delta		-9.2269	6.7989	spectral_enclosure
+bounds/spectra.json	yukawa	8	14256.370689530617	2.0	E(S=0)		10.0417	27.8734	spectral_enclosure
+bounds/spectra.json	yukawa	8	14256.370689530617	2.0	E(S=1)		10.1784	27.8734	spectral_enclosure
+bounds/spectra.json	yukawa	8	14256.370689530617	2.0	E(S=2)		10.4515	27.8734	spectral_enclosure
+bounds/spectra.json	yukawa	8	14256.370689530617	2.0	Delta		-17.422	17.8318	spectral_enclosure
+bounds/spectra.json	yukawa	8	6548.40179436425	4.0	E(S=0)		18.1767	41.9498	spectral_enclosure
+bounds/spectra.json	yukawa	8	6548.40179436425	4.0	E(S=1)		18.238	41.9498	spectral_enclosure
+bounds/spectra.json	yukawa	8	6548.40179436425	4.0	E(S=2)		18.3604	41.9498	spectral_enclosure
+bounds/spectra.json	yukawa	8	6548.40179436425	4.0	Delta		-23.5895	23.7732	spectral_enclosure
+bounds/spectra.json	yukawa	8	2980.9579870417283	8.0	E(S=0)		38.6319	70.0418	spectral_enclosure
+bounds/spectra.json	yukawa	8	2980.9579870417283	8.0	E(S=1)		38.6591	70.0418	spectral_enclosure
+bounds/spectra.json	yukawa	8	2980.9579870417283	8.0	E(S=2)		38.7133	70.0418	spectral_enclosure
+bounds/spectra.json	yukawa	8	2980.9579870417283	8.0	Delta		-31.3286	31.41	spectral_enclosure
+bounds/spectra.json	yukawa	16	916891064.4639555	0.2	E(S=0)		6.5	7.4058	spectral_enclosure
+bounds/spectra.json	yukawa	16	916891064.4639555	0.2	E(S=1)		6.5924	7.2692	spectral_enclosure
+bounds/spectra.json	yukawa	16	916891064.4639555	0.2	E(S=2)		7.5	7.6571	spectral_enclosure
+bounds/spectra.json	yukawa	16	916891064.4639555	0.2	Delta		0.2307	1.1572	spectral_enclosure
+bounds/spectra.json	yukawa	16	349621563.74882144	0.5	E(S=0)		6.523	10.0303	spectral_enclosure
+bounds/spectra.json	yukawa	16	349621563.74882144	0.5	E(S=1)		6.8744	9.5623	spectral_enclosure
+bounds/spectra.json	yukawa	16	349621563.74882144	0.5	E(S=2)		7.577	8.6681	spectral_enclosure
+bounds/spectra.json	yukawa	16	349621563.74882144	0.5	Delta		-1.9854	2.1452	spectral_enclosure
+bounds/spectra.json	yukawa	16	168314904.76828572	1.0	E(S=0)		7.4565	17.2348	spectral_enclosure
+bounds/spectra.json	yukawa	16	168314904.76828572	1.0	E(S=1)		7.696	16.1691	spectral_enclosure
+bounds/spectra.json	yukawa	16	168314904.76828572	1.0	E(S=2)		8.1748	12.9799	spectral_enclosure
+bounds/spectra.json	yukawa	16	168314904.76828572	1.0	Delta		-7.9944	5.5235	spectral_enclosure
+bounds/spectra.json	yukawa	16	80902506.29237653	2.0	E(S=0)		10.4199	27.224	spectral_enclosure
+bounds/spectra.json	yukawa	16	80902506.29237653	2.0	E(S=1)		10.5455	27.224	spectral_enclosure
+bounds/spectra.json	yukawa	16	80902506.29237653	2.0	E(S=2)		10.7968	27.224	spectral_enclosure
+bounds/spectra.json	yukawa	16	80902506.29237653	2.0	Delta		-16.4273	16.8042	spectral_enclosure
+bounds/spectra.json	yukawa	16	38819962.78176919	4.0	E(S=0)		19.8102	43.0279	spectral_enclosure
+bounds/spectra.json	yukawa	16	38819962.78176919	4.0	E(S=1)		19.8619	43.0279	spectral_enclosure
+bounds/spectra.json	yukawa	16	38819962.78176919	4.0	E(S=2)		19.9654	43.0279	spectral_enclosure
+bounds/spectra.json	yukawa	16	38819962.78176919	4.0	Delta		-23.0626	23.2178	spectral_enclosure
+bounds/spectra.json	yukawa	16	18592248.308076072	8.0	E(S=0)		49.3272	82.858	spectral_enclosure
+bounds/spectra.json	yukawa	16	18592248.308076072	8.0	E(S=1)		49.3456	82.858	spectral_enclosure
+bounds/spectra.json	yukawa	16	18592248.308076072	8.0	E(S=2)		49.3826	82.858	spectral_enclosure
+bounds/spectra.json	yukawa	16	18592248.308076072	8.0	Delta		-33.4755	33.5309	spectral_enclosure
+bounds/spectra.json	erfc	4	698.6164458602542	0.2	E(S=0)		6.5	7.3696	spectral_enclosure
+bounds/spectra.json	erfc	4	698.6164458602542	0.2	E(S=1)		6.5499	7.233	spectral_enclosure
+bounds/spectra.json	erfc	4	698.6164458602542	0.2	E(S=2)		7.5	7.6572	spectral_enclosure
+bounds/spectra.json	erfc	4	698.6164458602542	0.2	Delta		0.2668	1.1573	spectral_enclosure
+bounds/spectra.json	erfc	4	257.2506015691181	0.5	E(S=0)		6.5	9.942	spectral_enclosure
+bounds/spectra.json	erfc	4	257.2506015691181	0.5	E(S=1)		6.7249	9.551	spectral_enclosure
+bounds/spectra.json	erfc	4	257.2506015691181	0.5	E(S=2)		7.5092	8.6749	spectral_enclosure
+bounds/spectra.json	erfc	4	257.2506015691181	0.5	Delta		-2.0419	2.175	spectral_enclosure
+bounds/spectra.json	erfc	4	119.40004476352016	1.0	E(S=0)		6.923	16.2055	spectral_enclosure
+bounds/spectra.json	erfc	4	119.40004476352016	1.0	E(S=1)		7.217	15.2828	spectral_enclosure
+bounds/spectra.json	erfc	4	119.40004476352016	1.0	E(S=2)		7.805	12.5949	spectral_enclosure
+bounds/spectra.json	erfc	4	119.40004476352016	1.0	Delta		-7.4779	5.672	spectral_enclosure
+bounds/spectra.json	erfc	4	54.598150033144236	2.0	E(S=0)		8.7838	26.0511	spectral_enclosure
+bounds/spectra.json	erfc	4	54.598150033144236	2.0	E(S=1)		8.9613	26.0511	spectral_enclosure
+bounds/spectra.json	erfc	4	54.598150033144236	2.0	E(S=2)		9.316	26.0511	spectral_enclosure
+bounds/spectra.json	erfc	4	54.598150033144236	2.0	Delta		-16.7352	17.2674	spectral_enclosure
+bounds/spectra.json	erfc	4	24.395684613731195	4.0	E(S=0)		13.4864	35.289	spectral_enclosure
+bounds/spectra.json	erfc	4	24.395684613731195	4.0	E(S=1)		13.5884	35.289	spectral_enclosure
+bounds/spectra.json	erfc	4	24.395684613731195	4.0	E(S=2)		13.7924	35.289	spectral_enclosure
+bounds/spectra.json	erfc	4	24.395684613731195	4.0	Delta		-21.4967	21.8027	spectral_enclosure
+bounds/spectra.json	erfc	4	10.455852904103567	8.0	E(S=0)		18.2919	45.9809	spectral_enclosure
+bounds/spectra.json	erfc	4	10.455852904103567	8.0	E(S=1)		18.3862	45.9809	spectral_enclosure
+bounds/spectra.json	erfc	4	10.455852904103567	8.0	E(S=2)		18.575	45.9809	spectral_enclosure
+bounds/spectra.json	erfc	4	10.455852904103567	8.0	Delta		-27.406	27.6891	spectral_enclosure
+bounds/spectra.json	erfc	8	48980.26182273275	0.2	E(S=0)		6.5	7.2752	spectral_enclosure
+bounds/spectra.json	erfc	8	48980.26182273275	0.2	E(S=1)		6.5741	7.1386	spectral_enclosure
+bounds/spectra.json	erfc	8	48980.26182273275	0.2	E(S=2)		7.5	7.6007	spectral_enclosure
+bounds/spectra.json	erfc	8	48980.26182273275	0.2	Delta		0.3613	1.1008	spectral_enclosure
+bounds/spectra.json	erfc	8	18698.170064175334	0.5	E(S=0)		6.5	9.4651	spectral_enclosure
+bounds/spectra.json	erfc	8	18698.170064175334	0.5	E(S=1)		6.8012	9.0741	spectral_enclosure
+bounds/spectra.json	erfc	8	18698.170064175334	0.5	E(S=2)		7.5401	8.4966	spectral_enclosure
+bounds/spectra.json	erfc	8	18698.170064175334	0.5	Delta		-1.5341	1.9967	spectral_enclosure
+bounds/spectra.json	erfc	8	8994.582052123185	1.0	E(S=0)		7.1772	15.853	spectral_enclosure
+bounds/spectra.json	erfc	8	8994.582052123185	1.0	E(S=1)		7.4411	14.9303	spectral_enclosure
+bounds/spectra.json	erfc	8	8994.582052123185	1.0	E(S=2)		7.9691	12.2649	spectral_enclosure
+bounds/spectra.json	erfc	8	8994.582052123185	1.0	Delta		-6.9613	5.0878	spectral_enclosure
+bounds/spectra.json	erfc	8	4311.872946652774	2.0	E(S=0)		9.5271	26.0162	spectral_enclosure
+bounds/spectra.json	erfc	8	4311.872946652774	2.0	E(S=1)		9.6739	26.0162	spectral_enclosure
+bounds/spectra.json	erfc	8	4311.872946652774	2.0	E(S=2)		9.9676	25.8624	spectral_enclosure
+bounds/spectra.json	erfc	8	4311.872946652774	2.0	Delta		-16.0487	16.3354	spectral_enclosure
+bounds/spectra.json	erfc	8	2058.4982660913734	4.0	E(S=0)		16.7752	39.306	spectral_enclosure
+bounds/spectra.json	erfc	8	2058.4982660913734	4.0	E(S=1)		16.8404	39.306	spectral_enclosure
+bounds/spectra.json	erfc	8	2058.4982660913734	4.0	E(S=2)		16.9708	39.306	spectral_enclosure
+bounds/spectra.json	erfc	8	2058.4982660913734	4.0	Delta		-22.3353	22.5309	spectral_enclosure
+bounds/spectra.json	erfc	8	977.7452106062323	8.0	E(S=0)		36.886	67.9435	spectral_enclosure
+bounds/spectra.json	erfc	8	977.7452106062323	8.0	E(S=1)		36.9132	67.9435	spectral_enclosure
+bounds/spectra.json	erfc	8	977.7452106062323	8.0	E(S=2)		36.9673	67.9435	spectral_enclosure
+bounds/spectra.json	erfc	8	977.7452106062323	8.0	Delta		-30.9763	31.0576	spectral_enclosure
+bounds/spectra.json	erfc	16	194095210.38055533	0.2	E(S=0)		6.5	7.1951	spectral_enclosure
+bounds/spectra.json	erfc	16	194095210.38055533	0.2	E(S=1)		6.5973	7.0803	spectral_enclosure
+bounds/spectra.json	erfc	16	194095210.38055533	0.2	E(S=2)		7.5	7.5934	spectral_enclosure
+bounds/spectra.json	erfc	16	194095210.38055533	0.2	Delta		0.4196	1.0935	spectral_enclosure
+bounds/spectra.json	erfc	16	75698541.60883825	0.5	E(S=0)		6.5301	9.2759	spectral_enclosure
+bounds/spectra.json	erfc	16	75698541.60883825	0.5	E(S=1)		6.8801	8.8849	spectral_enclosure
+bounds/spectra.json	erfc	16	75698541.60883825	0.5	E(S=2)		7.58	8.3074	spectral_enclosure
+bounds/spectra.json	erfc	16	75698541.60883825	0.5	Delta		-1.305	1.7774	spectral_enclosure
+bounds/spectra.json	erfc	16	37097856.274744585	1.0	E(S=0)		7.4409	15.574	spectral_enclosure
+bounds/spectra.json	erfc	16	37097856.274744585	1.0	E(S=1)		7.6814	14.6513	spectral_enclosure
+bounds/spectra.json	erfc	16	37097856.274744585	1.0	E(S=2)		8.1623	11.9859	spectral_enclosure
+bounds/spectra.json	erfc	16	37097856.274744585	1.0	Delta		-6.4891	4.5451	spectral_enclosure
+bounds/spectra.json	erfc	16	18164982.6197381	2.0	E(S=0)		10.2669	25.8872	spectral_enclosure
+bounds/spectra.json	erfc	16	18164982.6197381	2.0	E(S=1)		10.395	25.8872	spectral_enclosure
+bounds/spectra.json	erfc	16	18164982.6197381	2.0	E(S=2)		10.6513	25.7099	spectral_enclosure
+bounds/spectra.json	erfc	16	18164982.6197381	2.0	Delta		-15.236	15.4431	spectral_enclosure
+bounds/spectra.json	erfc	16	8886110.520507872	4.0	E(S=0)		19.1921	40.8375	spectral_enclosure
+bounds/spectra.json	erfc	16	8886110.520507872	4.0	E(S=1)		19.245	40.8375	spectral_enclosure
+bounds/spectra.json	erfc	16	8886110.520507872	4.0	E(S=2)		19.3511	40.8375	spectral_enclosure
+bounds/spectra.json	erfc	16	8886110.520507872	4.0	Delta		-21.4865	21.6455	spectral_enclosure
+bounds/spectra.json	erfc	16	4342498.486533794	8.0	E(S=0)		48.4534	80.7101	spectral_enclosure
+bounds/spectra.json	erfc	16	4342498.486533794	8.0	E(S=1)		48.4716	80.7101	spectral_enclosure
+bounds/spectra.json	erfc	16	4342498.486533794	8.0	E(S=2)		48.508	80.7101	spectral_enclosure
+bounds/spectra.json	erfc	16	4342498.486533794	8.0	Delta		-32.2022	32.2568	spectral_enclosure
+four/coulomb-0.json	coulomb		10.0		1S+	30.83271736521874	30.77520644602744	30.89022828441004	validation_grid_range
+four/coulomb-0.json	coulomb		10.0		1D+	30.666959749636092	30.574970824174656	30.75894867509753	validation_grid_range
+four/coulomb-0.json	coulomb		10.0		3P+	30.634013692514475	30.503470423568736	30.764556961460215	validation_grid_range
+four/coulomb-0.json	coulomb		10.0		5S-	30.536138437488596	30.418058576390777	30.65421829858641	validation_grid_range
+four/coulomb-0.json	coulomb		10.0		Delta_trial	-0.09507111184453798	-0.10473037651111738	-0.08541184717795858	paired_validation_grid_range
+four/erfc-16.json	erfc	16.0	41347898.46821425	0.9	1S+	9.168717602263555	9.075747137312637	9.261688067214473	validation_grid_range
+four/erfc-16.json	erfc	16.0	41347898.46821425	0.9	1D+	8.751376189930028	8.601053564166314	8.901698815693742	validation_grid_range
+four/erfc-16.json	erfc	16.0	41347898.46821425	0.9	3P+	8.608967746818248	8.279278329701244	8.93865716393525	validation_grid_range
+four/erfc-16.json	erfc	16.0	41347898.46821425	0.9	5S-	8.841708023698263	8.33427306321291	9.349142984183615	validation_grid_range
+four/erfc-16.json	erfc	16.0	41347898.46821425	0.9	Delta_trial	0.2512194510007699	0.05499473351166628	0.44744416848987356	paired_validation_grid_range
+four/erfc-16.json	erfc	16.0	32125552.15664225	1.15	1S+	9.964339040935027	9.898669633494364	10.030008448375689	validation_grid_range
+four/erfc-16.json	erfc	16.0	32125552.15664225	1.15	1D+	9.472131423130516	9.386682431085456	9.557580415175575	validation_grid_range
+four/erfc-16.json	erfc	16.0	32125552.15664225	1.15	3P+	9.24887906738152	9.010896836898606	9.486861297864433	validation_grid_range
+four/erfc-16.json	erfc	16.0	32125552.15664225	1.15	5S-	9.26334061299372	8.951817824785433	9.574863401202007	validation_grid_range
+four/erfc-16.json	erfc	16.0	32125552.15664225	1.15	Delta_trial	0.014461545612200588	-0.059079012113173235	0.08800210333757441	paired_validation_grid_range
+four/erfc-16.json	erfc	16.0	26233733.971590184	1.4	1S+	10.811265398217852	10.769582719261527	10.85294807717418	validation_grid_range
+four/erfc-16.json	erfc	16.0	26233733.971590184	1.4	1D+	10.340863583592103	10.28975609474601	10.391971072438194	validation_grid_range
+four/erfc-16.json	erfc	16.0	26233733.971590184	1.4	3P+	9.99723693744254	9.844658731520706	10.149815143364373	validation_grid_range
+four/erfc-16.json	erfc	16.0	26233733.971590184	1.4	5S-	9.91351741070384	9.731187060323938	10.09584776108374	validation_grid_range
+four/erfc-16.json	erfc	16.0	26233733.971590184	1.4	Delta_trial	-0.08371952673870098	-0.11347167119676804	-0.05396738228063391	paired_validation_grid_range
+four/erfc-4.json	erfc	4.0	107.32919783994215	1.1	1S+	8.67684847166624	8.545192971492698	8.808503971839784	validation_grid_range
+four/erfc-4.json	erfc	4.0	107.32919783994215	1.1	1D+	8.313754215648231	8.13598605402317	8.491522377273293	validation_grid_range
+four/erfc-4.json	erfc	4.0	107.32919783994215	1.1	3P+	8.20922199925733	7.8726149209702685	8.545829077544393	validation_grid_range
+four/erfc-4.json	erfc	4.0	107.32919783994215	1.1	5S-	8.626202076218206	8.054284150122529	9.198120002313884	validation_grid_range
+four/erfc-4.json	erfc	4.0	107.32919783994215	1.1	Delta_trial	0.4441334270964252	0.18166922915226014	0.7065976250405903	paired_validation_grid_range
+four/erfc-4.json	erfc	4.0	67.96731824245987	1.65	1S+	9.810085433806407	9.806269590894935	9.813901276717877	validation_grid_range
+four/erfc-4.json	erfc	4.0	67.96731824245987	1.65	1D+	9.409062950402287	9.375704773984387	9.442421126820188	validation_grid_range
+four/erfc-4.json	erfc	4.0	67.96731824245987	1.65	3P+	9.162248000263805	9.02224197495505	9.302254025572562	validation_grid_range
+four/erfc-4.json	erfc	4.0	67.96731824245987	1.65	5S-	9.241397641998518	9.00577467176108	9.477020612235957	validation_grid_range
+four/erfc-4.json	erfc	4.0	67.96731824245987	1.65	Delta_trial	0.07914964173471262	-0.01646730319396994	0.17476658666339517	paired_validation_grid_range
+four/erfc-4.json	erfc	4.0	48.952841372995195	2.2	1S+	11.279429467160675	11.212093409753145	11.346765524568204	validation_grid_range
+four/erfc-4.json	erfc	4.0	48.952841372995195	2.2	1D+	10.775992067798587	10.737804083931453	10.81418005166572	validation_grid_range
+four/erfc-4.json	erfc	4.0	48.952841372995195	2.2	3P+	10.353479344764093	10.313087068957817	10.393871620570371	validation_grid_range
+four/erfc-4.json	erfc	4.0	48.952841372995195	2.2	5S-	10.277017972097283	10.210244559711555	10.343791384483014	validation_grid_range
+four/erfc-4.json	erfc	4.0	48.952841372995195	2.2	Delta_trial	-0.07646137266680952	-0.10284250924626193	-0.05008023608735712	paired_validation_grid_range
+four/erfc-6.json	erfc	6.0	834.3714307016769	1.2540296560779	1S+	9.213594014011992	9.074988705504643	9.38029506259099	validation_grid_range
+four/erfc-6.json	erfc	6.0	834.3714307016769	1.2540296560779	1D+	8.842196566485748	8.727270972571683	8.965931740677407	validation_grid_range
+four/erfc-6.json	erfc	6.0	834.3714307016769	1.2540296560779	3P+	8.552748395004238	8.489635953562226	8.591525202983984	validation_grid_range
+four/erfc-6.json	erfc	6.0	834.3714307016769	1.2540296560779	5S-	8.555182042528653	8.50696379888909	8.58588901260431	validation_grid_range
+four/erfc-6.json	erfc	6.0	834.3714307016769	1.2540296560779	Delta_trial	0.0024336475244144395	-0.005636190379673778	0.017327845326864377	paired_validation_grid_range
+four/erfc-6.json	erfc	6.0	500.6228584210805	2.0091232749186	1S+	11.572799642797873	11.504788240998085	11.650182531986921	validation_grid_range
+four/erfc-6.json	erfc	6.0	500.6228584210805	2.0091232749186	1D+	11.056941678147941	10.990648573434006	11.148662495880433	validation_grid_range
+four/erfc-6.json	erfc	6.0	500.6228584210805	2.0091232749186	3P+	10.543078956635052	10.523202109678863	10.5621484134143	validation_grid_range
+four/erfc-6.json	erfc	6.0	500.6228584210805	2.0091232749186	5S-	10.428148352481593	10.411977207862625	10.443255934673498	validation_grid_range
+four/erfc-6.json	erfc	6.0	500.6228584210805	2.0091232749186	Delta_trial	-0.1149306041534602	-0.11889247874080233	-0.11122490181623768	paired_validation_grid_range
+four/erfc-8.json	erfc	8.0	8994.582052123185	1.0	1S+	9.0913342541738	8.930909651068024	9.251758857279576	validation_grid_range
+four/erfc-8.json	erfc	8.0	8994.582052123185	1.0	1D+	8.646921239230231	8.464548760165012	8.82929371829545	validation_grid_range
+four/erfc-8.json	erfc	8.0	8994.582052123185	1.0	3P+	8.462717254968787	8.134209798138954	8.79122471179862	validation_grid_range
+four/erfc-8.json	erfc	8.0	8994.582052123185	1.0	5S-	8.719636878337933	8.216333710023939	9.22294004665193	validation_grid_range
+four/erfc-8.json	erfc	8.0	8994.582052123185	1.0	Delta_trial	0.2569196233691473	0.08212391188498458	0.43171533485331004	paired_validation_grid_range
+four/erfc-8.json	erfc	8.0	6649.714792805616	1.33	1S+	9.900473521496572	9.90039267039352	9.900554372599625	validation_grid_range
+four/erfc-8.json	erfc	8.0	6649.714792805616	1.33	1D+	9.485001167264645	9.47434980679099	9.495652527738299	validation_grid_range
+four/erfc-8.json	erfc	8.0	6649.714792805616	1.33	3P+	9.189674304453426	9.039408244930929	9.339940363975925	validation_grid_range
+four/erfc-8.json	erfc	8.0	6649.714792805616	1.33	5S-	9.219939678448133	8.977726195017352	9.462153161878915	validation_grid_range
+four/erfc-8.json	erfc	8.0	6649.714792805616	1.33	Delta_trial	0.0302653739947063	-0.06168204991357662	0.12221279790298922	paired_validation_grid_range
+four/erfc-8.json	erfc	8.0	5289.963488167036	1.65	1S+	11.044839851210536	10.965268722217282	11.124410980203793	validation_grid_range
+four/erfc-8.json	erfc	8.0	5289.963488167036	1.65	1D+	10.545951794517798	10.464488732237779	10.627414856797815	validation_grid_range
+four/erfc-8.json	erfc	8.0	5289.963488167036	1.65	3P+	10.028619076359526	9.957792878861747	10.099445273857304	validation_grid_range
+four/erfc-8.json	erfc	8.0	5289.963488167036	1.65	5S-	9.932000918302364	9.821183924305574	10.042817912299155	validation_grid_range
+four/erfc-8.json	erfc	8.0	5289.963488167036	1.65	Delta_trial	-0.09661815805716145	-0.1366089545561735	-0.0566273615581494	paired_validation_grid_range
+four/free.json	free			0.0	1S+	6.500223254981165	6.498103564165091	6.502342945797239	validation_grid_range
+four/free.json	free			0.0	1D+	6.500343200141662	6.49980594949931	6.500880450784014	validation_grid_range
+four/free.json	free			0.0	3P+	6.500423361025041	6.499905700848434	6.500941021201647	validation_grid_range
+four/free.json	free			0.0	5S-	7.498844274965525	7.49436800249765	7.5033205474334	validation_grid_range
+four/free.json	free			0.0	Delta_trial	0.9998396424587623	0.9944623016492153	1.0052169832683093	paired_validation_grid_range
+four/hard-angles-v2.json	hard			0.8	1S+	9.62380324456267	9.468634341968388	9.778972147156951	validation_grid_range
+four/hard-angles-v2.json	hard			0.8	1D+	9.290094887722496	9.047409994192309	9.532779781252684	validation_grid_range
+four/hard-angles-v2.json	hard			0.8	3P+	9.194593532402475	8.72202007020029	9.667166994604658	validation_grid_range
+four/hard-angles-v2.json	hard			0.8	5S-	9.504507889799623	8.692826377471434	10.316189402127813	validation_grid_range
+four/hard-angles-v2.json	hard			0.8	Delta_trial	0.3771079640731365	-0.029193692728856746	0.7834096208751298	paired_validation_grid_range
+four/hard-angles-v2.json	hard			0.85	1S+	9.85101294952844	9.705997139331949	9.996028759724933	validation_grid_range
+four/hard-angles-v2.json	hard			0.85	1D+	9.493871812585455	9.264801916598994	9.722941708571916	validation_grid_range
+four/hard-angles-v2.json	hard			0.85	3P+	9.370736838811784	8.914749537111073	9.826724140512493	validation_grid_range
+four/hard-angles-v2.json	hard			0.85	5S-	9.606034466721763	8.860855391505007	10.35121354193852	validation_grid_range
+four/hard-angles-v2.json	hard			0.85	Delta_trial	0.2871888438802692	-0.053894145606065536	0.628271833366604	paired_validation_grid_range
+four/hard-angles-v2.json	hard			0.9	1S+	10.072486708716752	9.947608297343983	10.197365120089522	validation_grid_range
+four/hard-angles-v2.json	hard			0.9	1D+	9.687156764360275	9.4862742007539	9.88803932796665	validation_grid_range
+four/hard-angles-v2.json	hard			0.9	3P+	9.520250449009584	9.11007948555945	9.93042141245972	validation_grid_range
+four/hard-angles-v2.json	hard			0.9	5S-	9.675190796568032	9.03580034472913	10.314581248406931	validation_grid_range
+four/hard-angles-v2.json	hard			0.9	Delta_trial	0.176131389804981	-0.07427914083031872	0.4265419204402807	paired_validation_grid_range
+four/hard-angles-v2.json	hard			0.95	1S+	10.292056736494297	10.194873595200045	10.38923987778855	validation_grid_range
+four/hard-angles-v2.json	hard			0.95	1D+	9.876647790337179	9.712402633447025	10.040892947227332	validation_grid_range
+four/hard-angles-v2.json	hard			0.95	3P+	9.657650663965331	9.30748988252349	10.007811445407174	validation_grid_range
+four/hard-angles-v2.json	hard			0.95	5S-	9.737100209974923	9.216779673299214	10.257420746650633	validation_grid_range
+four/hard-angles-v2.json	hard			0.95	Delta_trial	0.07944954600959164	-0.09071020922427486	0.24960930124345815	paired_validation_grid_range
+four/hard-angles-v2.json	hard			1.1	1S+	10.996821928677697	10.967637811538061	11.026006045817333	validation_grid_range
+four/hard-angles-v2.json	hard			1.1	1D+	10.498899076152217	10.419748638360012	10.57804951394442	validation_grid_range
+four/hard-angles-v2.json	hard			1.1	3P+	10.116911172947614	9.914326882902692	10.319495462992535	validation_grid_range
+four/hard-angles-v2.json	hard			1.1	5S-	10.051583076977884	9.7914746145898	10.311691539365967	validation_grid_range
+four/hard-angles-v2.json	hard			1.1	Delta_trial	-0.06532809596973	-0.12285226831289187	-0.007803923626568121	paired_validation_grid_range
+four/hard-angles-v2.json	hard			1.2	1S+	11.50856874050616	11.498913301936858	11.518224179075464	validation_grid_range
+four/hard-angles-v2.json	hard			1.2	1D+	10.963469658252958	10.909290595577053	11.017648720928863	validation_grid_range
+four/hard-angles-v2.json	hard			1.2	3P+	10.486973263448252	10.335451714350562	10.638494812545941	validation_grid_range
+four/hard-angles-v2.json	hard			1.2	5S-	10.382120364408223	10.202543485640582	10.561697243175862	validation_grid_range
+four/hard-angles-v2.json	hard			1.2	Delta_trial	-0.10485289904002926	-0.13290822870997943	-0.07679756937007909	paired_validation_grid_range
+four/hard-basis-v2.json	hard			0.9	1S+	10.069298778871374	9.90486258891585	10.2337349688269	validation_grid_range
+four/hard-basis-v2.json	hard			0.9	1D+	9.691012968919283	9.481578070050881	9.900447867787685	validation_grid_range
+four/hard-basis-v2.json	hard			0.9	3P+	9.345554162460532	9.168834462784353	9.52227386213671	validation_grid_range
+four/hard-basis-v2.json	hard			0.9	5S-	9.386695517646583	9.107205643959643	9.66618539133352	validation_grid_range
+four/hard-basis-v2.json	hard			0.9	Delta_trial	0.04114135518605	-0.06162881882471005	0.14391152919681005	paired_validation_grid_range
+four/hard-basis-v2.json	hard			1.0	1S+	10.504666041006761	10.395663060651891	10.613669021361629	validation_grid_range
+four/hard-basis-v2.json	hard			1.0	1D+	10.079311494082056	9.933511675573437	10.225111312590675	validation_grid_range
+four/hard-basis-v2.json	hard			1.0	3P+	9.678639082613097	9.584294817123565	9.77298334810263	validation_grid_range
+four/hard-basis-v2.json	hard			1.0	5S-	9.641099014253278	9.492030189843527	9.790167838663029	validation_grid_range
+four/hard-basis-v2.json	hard			1.0	Delta_trial	-0.037540068359819045	-0.09226462728003781	0.017184490560399723	paired_validation_grid_range
+four/hard-basis-v2.json	hard			4.0	1S+	30.239975764364075	30.21162680823926	30.268324720488888	validation_grid_range
+four/hard-basis-v2.json	hard			4.0	1D+	28.299374080587874	28.29006964230128	28.30867851887447	validation_grid_range
+four/hard-basis-v2.json	hard			4.0	3P+	28.115775006636515	28.06411374760417	28.167436265668858	validation_grid_range
+four/hard-basis-v2.json	hard			4.0	5S-	28.01167502650706	28.010095355860145	28.013254697153975	validation_grid_range
+four/hard-basis-v2.json	hard			4.0	Delta_trial	-0.10409998012945465	-0.1573409098087133	-0.05085905045019601	paired_validation_grid_range
+four/hard-basis-v2.json	hard			8.0	1S+	74.60984986257705	74.5304675214316	74.68923220372251	validation_grid_range
+four/hard-basis-v2.json	hard			8.0	1D+	71.59763803890968	71.58468651896317	71.61058955885618	validation_grid_range
+four/hard-basis-v2.json	hard			8.0	3P+	71.93296233074426	71.7300426332918	72.1358820281967	validation_grid_range
+four/hard-basis-v2.json	hard			8.0	5S-	71.50633850312445	71.48939528681652	71.52328171943238	validation_grid_range
+four/hard-basis-v2.json	hard			8.0	Delta_trial	-0.09129953578522532	-0.09529123214664992	-0.08730783942380071	paired_validation_grid_range
+four/hard-direct-v2.json	hard			0.9	1S+	9.91133127793892	9.853544201061775	9.969118354816068	validation_grid_range
+four/hard-direct-v2.json	hard			0.9	1D+	9.475918120613155	9.429476020621207	9.522360220605103	validation_grid_range
+four/hard-direct-v2.json	hard			0.9	3P+	9.11192951832405	9.068302024923458	9.155557011724644	validation_grid_range
+four/hard-direct-v2.json	hard			0.9	5S-	9.063586097438327	9.016234782715337	9.110937412161316	validation_grid_range
+four/hard-direct-v2.json	hard			0.9	Delta_trial	-0.04834342088572452	-0.0520672422081212	-0.04461959956332784	paired_validation_grid_range
+four/hard-direct-v2.json	hard			1.0	1S+	10.401419164322059	10.320179122018327	10.48265920662579	validation_grid_range
+four/hard-direct-v2.json	hard			1.0	1D+	9.922693108477297	9.856985339503806	9.988400877450788	validation_grid_range
+four/hard-direct-v2.json	hard			1.0	3P+	9.508320032897291	9.452145478236805	9.564494587557776	validation_grid_range
+four/hard-direct-v2.json	hard			1.0	5S-	9.42713047502562	9.369686106336284	9.484574843714958	validation_grid_range
+four/hard-direct-v2.json	hard			1.0	Delta_trial	-0.08118955787166993	-0.0824593719005211	-0.07991974384281875	paired_validation_grid_range
+four/hard-focus.json	hard			0.8	1S+	9.459711848370901	9.443369861703204	9.4760538350386	validation_grid_range
+four/hard-focus.json	hard			0.8	1D+	9.076007680970353	9.061655967787882	9.090359394152824	validation_grid_range
+four/hard-focus.json	hard			0.8	3P+	8.73574221437486	8.709438504551207	8.762045924198512	validation_grid_range
+four/hard-focus.json	hard			0.8	5S-	8.693942045992735	8.652060180785321	8.735823911200148	validation_grid_range
+four/hard-focus.json	hard			0.8	Delta_trial	-0.041800168382124525	-0.05737832376588514	-0.02622201299836391	paired_validation_grid_range
+four/hard-focus.json	hard			0.85	1S+	9.702540669961405	9.686428107020529	9.718653232902279	validation_grid_range
+four/hard-focus.json	hard			0.85	1D+	9.299306292547826	9.285361002153994	9.313251582941655	validation_grid_range
+four/hard-focus.json	hard			0.85	3P+	8.927730977684991	8.898864594726282	8.956597360643702	validation_grid_range
+four/hard-focus.json	hard			0.85	5S-	8.86192912016983	8.818241332668606	8.905616907671055	validation_grid_range
+four/hard-focus.json	hard			0.85	Delta_trial	-0.06580185751516154	-0.08062326205767611	-0.05098045297264697	paired_validation_grid_range
+four/hard-focus.json	hard			0.9	1S+	9.948119578124878	9.930618130431695	9.965621025818061	validation_grid_range
+four/hard-focus.json	hard			0.9	1D+	9.526179330017229	9.511018908725491	9.541339751308968	validation_grid_range
+four/hard-focus.json	hard			0.9	3P+	9.126443828977635	9.094862405137109	9.158025252818161	validation_grid_range
+four/hard-focus.json	hard			0.9	5S-	9.042183004473275	8.996910715091108	9.087455293855442	validation_grid_range
+four/hard-focus.json	hard			0.9	Delta_trial	-0.08426082450436034	-0.0979516900460009	-0.07056995896271978	paired_validation_grid_range
+four/hard-focus.json	hard			0.95	1S+	10.200490250327263	10.190906817604615	10.21007368304991	validation_grid_range
+four/hard-focus.json	hard			0.95	1D+	9.760397926965325	9.752957319256975	9.767838534673677	validation_grid_range
+four/hard-focus.json	hard			0.95	3P+	9.331674503930198	9.300912698143437	9.36243630971696	validation_grid_range
+four/hard-focus.json	hard			0.95	5S-	9.233360108893928	9.190278110050457	9.276442107737399	validation_grid_range
+four/hard-focus.json	hard			0.95	Delta_trial	-0.0983143950362706	-0.11063458809297977	-0.08599420197956142	paired_validation_grid_range
+four/hard-focus.json	hard			1.0	1S+	10.469964379143205	10.46328752886401	10.4766412294224	validation_grid_range
+four/hard-focus.json	hard			1.0	1D+	10.00876683453441	10.003749333434182	10.013784335634634	validation_grid_range
+four/hard-focus.json	hard			1.0	3P+	9.543720448078526	9.512843277735952	9.5745976184211	validation_grid_range
+four/hard-focus.json	hard			1.0	5S-	9.432514166704284	9.39060177863251	9.474426554776059	validation_grid_range
+four/hard-focus.json	hard			1.0	Delta_trial	-0.11120628137424138	-0.12224149910344195	-0.1001710636450408	paired_validation_grid_range
+four/hard-focus.json	hard			1.1	1S+	10.991951012104051	10.988216866912898	10.995685157295204	validation_grid_range
+four/hard-focus.json	hard			1.1	1D+	10.494921334439862	10.492775132403978	10.497067536475745	validation_grid_range
+four/hard-focus.json	hard			1.1	3P+	9.978041155400483	9.948252779992682	10.007829530808285	validation_grid_range
+four/hard-focus.json	hard			1.1	5S-	9.851950083665097	9.812834144617417	9.891066022712776	validation_grid_range
+four/hard-focus.json	hard			1.1	Delta_trial	-0.12609107173538714	-0.13541863537526488	-0.1167635080955094	paired_validation_grid_range
+four/hard-focus.json	hard			1.2	1S+	11.590019844654801	11.56732677925816	11.612712910051444	validation_grid_range
+four/hard-focus.json	hard			1.2	1D+	11.044907687417309	11.030213650195298	11.05960172463932	validation_grid_range
+four/hard-focus.json	hard			1.2	3P+	10.43992593812725	10.413409111314682	10.466442764939819	validation_grid_range
+four/hard-focus.json	hard			1.2	5S-	10.30449589587635	10.272152423614727	10.336839368137973	validation_grid_range
+four/hard-focus.json	hard			1.2	Delta_trial	-0.13543004225090005	-0.14125668769995414	-0.12960339680184596	paired_validation_grid_range
+four/hard-low.json	hard			0.65	1S+	8.77098148953119	8.720061802062265	8.821901177000115	validation_grid_range
+four/hard-low.json	hard			0.65	1D+	8.453018583843969	8.43365843724032	8.472378730447618	validation_grid_range
+four/hard-low.json	hard			0.65	3P+	8.208623647075061	8.184100342185367	8.233146951964756	validation_grid_range
+four/hard-low.json	hard			0.65	5S-	8.286851934440612	8.221767735470634	8.35193613341059	validation_grid_range
+four/hard-low.json	hard			0.65	Delta_trial	0.07822828736555021	0.03766739328526647	0.11878918144583395	paired_validation_grid_range
+four/hard-low.json	hard			0.75	1S+	9.210651373362904	9.143862429367484	9.277440317358323	validation_grid_range
+four/hard-low.json	hard			0.75	1D+	8.854007417148424	8.82569352645527	8.882321307841577	validation_grid_range
+four/hard-low.json	hard			0.75	3P+	8.561679140875768	8.53166296544751	8.591695316304028	validation_grid_range
+four/hard-low.json	hard			0.75	5S-	8.567009267398237	8.5009110572013	8.633107477595175	validation_grid_range
+four/hard-low.json	hard			0.75	Delta_trial	0.005330126522468781	-0.030751908246209325	0.04141216129114689	paired_validation_grid_range
+four/hard-low.json	hard			0.8	1S+	9.443524128953488	9.378382964907138	9.508665292999837	validation_grid_range
+four/hard-low.json	hard			0.8	1D+	9.06679683300835	9.041105226357047	9.092488439659652	validation_grid_range
+four/hard-low.json	hard			0.8	3P+	8.746142107861338	8.711820941088195	8.78046327463448	validation_grid_range
+four/hard-low.json	hard			0.8	5S-	8.721614178464359	8.656134886668953	8.787093470259764	validation_grid_range
+four/hard-low.json	hard			0.8	Delta_trial	-0.024527929396978898	-0.055686054419242126	0.00663019562528433	paired_validation_grid_range
+four/hard-matched.json	hard			0.9	1S+	9.92564441165755	9.86085876186495	9.990430061450153	validation_grid_range
+four/hard-matched.json	hard			0.9	1D+	9.480340549189787	9.433569478380821	9.52711161999875	validation_grid_range
+four/hard-matched.json	hard			0.9	3P+	9.108605627248913	9.072148350553986	9.145062903943838	validation_grid_range
+four/hard-matched.json	hard			0.9	5S-	9.054938407119762	9.017626390358323	9.0922504238812	validation_grid_range
+four/hard-matched.json	hard			0.9	Delta_trial	-0.05366722012915037	-0.0545219601956628	-0.052812480062637945	paired_validation_grid_range
+four/hard-matched.json	hard			1.0	1S+	10.421888985006714	10.34313662536486	10.50064134464857	validation_grid_range
+four/hard-matched.json	hard			1.0	1D+	9.934215572252949	9.879710634745447	9.988720509760453	validation_grid_range
+four/hard-matched.json	hard			1.0	3P+	9.509759948768625	9.465994163422456	9.553525734114796	validation_grid_range
+four/hard-matched.json	hard			1.0	5S-	9.424026864016794	9.378079126739348	9.46997460129424	validation_grid_range
+four/hard-matched.json	hard			1.0	Delta_trial	-0.0857330847518325	-0.08791503668310874	-0.08355113282055626	paired_validation_grid_range
+four/hard-nearby.json	hard			0.75	1S+	9.208788020394604	9.122265409090492	9.314750953289982	validation_grid_range
+four/hard-nearby.json	hard			0.75	1D+	8.845828327960104	8.770550145243766	8.901639167215933	validation_grid_range
+four/hard-nearby.json	hard			0.75	3P+	8.559632439738698	8.455742770794448	8.663060253334002	validation_grid_range
+four/hard-nearby.json	hard			0.75	5S-	8.549967251466068	8.420233337814608	8.691377479113145	validation_grid_range
+four/hard-nearby.json	hard			0.75	Delta_trial	-0.009665188272628336	-0.03550943297983977	0.02831722577914242	paired_validation_grid_range
+four/hard-nearby.json	hard			1.25	1S+	11.766685938762732	11.665529270189227	11.892635125437167	validation_grid_range
+four/hard-nearby.json	hard			1.25	1D+	11.183508189167684	11.11582773245502	11.254945764525447	validation_grid_range
+four/hard-nearby.json	hard			1.25	3P+	10.571501505327973	10.506559077005967	10.617505777232212	validation_grid_range
+four/hard-nearby.json	hard			1.25	5S-	10.430268411673316	10.364352989526088	10.477117570994128	validation_grid_range
+four/hard-nearby.json	hard			1.25	Delta_trial	-0.1412330936546565	-0.14220608747987917	-0.14038820623808412	paired_validation_grid_range
+four/hard-refined.json	hard			0.5	1S+	8.186310962298672	8.172359973556079	8.200261951041265	validation_grid_range
+four/hard-refined.json	hard			0.5	1D+	7.953733431979636	7.893051981901099	8.014414882058173	validation_grid_range
+four/hard-refined.json	hard			0.5	3P+	7.80133494444959	7.7072775293543225	7.895392359544858	validation_grid_range
+four/hard-refined.json	hard			0.5	5S-	8.075612341923094	7.92848409769807	8.222740586148118	validation_grid_range
+four/hard-refined.json	hard			0.5	Delta_trial	0.274277397473504	0.22120656834374763	0.32734822660326035	paired_validation_grid_range
+four/hard-refined.json	hard			0.75	1S+	9.21432343497833	9.203461948937221	9.225184921019435	validation_grid_range
+four/hard-refined.json	hard			0.75	1D+	8.929470330454343	8.833177851014876	9.025762809893813	validation_grid_range
+four/hard-refined.json	hard			0.75	3P+	8.67602427551327	8.585546807253447	8.766501743773095	validation_grid_range
+four/hard-refined.json	hard			0.75	5S-	8.739670102339176	8.615165206494238	8.864174998184112	validation_grid_range
+four/hard-refined.json	hard			0.75	Delta_trial	0.06364582682590392	0.029618399240790794	0.09767325441101704	paired_validation_grid_range
+four/hard-refined.json	hard			1.0	1S+	10.30681013250391	10.295494673314323	10.318125591693498	validation_grid_range
+four/hard-refined.json	hard			1.0	1D+	9.972777232706845	9.870680010863904	10.074874454549786	validation_grid_range
+four/hard-refined.json	hard			1.0	3P+	9.64172448873465	9.554870840017992	9.728578137451304	validation_grid_range
+four/hard-refined.json	hard			1.0	5S-	9.59690847639882	9.473509856967231	9.720307095830407	validation_grid_range
+four/hard-refined.json	hard			1.0	Delta_trial	-0.044816012335829214	-0.0813609830507609	-0.008271041620897535	paired_validation_grid_range
+four/hard-refined.json	hard			1.25	1S+	11.453483646088397	11.452903706217773	11.454063585959023	validation_grid_range
+four/hard-refined.json	hard			1.25	1D+	11.065687748881121	10.957624978006416	11.173750519755828	validation_grid_range
+four/hard-refined.json	hard			1.25	3P+	10.698712826039475	10.577163592394628	10.820262059684323	validation_grid_range
+four/hard-refined.json	hard			1.25	5S-	10.611234841091406	10.454359872845925	10.768109809336888	validation_grid_range
+four/hard-refined.json	hard			1.25	Delta_trial	-0.08747798494806869	-0.12280371954870262	-0.05215225034743476	paired_validation_grid_range
+four/hard-refined.json	hard			1.5	1S+	12.829451045647964	12.788972613430607	12.869929477865321	validation_grid_range
+four/hard-refined.json	hard			1.5	1D+	12.334158952661065	12.26438083214411	12.403937073178021	validation_grid_range
+four/hard-refined.json	hard			1.5	3P+	11.8892109749859	11.77493302897352	12.00348892099828	validation_grid_range
+four/hard-refined.json	hard			1.5	5S-	11.785750071609929	11.626930358324223	11.944569784895632	validation_grid_range
+four/hard-refined.json	hard			1.5	Delta_trial	-0.10346090337597147	-0.14800267064929606	-0.058919136102646874	paired_validation_grid_range
+four/hard-refined.json	hard			2.0	1S+	15.669283128825393	15.652151291388776	15.68641496626201	validation_grid_range
+four/hard-refined.json	hard			2.0	1D+	14.89396293073957	14.808940208673496	14.978985652805642	validation_grid_range
+four/hard-refined.json	hard			2.0	3P+	14.449468102070295	14.353664046584985	14.545272157555605	validation_grid_range
+four/hard-refined.json	hard			2.0	5S-	14.356551424506947	14.232573411756814	14.480529437257077	validation_grid_range
+four/hard-refined.json	hard			2.0	Delta_trial	-0.0929166775633492	-0.12109063482817106	-0.06474272029852735	paired_validation_grid_range
+four/hard-refined.json	hard			4.0	1S+	30.024394628637424	30.010141187471525	30.038648069803326	validation_grid_range
+four/hard-refined.json	hard			4.0	1D+	28.164459557701345	28.155737981646777	28.173181133755914	validation_grid_range
+four/hard-refined.json	hard			4.0	3P+	27.86884900519189	27.859067064088126	27.878630946295658	validation_grid_range
+four/hard-refined.json	hard			4.0	5S-	27.879441709829777	27.86898589071941	27.889897528940146	validation_grid_range
+four/hard-refined.json	hard			4.0	Delta_trial	0.01059270463788664	0.009918826631285071	0.01126658264448821	paired_validation_grid_range
+four/hard-refined.json	hard			8.0	1S+	74.54197500652693	74.47014322058286	74.613806792471	validation_grid_range
+four/hard-refined.json	hard			8.0	1D+	71.65102921968099	71.64779402274512	71.65426441661685	validation_grid_range
+four/hard-refined.json	hard			8.0	3P+	71.44441205472681	71.41302130907403	71.4758028003796	validation_grid_range
+four/hard-refined.json	hard			8.0	5S-	71.55163530293629	71.5483122929125	71.55495831296007	validation_grid_range
+four/hard-refined.json	hard			8.0	Delta_trial	0.10722324820947193	0.07250949253290173	0.14193700388604213	paired_validation_grid_range
+four/yukawa-16.json	yukawa	16.0	188114636.14964807	0.9	1S+	9.153978079538842	9.051769310424374	9.256186848653309	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	188114636.14964807	0.9	1D+	8.73034985401237	8.576267034866564	8.884432673158177	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	188114636.14964807	0.9	3P+	8.581270391703784	8.25248805700111	8.910052726406459	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	188114636.14964807	0.9	5S-	8.819319406255593	8.312086304387677	9.326552508123509	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	188114636.14964807	0.9	Delta_trial	0.2508590411759499	0.05959824738656749	0.44211983496533236	paired_validation_grid_range
+four/yukawa-16.json	yukawa	16.0	145220396.70718402	1.15	1S+	9.924280905340456	9.833033671789766	10.015528138891149	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	145220396.70718402	1.15	1D+	9.448871045011375	9.344422253649736	9.553319836373014	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	145220396.70718402	1.15	3P+	9.201369000991876	8.982389251787987	9.420348750195766	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	145220396.70718402	1.15	5S-	9.247879682810213	8.939789108842655	9.555970256777771	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	145220396.70718402	1.15	Delta_trial	0.04651068181833651	-0.04260014294533221	0.13562150658200522	paired_validation_grid_range
+four/yukawa-16.json	yukawa	16.0	117969037.55900055	1.4	1S+	10.759103694943136	10.707894953653302	10.81031243623297	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	117969037.55900055	1.4	1D+	10.283299252241093	10.266340734769154	10.300257769713031	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	117969037.55900055	1.4	3P+	9.975528201936473	9.841109621596413	10.109946782276536	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	117969037.55900055	1.4	5S-	9.891383042398992	9.72585526359059	10.056910821207396	validation_grid_range
+four/yukawa-16.json	yukawa	16.0	117969037.55900055	1.4	Delta_trial	-0.08414515953748136	-0.11525435800582251	-0.053035961069140214	paired_validation_grid_range
+four/yukawa-4.json	yukawa	4.0	313.8864781587763	1.0	1S+	8.861012564489906	8.7142900573144	9.007735071665412	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	313.8864781587763	1.0	1D+	8.46520205533169	8.282853836850553	8.647550273812826	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	313.8864781587763	1.0	3P+	8.325592164784975	7.997885259451103	8.653299070118846	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	313.8864781587763	1.0	5S-	8.687817727475899	8.14852671828962	9.22710873666218	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	313.8864781587763	1.0	Delta_trial	0.36509996084393537	0.15064145883851676	0.579558462849354	paired_validation_grid_range
+four/yukawa-4.json	yukawa	4.0	217.7120836389609	1.35	1S+	9.692424313520657	9.682281920361286	9.70256670668003	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	217.7120836389609	1.35	1D+	9.306091426460572	9.268507374806951	9.343675478114191	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	217.7120836389609	1.35	3P+	9.076153671630884	8.943066641550281	9.209240701711487	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	217.7120836389609	1.35	5S-	9.186074365626723	8.950724111221213	9.421424620032234	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	217.7120836389609	1.35	Delta_trial	0.10992069399583926	0.007657469670931505	0.212183918320747	paired_validation_grid_range
+four/yukawa-4.json	yukawa	4.0	163.7390089288208	1.7	1S+	10.83218519387766	10.764578085900327	10.899792301854994	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	163.7390089288208	1.7	1D+	10.372781735757268	10.336740737895258	10.408822733619276	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	163.7390089288208	1.7	3P+	10.014330713157387	9.97421960846918	10.054441817845593	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	163.7390089288208	1.7	5S-	9.971877407489394	9.893245639589797	10.050509175388994	validation_grid_range
+four/yukawa-4.json	yukawa	4.0	163.7390089288208	1.7	Delta_trial	-0.04245330566799144	-0.08097396887938402	-0.003932642456598856	paired_validation_grid_range
+four/yukawa-6.json	yukawa	6.0	2811.0111472986227	1.1397140469729	1S+	9.17734935595098	9.040623758953187	9.340283769030366	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	2811.0111472986227	1.1397140469729	1D+	8.814295742752476	8.700686960384006	8.935047733916456	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	2811.0111472986227	1.1397140469729	3P+	8.53781987618444	8.474554522833554	8.576824374322769	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	2811.0111472986227	1.1397140469729	5S-	8.553766064037973	8.506747906596207	8.5836313924559	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	2811.0111472986227	1.1397140469729	Delta_trial	0.01594618785353319	0.006807018133130782	0.03219338376265313	paired_validation_grid_range
+four/yukawa-6.json	yukawa	6.0	1686.6066883792369	1.7773362019412	1S+	11.39640726347584	11.329417134462387	11.49736602163728	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	1686.6066883792369	1.7773362019412	1D+	10.905856740778573	10.844507800802072	11.007772734470185	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	1686.6066883792369	1.7773362019412	3P+	10.450807153525087	10.431162098589613	10.47304363641915	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	1686.6066883792369	1.7773362019412	5S-	10.34905482368275	10.334555445310125	10.364433420831402	validation_grid_range
+four/yukawa-6.json	yukawa	6.0	1686.6066883792369	1.7773362019412	Delta_trial	-0.10175232984233713	-0.10861021558774908	-0.0966066532794887	paired_validation_grid_range
+four/yukawa-8.json	yukawa	8.0	30809.970383110907	1.0	1S+	9.203899709731237	9.043836816485776	9.363962602976699	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	30809.970383110907	1.0	1D+	8.74561364837766	8.568052557109358	8.92317473964596	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	30809.970383110907	1.0	3P+	8.543157695829475	8.233225077670692	8.85309031398826	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	30809.970383110907	1.0	5S-	8.767569397206936	8.298295065805322	9.23684372860855	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	30809.970383110907	1.0	Delta_trial	0.22441170137746003	0.0650699881346295	0.38375341462029056	paired_validation_grid_range
+four/yukawa-8.json	yukawa	8.0	23637.83205925867	1.27	1S+	9.883775863178968	9.843457415031539	9.924094311326398	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	23637.83205925867	1.27	1D+	9.457577715995203	9.39069093582391	9.524464496166498	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	23637.83205925867	1.27	3P+	9.191438347943745	9.01624583057855	9.366630865308938	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	23637.83205925867	1.27	5S-	9.235969945376523	8.972344442437697	9.499595448315349	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	23637.83205925867	1.27	Delta_trial	0.0445315974327789	-0.04390138814085276	0.13296458300641056	paired_validation_grid_range
+four/yukawa-8.json	yukawa	8.0	18941.83016246334	1.55	1S+	11.02575251225187	10.881220694449606	11.170284330054132	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	18941.83016246334	1.55	1D+	10.511892240294959	10.417550132895679	10.60623434769424	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	18941.83016246334	1.55	3P+	10.023373581574276	9.954080600641502	10.092666562507052	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	18941.83016246334	1.55	5S-	9.938686124571976	9.822519895074874	10.05485235406908	validation_grid_range
+four/yukawa-8.json	yukawa	8.0	18941.83016246334	1.55	Delta_trial	-0.08468745700229974	-0.1315607055666277	-0.037814208437971786	paired_validation_grid_range

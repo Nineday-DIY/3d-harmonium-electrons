@@ -1,0 +1,86 @@
+[
+  {
+    "t": 96.0,
+    "h": 0.010416666666666666,
+    "strength": 1,
+    "sector": "doublet",
+    "E": 3.1419720614957463,
+    "spectrum": [
+      [
+        3.1419720614957463,
+        0.0
+      ],
+      [
+        3.154678126373742,
+        0.0
+      ],
+      [
+        3.1600758754194787,
+        0.0
+      ]
+    ],
+    "phase_shift": 0.5,
+    "bessel_order": 1,
+    "phase_fraction": 1.0,
+    "log_observable": -315.3911173940268,
+    "log_single_pair_jacobi_integral": -308.60348662465327,
+    "action_proxy": 3.2853241395211126,
+    "trace_signed_fraction": 0.9999956642379879,
+    "permutation_residual": 1.4809586621597925e-16,
+    "physical_exchange_residual": 4.8384348643358014e-14,
+    "spin_raising_residual": 2.912692822075359e-17,
+    "scaled_algebraic_residual": 1.800614562869071e-15,
+    "physical_norm": 256.02320438686934,
+    "transpose_defect": 0.0006298229053505103,
+    "mesh": [
+      0.0,
+      0.00010850694444444444,
+      0.0003255208333333333,
+      0.0009765625,
+      0.0029296875,
+      0.0087890625,
+      0.0263671875,
+      0.1,
+      0.21,
+      0.34,
+      0.49,
+      0.62,
+      0.75,
+      0.88,
+      1.02,
+      1.18,
+      1.27,
+      1.37,
+      1.49,
+      1.6,
+      1.91
+    ],
+    "degree": 3,
+    "quadrature": 7,
+    "cells": 1540,
+    "ordering": "nested",
+    "dof": 144020,
+    "nnz": 61383070,
+    "assembly_seconds": 34.763141400006134,
+    "factor_seconds": 90.70291830001224,
+    "elapsed_seconds": 150.58021960000042,
+    "small_ball": [
+      {
+        "q_over_h2": 0.22,
+        "log_single_pair_jacobi_integral": -308.60356212771046
+      },
+      {
+        "q_over_h2": 0.5,
+        "log_single_pair_jacobi_integral": -308.6035684651184
+      },
+      {
+        "q_over_h2": 1.0,
+        "log_single_pair_jacobi_integral": -308.60364966655794
+      },
+      {
+        "q_over_h2": 2.0,
+        "log_single_pair_jacobi_integral": -308.60378463924917
+      }
+    ]
+  }
+]

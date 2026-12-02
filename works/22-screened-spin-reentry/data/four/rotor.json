@@ -1,0 +1,206 @@
+[
+  {
+    "d": 1.0,
+    "power": 16,
+    "estimates": [
+      {
+        "seed": 1873,
+        "proposal": "edges",
+        "gap": 0.32467296404702656,
+        "scaled": 0.32467296404702656,
+        "acceptance": 0.859375
+      },
+      {
+        "seed": 9109,
+        "proposal": "edges",
+        "gap": 0.32438624444800845,
+        "scaled": 0.32438624444800845,
+        "acceptance": 0.8591156005859375
+      },
+      {
+        "seed": 1873,
+        "proposal": "angles",
+        "gap": 0.32469194809133,
+        "scaled": 0.32469194809133,
+        "acceptance": 0.9596099853515625
+      },
+      {
+        "seed": 9109,
+        "proposal": "angles",
+        "gap": 0.3248669438992052,
+        "scaled": 0.3248669438992052,
+        "acceptance": 0.9601593017578125
+      }
+    ]
+  },
+  {
+    "d": 2.0,
+    "power": 16,
+    "estimates": [
+      {
+        "seed": 1873,
+        "proposal": "edges",
+        "gap": 0.13524646473373692,
+        "scaled": 0.5409858589349477,
+        "acceptance": 0.961883544921875
+      },
+      {
+        "seed": 9109,
+        "proposal": "edges",
+        "gap": 0.13520020226406423,
+        "scaled": 0.5408008090562569,
+        "acceptance": 0.9618988037109375
+      },
+      {
+        "seed": 1873,
+        "proposal": "angles",
+        "gap": 0.13529739366015264,
+        "scaled": 0.5411895746406106,
+        "acceptance": 0.9956817626953125
+      },
+      {
+        "seed": 9109,
+        "proposal": "angles",
+        "gap": 0.1351578545115056,
+        "scaled": 0.5406314180460224,
+        "acceptance": 0.995941162109375
+      }
+    ]
+  },
+  {
+    "d": 4.0,
+    "power": 16,
+    "estimates": [
+      {
+        "seed": 1873,
+        "proposal": "edges",
+        "gap": 0.04621609924395758,
+        "scaled": 0.7394575879033213,
+        "acceptance": 0.9990081787109375
+      },
+      {
+        "seed": 9109,
+        "proposal": "edges",
+        "gap": 0.046213388023576864,
+        "scaled": 0.7394142083772298,
+        "acceptance": 0.998992919921875
+      },
+      {
+        "seed": 1873,
+        "proposal": "angles",
+        "gap": 0.04621943389954165,
+        "scaled": 0.7395109423926663,
+        "acceptance": 0.9999847412109375
+      },
+      {
+        "seed": 9109,
+        "proposal": "angles",
+        "gap": 0.046205574465267706,
+        "scaled": 0.7392891914442833,
+        "acceptance": 0.9999847412109375
+      }
+    ]
+  },
+  {
+    "d": 8.0,
+    "power": 16,
+    "estimates": [
+      {
+        "seed": 1873,
+        "proposal": "edges",
+        "gap": 0.013661792216582279,
+        "scaled": 0.8743547018612658,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 9109,
+        "proposal": "edges",
+        "gap": 0.013661229177643739,
+        "scaled": 0.8743186673691993,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 1873,
+        "proposal": "angles",
+        "gap": 0.013662528337149153,
+        "scaled": 0.8744018135775458,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 9109,
+        "proposal": "angles",
+        "gap": 0.013662808829786441,
+        "scaled": 0.8744197651063322,
+        "acceptance": 1.0
+      }
+    ]
+  },
+  {
+    "d": 16.0,
+    "power": 16,
+    "estimates": [
+      {
+        "seed": 1873,
+        "proposal": "edges",
+        "gap": 0.003692344373211473,
+        "scaled": 0.9452401595421371,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 9109,
+        "proposal": "edges",
+        "gap": 0.003692272997568236,
+        "scaled": 0.9452218873774684,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 1873,
+        "proposal": "angles",
+        "gap": 0.0036918717357010485,
+        "scaled": 0.9451191643394684,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 9109,
+        "proposal": "angles",
+        "gap": 0.003692579410654867,
+        "scaled": 0.9453003291276459,
+        "acceptance": 1.0
+      }
+    ]
+  },
+  {
+    "d": 32.0,
+    "power": 16,
+    "estimates": [
+      {
+        "seed": 1873,
+        "proposal": "edges",
+        "gap": 0.0009544301304205652,
+        "scaled": 0.9773364535506588,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 9109,
+        "proposal": "edges",
+        "gap": 0.0009544223073994028,
+        "scaled": 0.9773284427769885,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 1873,
+        "proposal": "angles",
+        "gap": 0.0009544272175745247,
+        "scaled": 0.9773334707963133,
+        "acceptance": 1.0
+      },
+      {
+        "seed": 9109,
+        "proposal": "angles",
+        "gap": 0.0009544723922067001,
+        "scaled": 0.9773797296196609,
+        "acceptance": 1.0
+      }
+    ]
+  }
+]

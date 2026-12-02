@@ -1,0 +1,87 @@
+[
+  {
+    "t": 96.0,
+    "h": 0.010416666666666666,
+    "strength": 1,
+    "sector": "quartet",
+    "E": 3.1419875377890474,
+    "spectrum": [
+      [
+        3.1419875377890474,
+        0.0
+      ],
+      [
+        3.1600502876282612,
+        0.0
+      ],
+      [
+        3.1672908889078037,
+        0.0
+      ]
+    ],
+    "phase_shift": 0.5,
+    "bessel_order": 3,
+    "phase_fraction": 1.0,
+    "log_observable": -304.18872036071747,
+    "log_single_pair_jacobi_integral": -291.044981930648,
+    "action_proxy": 3.1686325037574736,
+    "trace_signed_fraction": 0.9999998597030025,
+    "permutation_residual": 0.0,
+    "physical_exchange_residual": 2.4649714236137174e-15,
+    "spin_raising_residual": 0.0,
+    "scaled_algebraic_residual": 1.3311594334920297e-15,
+    "physical_norm": 266.5541329382198,
+    "transpose_defect": 9.226492708797208e-06,
+    "mesh": [
+      0.0,
+      0.00010850694444444444,
+      0.0003255208333333333,
+      0.0009765625,
+      0.0029296875,
+      0.0087890625,
+      0.0263671875,
+      0.1,
+      0.21,
+      0.34,
+      0.49,
+      0.62,
+      0.75,
+      0.88,
+      1.02,
+      1.18,
+      1.27,
+      1.37,
+      1.49,
+      1.6,
+      1.91,
+      2.32
+    ],
+    "degree": 4,
+    "quadrature": 7,
+    "cells": 1771,
+    "ordering": "nested",
+    "dof": 102340,
+    "nnz": 19466800,
+    "assembly_seconds": 13.177430199997616,
+    "factor_seconds": 11.683927699996275,
+    "elapsed_seconds": 36.17928579999716,
+    "small_ball": [
+      {
+        "q_over_h2": 0.22,
+        "log_single_pair_jacobi_integral": -291.0449834898389
+      },
+      {
+        "q_over_h2": 0.5,
+        "log_single_pair_jacobi_integral": -291.0449922916347
+      },
+      {
+        "q_over_h2": 1.0,
+        "log_single_pair_jacobi_integral": -291.0450238242295
+      },
+      {
+        "q_over_h2": 2.0,
+        "log_single_pair_jacobi_integral": -291.0451404266676
+      }
+    ]
+  }
+]

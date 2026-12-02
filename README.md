@@ -17,6 +17,9 @@ This collection covers Coulomb-interacting electrons in three-dimensional harmon
 - [An even soft coordinate in a four-electron quintet](works/09-even-soft-mode/README.md) · v1, in Chinese. An explicit antisymmetric state with axial angular momentum projection 2.
 - [Local breathing resonance of a four-electron tetrahedron](works/10-tetrahedral-resonance/README.md) · v1, in Chinese. The cubic matrix element within the lowest local resonance shell, with an exact Taylor check.
 - [A nonstationary configuration of a 22-particle Coulomb cluster](works/18-stationarity-counterexample/README.md) · v1, in Chinese. Witness coordinates reproduce published rounded descriptors while retaining a nonzero force.
+- [Coalescence exponents in two three-electron spin sectors](works/11-three-electron-contact/README.md) · v1, in Chinese. A common strong-coupling exponent for the doublet contact and quartet pair-density coefficient.
+- [Two-sided normal incidence and a four-electron pair-spin threshold](works/12-pair-spin-threshold/README.md) · v1, in Chinese. Opposite incidence directions determine a triplet-majority radius on the limiting curve.
+- [Four-electron ground-state spin reentry at fixed physical screening length](works/22-screened-spin-reentry/README.md) · v1, in Chinese. Equilibrium spin along a trap-frequency scan, with spin-resolved energy bounds and variational data.
 
 ### Surveys & Topical Reports
 
@@ -32,6 +35,8 @@ This collection covers Coulomb-interacting electrons in three-dimensional harmon
 
 - [Negative covariances of opposite tetrahedral edges and distinct octahedral diameters](works/17-edge-covariance/README.md) · v1, in Chinese. Harmonic-vacuum coefficients, Gaussian controls, and reproduction code.
 - [Eight-point benchmark for axial flattening of a four-electron cluster](works/19-flattening-benchmark/README.md) · v1, in Chinese. Classical geometries for Coulomb and inverse-square repulsion.
+- [Parity-resolved six-electron energy intervals at three couplings](works/14-six-electron-spectrum/README.md) · v1, in Chinese. Enclosures of the two lowest levels in each parity sector at internal L = S = 0.
+- [Collapse of the short root in a rigid eight-electron preparation](works/20-rigid-first-zero/README.md) · v1, in Chinese. The first positive root switches branches at fixed antipodal-pair population.
 
 ### Citation and Licensing
 
@@ -61,6 +66,9 @@ Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 - [四电子五重态的偶软模反例](works/09-even-soft-mode/README.md) · v1，用显式反对称态检验轴角动量与软模宇称。
 - [四电子正四面体的局部呼吸共振](works/10-tetrahedral-resonance/README.md) · v1，给出最低局部共振壳的三阶矩阵元及六条库仑边的独立复算。
 - [二十二体库仑簇的非驻点见证](works/18-stationarity-counterexample/README.md) · v1，所有粒子的力组成的向量范数非零，几何指标仍可重现已刊表的舍入值。
+- [三电子两个指定自旋扇区的共同并合指数](works/11-three-electron-contact/README.md) · v1，取零对距后再取强耦合，两种自旋读数具有共同指数。
+- [四电子并合的双法向入射与配对自旋阈值](works/12-pair-spin-threshold/README.md) · v1，双侧法向入射给出强关联极限曲线上的配对三重态多数阈值。
+- [固定物理屏蔽长度的四电子基态自旋再入](works/22-screened-spin-reentry/README.md) · v1，固定材料参数改变阱频，比较平衡基态自旋并列出真谱界和变分读数。
 
 ### 综述与专题报告
 
@@ -76,6 +84,8 @@ Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 
 - [四面体对边与八面体直径的负协方差](works/17-edge-covariance/README.md) · v1，两种构型的领先系数、独立高斯对照与复算脚本。
 - [四电子轴压平面化的经典几何八点基准](works/19-flattening-benchmark/README.md) · v1，裸库仑与反平方排斥的经典构型及复算脚本。
+- [六电子三个有限耦合点的奇偶能级区间](works/14-six-electron-spectrum/README.md) · v1，在内部 $L=S=0$ 扇区给出三个耦合点的两宇称能级包围。
+- [八电子刚性制备的短根退至原点](works/20-rigid-first-zero/README.md) · v1，固定对径配对布居，给出临界屏蔽区间与首根曲线。
 
 ### 引用与许可
 

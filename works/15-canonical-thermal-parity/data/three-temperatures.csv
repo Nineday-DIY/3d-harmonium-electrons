@@ -1,0 +1,4 @@
+b,preparation,slices,p_min_display,p_max_display,confidence_scope,recomputed_p_min,recomputed_p_max,recomputed_scope
+1,canonical,24 and 48,0.4999995409414,0.4999996624318,joint all displayed intervals >= 0.980005102,0.49999951621938177,0.4999996951559969,48 slices; class endpoints failure <= 0.0025
+2,canonical,48,0.5000102022001,0.5000416114617,joint all displayed intervals >= 0.980005102,0.5000102022001,,product test and denominator class box
+3,canonical,64,,0.4999994154011,joint all displayed intervals >= 0.980005102,,0.4999995371161,alpha 1/300 plus b2 denominator; joint three signs and denominator failure < 0.00833

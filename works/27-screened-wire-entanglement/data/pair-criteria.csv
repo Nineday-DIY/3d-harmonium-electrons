@@ -1,0 +1,4 @@
+region,p12_relation,p12_bound,p25_relation,p25_bound,W_relation,W_bound
+tight,>,0.731,<,0.450,<,-0.281
+intermediate,<,0.375,>,0.8125,>,0.4375
+dilute,>,0.83,<,0.40,<,-0.43

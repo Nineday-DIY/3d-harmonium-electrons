@@ -1,0 +1,57 @@
+{
+  "beta": 3,
+  "slices": 64,
+  "coupling_squared": 40,
+  "shift": 49.22502082417745,
+  "shifted_absolute_numerator": true,
+  "formal_seed": 732905,
+  "pilot_seed": 732904,
+  "product_lower_alpha": 0.01,
+  "q": 0.85,
+  "t": 141.99275225926638,
+  "normalized_weight_roundoff": 1e-10,
+  "allocation": {
+    "N21111": 7340032,
+    "N2211": 4194304,
+    "N321": 320012288,
+    "N33": 16777216
+  },
+  "dropped_positive_classes": [
+    "N111111",
+    "N3111"
+  ],
+  "classes": {
+    "N21111": {
+      "coefficient": "-1/6",
+      "endpoint": 1,
+      "pilot_center": 7.522945586343843e-11,
+      "trace_factor": 233112.52549049802,
+      "paths": 7340032,
+      "maximum_increment": 0.005293176866099064
+    },
+    "N2211": {
+      "coefficient": "1/4",
+      "endpoint": 0,
+      "pilot_center": 1.6092012220819752e-08,
+      "trace_factor": 4513748.180158073,
+      "paths": 4194304,
+      "maximum_increment": 4.329400710869231e-09
+    },
+    "N321": {
+      "coefficient": "-1/3",
+      "endpoint": 1,
+      "pilot_center": 9.357644291032216e-08,
+      "trace_factor": 5746993.404784723,
+      "paths": 320012288,
+      "maximum_increment": 0.005986221032238948
+    },
+    "N33": {
+      "coefficient": "1/9",
+      "endpoint": 0,
+      "pilot_center": 3.222808614606831e-07,
+      "trace_factor": 6239155.837112713,
+      "paths": 16777216,
+      "maximum_increment": 1.3316740711345503e-08
+    }
+  }
+}

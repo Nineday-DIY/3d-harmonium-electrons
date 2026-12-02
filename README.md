@@ -25,6 +25,9 @@ This collection covers Coulomb-interacting electrons in three-dimensional harmon
 - [A distant-pair entanglement threshold in a six-electron wire with an inverse-square tail](works/24-inverse-square-entanglement/README.md) · v1, in Chinese. Certified endpoint probabilities for the second and fifth ordered spins in a sufficiently dilute finite trap.
 - [Low-energy counts and strong-coupling parity ordering for six electrons](works/13-six-electron-parity-order/README.md) · v1, in Chinese. Cumulative ranks at internal L = S = 0 and exchange-action bounds for the asymptotic ordering.
 - [A screening-induced discontinuity of the first positive zero in an eight-electron thermal state](works/21-screened-thermal-first-zero/README.md) · v1, in Chinese. An even-parity singlet witness at fixed coupling and a blockwise thermal-kernel comparison.
+- [Orientational compensation in a weakly elliptical four-electron trap](works/26-orientation-compensation/README.md) · v1, in Chinese. Hard-mode zero-point energies shift the orientational reversal from classical coexistence in a specified strong-coupling limit.
+- [What one eight-electron reading fixes about a twenty-electron first zero in a retarded bath](works/16-retarded-probe-ambiguity/README.md) · v1, in Chinese. Equal readings allow distinct first zeros, with a quantitative separation for at least one of two calibration protocols.
+- [Entanglement reentry of ordered spins in a screened six-electron harmonic wire](works/27-screened-wire-entanglement/README.md) · v1, in Chinese. At fixed narrow width and sufficiently long finite screening length, the second and fifth ordered spins are separable, entangled, and separable in three regimes of axial confinement.
 
 ### Surveys & Topical Reports
 
@@ -42,6 +45,7 @@ This collection covers Coulomb-interacting electrons in three-dimensional harmon
 - [Eight-point benchmark for axial flattening of a four-electron cluster](works/19-flattening-benchmark/README.md) · v1, in Chinese. Classical geometries for Coulomb and inverse-square repulsion.
 - [Parity-resolved six-electron energy intervals at three couplings](works/14-six-electron-spectrum/README.md) · v1, in Chinese. Enclosures of the two lowest levels in each parity sector at internal L = S = 0.
 - [Collapse of the short root in a rigid eight-electron preparation](works/20-rigid-first-zero/README.md) · v1, in Chinese. The first positive root switches branches at fixed antipodal-pair population.
+- [Canonical parity at three temperatures in a six-electron trap](works/15-canonical-thermal-parity/README.md) · v1, in Chinese. At fixed spin projection and coupling, samples equilibrated at inverse temperatures 1, 2, and 3 favor even, odd, and even parity, respectively.
 
 ### Citation and Licensing
 
@@ -79,6 +83,9 @@ Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 - [反平方屏蔽尾谐管的六电子远距自旋纠缠阈值](works/24-inverse-square-entanglement/README.md) · v1，充分稀释的有限谐管中，第 2、5 位自旋的纠缠阈值及两端概率证书。
 - [六电子低能窗计数与强耦合宇称能序](works/13-six-electron-parity-order/README.md) · v1，内部 $L=S=0$ 的累计秩，以及决定强耦合能序的交换作用界。
 - [八电子有限温偶态的屏蔽首根不连续](works/21-screened-thermal-first-zero/README.md) · v1，给出偶宇称总单态热核的固定耦合见证，附分块统计复算。
+- [弱椭圆阱中的四电子取向补偿位移](works/26-orientation-compensation/README.md) · v1，近补偿窗中，硬模零点能将四阶矩的换向推向较大轴向刚度。
+- [延迟浴中八电子单点读数对二十电子首根的约束](works/16-retarded-probe-ambiguity/README.md) · v1，固定与对齐两种协议各有等读数而首根不同的材料，定量根距下界由其中至少一种协议实现。
+- [屏蔽谐管中六个有序自旋的纠缠再入](works/27-screened-wire-entanglement/README.md) · v1，同一管宽和充分大的有限屏蔽长度下，第 2、5 位自旋仅在三个已判定区间的中段纠缠。
 
 ### 综述与专题报告
 
@@ -96,6 +103,7 @@ Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 - [四电子轴压平面化的经典几何八点基准](works/19-flattening-benchmark/README.md) · v1，裸库仑与反平方排斥的经典构型及复算脚本。
 - [六电子三个有限耦合点的奇偶能级区间](works/14-six-electron-spectrum/README.md) · v1，在内部 $L=S=0$ 扇区给出三个耦合点的两宇称能级包围。
 - [八电子刚性制备的短根退至原点](works/20-rigid-first-zero/README.md) · v1，固定对径配对布居，给出临界屏蔽区间与首根曲线。
+- [六电子目标阱在三个逆温点的正则宇称](works/15-canonical-thermal-parity/README.md) · v1，固定磁化和耦合，逐温平衡的宇称多数依次为偶、奇、偶，附四批分块数据。
 
 ### 引用与许可
 

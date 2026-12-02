@@ -1,0 +1,64 @@
+{
+  "beta": 2,
+  "slices": 48,
+  "coupling_squared": 40,
+  "shift": 49.22502082417745,
+  "shifted_absolute_numerator": true,
+  "formal_seed": 732881,
+  "pilot_seed": 732874,
+  "class_tests": 196,
+  "product_upper_alpha": 0.00025,
+  "q": 0.85,
+  "t": 1917.7750699918697,
+  "normalized_weight_roundoff": 1e-10,
+  "classes": {
+    "N111111": {
+      "coefficient": "1/36",
+      "endpoint": 1,
+      "pilot_center": 8.037702181711022e-16,
+      "trace_factor": 7.5748827107912575,
+      "paths": 229376,
+      "maximum_increment": 9.173296623582689e-07
+    },
+    "N21111": {
+      "coefficient": "-1/6",
+      "endpoint": 0,
+      "pilot_center": 6.424462055420718e-10,
+      "trace_factor": 1338.2939027532543,
+      "paths": 3932160,
+      "maximum_increment": 3.644230481143182e-14
+    },
+    "N2211": {
+      "coefficient": "1/4",
+      "endpoint": 1,
+      "pilot_center": 1.3932240100195403e-06,
+      "trace_factor": 55189.364548557016,
+      "paths": 31129600,
+      "maximum_increment": 0.00044322194677581166
+    },
+    "N3111": {
+      "coefficient": "1/9",
+      "endpoint": 1,
+      "pilot_center": 1.5456913970284698e-08,
+      "trace_factor": 409.3026270416607,
+      "paths": 1835008,
+      "maximum_increment": 2.47835807627787e-05
+    },
+    "N321": {
+      "coefficient": "-1/3",
+      "endpoint": 0,
+      "pilot_center": 4.6474052399808165e-06,
+      "trace_factor": 48436.58010986424,
+      "paths": 33554432,
+      "maximum_increment": 2.2362114609215027e-09
+    },
+    "N33": {
+      "coefficient": "1/9",
+      "endpoint": 1,
+      "pilot_center": 1.792093573457912e-05,
+      "trace_factor": 22116.29178500633,
+      "paths": 13434880,
+      "maximum_increment": 0.0001829061156925734
+    }
+  }
+}

@@ -1,0 +1,3 @@
+geometry,pair,covariance_over_h,variance_over_h,correlation,control_ratio_0.5,control_ratio_1,control_ratio_2
+tetrahedron,opposite edges,-0.023348111004,0.793148469924,-0.029437251523,0.021312803002,0.000000000000,0.012761448175
+octahedron,distinct diameters,-0.127119024853,0.831588318897,-0.152862927442,0.000000000000,0.000000000000,0.000000000000

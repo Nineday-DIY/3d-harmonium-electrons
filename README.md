@@ -6,11 +6,17 @@
 
 Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 
-This collection covers Coulomb-interacting electrons in three-dimensional harmonic traps (harmonium). It includes a preprint on first-zero shifts in closed shells, three reports in Chinese, and energy enclosures and reproduction code for classical stationary points of five- and six-electron systems.
+This collection covers Coulomb-interacting electrons in three-dimensional harmonic traps (harmonium). The works include analytic results and counterexamples, a closed-shell preprint, topical reports, and numerical benchmarks with reproduction code.
 
 ### Preprints & Papers
 
 - [First-zero shifts of a spin–charge correlation in weakly coupled closed shells](works/04-first-zero/README.md) · Author preprint v1, with a formal proof supplement, reproduction code, and numerical certificates.
+
+### Research Notes & Derivations
+
+- [An even soft coordinate in a four-electron quintet](works/09-even-soft-mode/README.md) · v1, in Chinese. An explicit antisymmetric state with axial angular momentum projection 2.
+- [Local breathing resonance of a four-electron tetrahedron](works/10-tetrahedral-resonance/README.md) · v1, in Chinese. The cubic matrix element within the lowest local resonance shell, with an exact Taylor check.
+- [A nonstationary configuration of a 22-particle Coulomb cluster](works/18-stationarity-counterexample/README.md) · v1, in Chinese. Witness coordinates reproduce published rounded descriptors while retaining a nonzero force.
 
 ### Surveys & Topical Reports
 
@@ -20,9 +26,12 @@ This collection covers Coulomb-interacting electrons in three-dimensional harmon
 | [Harmonically Confined Coulomb Electron Systems: A Literature Survey of Two-Dimensional Quantum Dots and Three-Dimensional Harmonium](works/02-literature-survey/README.md) (in Chinese) | Revised edition with additional checks of original sources, v1 | 2026-11-09 |
 | [Coulomb Electrons in a Three-Dimensional Harmonic Trap: The Four-Electron Internal Spectrum and Six-Electron Parity Channels](works/05-spectrum-parity/README.md) (in Chinese) | Topical literature report v1 | 2026-11-11 |
 
-### Benchmarks & Reproducible Code
+### Benchmarks, Data & Code
 
 - [Energy Enclosures for Classical Stationary Points in Five- and Six-Electron Systems](works/03-classical-catalogue/README.md) (in Chinese) · Benchmark data v1, with energy enclosures for 27 classes of stationary points, original input sources, and a reproduction script.
+
+- [Negative covariances of opposite tetrahedral edges and distinct octahedral diameters](works/17-edge-covariance/README.md) · v1, in Chinese. Harmonic-vacuum coefficients, Gaussian controls, and reproduction code.
+- [Eight-point benchmark for axial flattening of a four-electron cluster](works/19-flattening-benchmark/README.md) · v1, in Chinese. Classical geometries for Coulomb and inverse-square repulsion.
 
 ### Citation and Licensing
 
@@ -41,11 +50,17 @@ This release was prepared with assistance from OpenAI Codex (GPT).
 
 Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 
-本集收录三维谐振阱库仑电子（harmonium）的闭壳首零预印本、三篇中文报告，以及五、六电子经典驻点的能量区间与复现代码。
+本集收录三维谐振阱库仑电子（harmonium）的独立解析结果与反例、闭壳首零预印本、综述与专题报告，以及附复算代码的数值基准。
 
 ### 论文与预印本
 
 - [First-zero shifts of a spin–charge correlation in weakly coupled closed shells](works/04-first-zero/README.md) · 作者预印本 v1，附正式证明、复现代码与数值证书。
+
+### 研究笔记与解析结果
+
+- [四电子五重态的偶软模反例](works/09-even-soft-mode/README.md) · v1，用显式反对称态检验轴角动量与软模宇称。
+- [四电子正四面体的局部呼吸共振](works/10-tetrahedral-resonance/README.md) · v1，给出最低局部共振壳的三阶矩阵元及六条库仑边的独立复算。
+- [二十二体库仑簇的非驻点见证](works/18-stationarity-counterexample/README.md) · v1，所有粒子的力组成的向量范数非零，几何指标仍可重现已刊表的舍入值。
 
 ### 综述与专题报告
 
@@ -58,6 +73,9 @@ Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 ### 基准数据与复现代码
 
 - [五、六电子经典驻点的能量区间](works/03-classical-catalogue/README.md) · 基准数据 v1，含 27 类驻点的能量区间、原始输入来源与复算脚本。
+
+- [四面体对边与八面体直径的负协方差](works/17-edge-covariance/README.md) · v1，两种构型的领先系数、独立高斯对照与复算脚本。
+- [四电子轴压平面化的经典几何八点基准](works/19-flattening-benchmark/README.md) · v1，裸库仑与反平方排斥的经典构型及复算脚本。
 
 ### 引用与许可
 

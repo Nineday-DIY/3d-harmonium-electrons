@@ -1,0 +1,100 @@
+{
+  "python": "3.13.7",
+  "dependencies": "standard library only; fractions.Fraction exact arithmetic",
+  "units": "oscillator units hbar=m=omega_trap=1",
+  "input": {
+    "c": 1,
+    "lambda": "4 sqrt(2)",
+    "R": "sqrt(12)",
+    "A": "[[s+u+v,kxy,kxz],[kxy,s-u+v,kyz],[kxz,kyz,s-2v]]"
+  },
+  "normal_coordinates": {
+    "b": "sqrt(12)*s",
+    "e1": "sqrt(8)*u",
+    "e2": "sqrt(24)*v",
+    "t1,t2,t3": "sqrt(8)*(kxy,kxz,kyz)"
+  },
+  "total_potential_degree_0": {
+    "1": "18"
+  },
+  "total_potential_degree_1": {},
+  "total_potential_degree_2": {
+    "kyz^2": "6",
+    "kxz^2": "6",
+    "kxy^2": "6",
+    "v^2": "9",
+    "u^2": "3",
+    "s^2": "18"
+  },
+  "total_potential_degree_3": {
+    "kxy^1*kxz^1*kyz^1": "18",
+    "v^1*kyz^2": "15/2",
+    "v^1*kxz^2": "15/2",
+    "v^1*kxy^2": "-15",
+    "v^3": "-33/2",
+    "u^1*kyz^2": "15/2",
+    "u^1*kxz^2": "-15/2",
+    "u^2*v^1": "33/2",
+    "s^1*kyz^2": "-6",
+    "s^1*kxz^2": "-6",
+    "s^1*kxy^2": "-6",
+    "s^1*v^2": "9",
+    "s^1*u^2": "3",
+    "s^3": "-12"
+  },
+  "hessian_eigenvalues": [
+    3,
+    "3/4",
+    "3/4",
+    "3/2",
+    "3/2",
+    "3/2"
+  ],
+  "all_permutation_parities_checked": {
+    "1": 12,
+    "-1": 12
+  },
+  "resonant_vibrational_occupations_nb_ne": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "omega_b": 1.7320508075688772,
+  "omega_E": 0.8660254037844386,
+  "omega_T": 1.224744871391589,
+  "g_times_R": 0.23265121477552494,
+  "g_times_lambda_one_third": 0.11966662185171818,
+  "homogeneous_family_checks": [
+    {
+      "alpha": "1/2",
+      "coefficient_s_u_squared": "15/4",
+      "status": "equilibrium, full H2, bE^2 and b^3 assertions passed"
+    },
+    {
+      "alpha": "1",
+      "coefficient_s_u_squared": "3",
+      "status": "equilibrium, full H2, bE^2 and b^3 assertions passed"
+    },
+    {
+      "alpha": "2",
+      "coefficient_s_u_squared": "0",
+      "status": "equilibrium, full H2, bE^2 and b^3 assertions passed"
+    },
+    {
+      "alpha": "3",
+      "coefficient_s_u_squared": "-5",
+      "status": "equilibrium, full H2, bE^2 and b^3 assertions passed"
+    },
+    {
+      "alpha": "4",
+      "coefficient_s_u_squared": "-12",
+      "status": "equilibrium, full H2, bE^2 and b^3 assertions passed"
+    }
+  ],
+  "status": "All exact assertions passed. This is local Taylor/representation algebra, not a numerical spectrum or remainder proof."
+}

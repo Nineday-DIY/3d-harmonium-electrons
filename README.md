@@ -20,6 +20,11 @@ This collection covers Coulomb-interacting electrons in three-dimensional harmon
 - [Coalescence exponents in two three-electron spin sectors](works/11-three-electron-contact/README.md) · v1, in Chinese. A common strong-coupling exponent for the doublet contact and quartet pair-density coefficient.
 - [Two-sided normal incidence and a four-electron pair-spin threshold](works/12-pair-spin-threshold/README.md) · v1, in Chinese. Opposite incidence directions determine a triplet-majority radius on the limiting curve.
 - [Four-electron ground-state spin reentry at fixed physical screening length](works/22-screened-spin-reentry/README.md) · v1, in Chinese. Equilibrium spin along a trap-frequency scan, with spin-resolved energy bounds and variational data.
+- [Exchange splitting and coalescence contact in a two-electron harmonic wire](works/23-exchange-contact-ratio/README.md) · v1, in Chinese. The fixed-width dilute limit, with three reference widths and finite-density comparisons.
+- [A half-quantum spectral window for six-electron quintet D parity partners](works/25-quintet-d-window/README.md) · v1, in Chinese. Parity-resolved energy bounds and the coupling interval with a single final energy in the open half-quantum window.
+- [A distant-pair entanglement threshold in a six-electron wire with an inverse-square tail](works/24-inverse-square-entanglement/README.md) · v1, in Chinese. Certified endpoint probabilities for the second and fifth ordered spins in a sufficiently dilute finite trap.
+- [Low-energy counts and strong-coupling parity ordering for six electrons](works/13-six-electron-parity-order/README.md) · v1, in Chinese. Cumulative ranks at internal L = S = 0 and exchange-action bounds for the asymptotic ordering.
+- [A screening-induced discontinuity of the first positive zero in an eight-electron thermal state](works/21-screened-thermal-first-zero/README.md) · v1, in Chinese. An even-parity singlet witness at fixed coupling and a blockwise thermal-kernel comparison.
 
 ### Surveys & Topical Reports
 
@@ -69,6 +74,11 @@ Haoran Gu · [guhr2023@lzu.edu.cn](mailto:guhr2023@lzu.edu.cn)
 - [三电子两个指定自旋扇区的共同并合指数](works/11-three-electron-contact/README.md) · v1，取零对距后再取强耦合，两种自旋读数具有共同指数。
 - [四电子并合的双法向入射与配对自旋阈值](works/12-pair-spin-threshold/README.md) · v1，双侧法向入射给出强关联极限曲线上的配对三重态多数阈值。
 - [固定物理屏蔽长度的四电子基态自旋再入](works/22-screened-spin-reentry/README.md) · v1，固定材料参数改变阱频，比较平衡基态自旋并列出真谱界和变分读数。
+- [固定管宽双电子的交换能与并合接触之比](works/23-exchange-contact-ratio/README.md) · v1，固定管宽稀释极限，附三种管宽的阈值与有限密度对照。
+- [六电子五重 D 态宇称伙伴的半频谱窗](works/25-quintet-d-window/README.md) · v1，给出宇称伙伴的谱界，以及开半频窗只容许一个末态能量的耦合区间。
+- [反平方屏蔽尾谐管的六电子远距自旋纠缠阈值](works/24-inverse-square-entanglement/README.md) · v1，充分稀释的有限谐管中，第 2、5 位自旋的纠缠阈值及两端概率证书。
+- [六电子低能窗计数与强耦合宇称能序](works/13-six-electron-parity-order/README.md) · v1，内部 $L=S=0$ 的累计秩，以及决定强耦合能序的交换作用界。
+- [八电子有限温偶态的屏蔽首根不连续](works/21-screened-thermal-first-zero/README.md) · v1，给出偶宇称总单态热核的固定耦合见证，附分块统计复算。
 
 ### 综述与专题报告
 

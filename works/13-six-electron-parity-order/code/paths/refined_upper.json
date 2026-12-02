@@ -1,0 +1,17 @@
+{
+  "subdivisions_per_edge": 48,
+  "interval_decimal_precision": 38,
+  "source": "refined.npz",
+  "classes": {
+    "123546": {
+      "action_upper": 1.2304483669,
+      "pair_separation_lower": 1.2462777653,
+      "segments": 256
+    },
+    "132564": {
+      "action_upper": 0.6882707959,
+      "pair_separation_lower": 1.4634308743,
+      "segments": 256
+    }
+  }
+}

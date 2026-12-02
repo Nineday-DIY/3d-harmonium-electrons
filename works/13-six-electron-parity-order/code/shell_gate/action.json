@@ -1,0 +1,168 @@
+{
+  "interval_decimal_precision": 45,
+  "gates": [
+    {
+      "radius": "0.40",
+      "both_tails_lower": "0.088709836472",
+      "outside_speed_lower": "0.214476090756",
+      "short_action_lower": "0.425458369314",
+      "far_action_lower": "0.636015303203"
+    },
+    {
+      "radius": "0.44",
+      "both_tails_lower": "0.10647480331",
+      "outside_speed_lower": "0.23237898939",
+      "short_action_lower": "0.452742326656",
+      "far_action_lower": "0.680875016569"
+    },
+    {
+      "radius": "0.49",
+      "both_tails_lower": "0.130256214344",
+      "outside_speed_lower": "0.248997973517",
+      "short_action_lower": "0.476387859355",
+      "far_action_lower": "0.720835851967"
+    },
+    {
+      "radius": "0.55",
+      "both_tails_lower": "0.161804269222",
+      "outside_speed_lower": "0.278038744114",
+      "short_action_lower": "0.514940789064",
+      "far_action_lower": "0.787898885497"
+    },
+    {
+      "radius": "0.60",
+      "both_tails_lower": "0.190871956107",
+      "outside_speed_lower": "0.303314993579",
+      "short_action_lower": "0.545780296577",
+      "far_action_lower": "0.843552765412"
+    },
+    {
+      "radius": "0.68",
+      "both_tails_lower": "0.2406989609",
+      "outside_speed_lower": "0.328336239832",
+      "short_action_lower": "0.572350819226",
+      "far_action_lower": "0.894687316969"
+    },
+    {
+      "radius": "0.69",
+      "both_tails_lower": "0.247313970438",
+      "outside_speed_lower": "0.333164713947",
+      "short_action_lower": "0.577179767696",
+      "far_action_lower": "0.904256508052"
+    },
+    {
+      "radius": "0.75",
+      "both_tails_lower": "0.287851717386",
+      "outside_speed_lower": "0.349284863379",
+      "short_action_lower": "0.591763862636",
+      "far_action_lower": "0.895676007886"
+    },
+    {
+      "radius": "0.80",
+      "both_tails_lower": "0.323062027301",
+      "outside_speed_lower": "0.360555006544",
+      "short_action_lower": "0.60072480364",
+      "far_action_lower": "0.878387579979"
+    },
+    {
+      "radius": "0.85",
+      "both_tails_lower": "0.359364879369",
+      "outside_speed_lower": "0.370944689968",
+      "short_action_lower": "0.607934263642",
+      "far_action_lower": "0.856503647914"
+    },
+    {
+      "radius": "0.90",
+      "both_tails_lower": "0.396583023979",
+      "outside_speed_lower": "0.378153353567",
+      "short_action_lower": "0.612167585692",
+      "far_action_lower": "0.827752147406"
+    },
+    {
+      "radius": "0.95",
+      "both_tails_lower": "0.434466715255",
+      "outside_speed_lower": "0.383405726558",
+      "short_action_lower": "0.614705072916",
+      "far_action_lower": "0.794943430578"
+    }
+  ],
+  "best_short_action_lower": "0.614705072916",
+  "best_far_action_lower": "0.904256508052",
+  "third_well_excursion": [
+    {
+      "radius": "0.34",
+      "action_lower": "0.901819904458"
+    },
+    {
+      "radius": "0.345",
+      "action_lower": "0.889472269671"
+    },
+    {
+      "radius": "0.35",
+      "action_lower": "0.876784904176"
+    },
+    {
+      "radius": "0.355",
+      "action_lower": "0.863749747119"
+    },
+    {
+      "radius": "0.36",
+      "action_lower": "0.85035849583"
+    }
+  ],
+  "two_exterior_crossings": [
+    {
+      "radius": "0.40",
+      "action_lower": "0.762206902156"
+    },
+    {
+      "radius": "0.44",
+      "action_lower": "0.799009850002"
+    },
+    {
+      "radius": "0.49",
+      "action_lower": "0.822519504366"
+    },
+    {
+      "radius": "0.55",
+      "action_lower": "0.868077308906"
+    },
+    {
+      "radius": "0.60",
+      "action_lower": "0.900688637046"
+    },
+    {
+      "radius": "0.68",
+      "action_lower": "0.904002677552"
+    },
+    {
+      "radius": "0.69",
+      "action_lower": "0.907045564954"
+    },
+    {
+      "radius": "0.75",
+      "action_lower": "0.895676007886"
+    },
+    {
+      "radius": "0.80",
+      "action_lower": "0.878387579979"
+    },
+    {
+      "radius": "0.85",
+      "action_lower": "0.856503647914"
+    },
+    {
+      "radius": "0.90",
+      "action_lower": "0.827752147406"
+    },
+    {
+      "radius": "0.95",
+      "action_lower": "0.794943430578"
+    }
+  ],
+  "third_well_outer_visit": {
+    "base_radius": "0.95",
+    "third_radius": "1.088",
+    "action_lower": "0.689123450047"
+  }
+}

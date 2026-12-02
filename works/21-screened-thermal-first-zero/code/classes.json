@@ -1,0 +1,1870 @@
+{
+  "classes": {
+    "11111111": {
+      "size": 1,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sign": 1,
+      "chi": 14,
+      "signed_chi": 14,
+      "one_sided_edge_coefficient_sum": "0",
+      "groups": {
+        "between 1,1": {
+          "count": 28,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 4,
+          "signed_coefficient": "0"
+        }
+      }
+    },
+    "1111112": {
+      "size": 28,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        6
+      ],
+      "sign": -1,
+      "chi": 4,
+      "signed_chi": -4,
+      "one_sided_edge_coefficient_sum": "45/14",
+      "groups": {
+        "between 1,1": {
+          "count": 15,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-3/28"
+        },
+        "between 1,2": {
+          "count": 12,
+          "representative_edge": [
+            0,
+            6
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "15/56"
+        },
+        "in 2 at 1": {
+          "count": 1,
+          "representative_edge": [
+            6,
+            7
+          ],
+          "marked_chi": 14,
+          "signed_coefficient": "-45/28"
+        }
+      }
+    },
+    "111113": {
+      "size": 112,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        5
+      ],
+      "sign": 1,
+      "chi": -1,
+      "signed_chi": -1,
+      "one_sided_edge_coefficient_sum": "45/14",
+      "groups": {
+        "between 1,1": {
+          "count": 10,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "9/56"
+        },
+        "between 1,3": {
+          "count": 15,
+          "representative_edge": [
+            0,
+            5
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-3/14"
+        },
+        "in 3 at 1": {
+          "count": 3,
+          "representative_edge": [
+            5,
+            6
+          ],
+          "marked_chi": 4,
+          "signed_coefficient": "15/28"
+        }
+      }
+    },
+    "111122": {
+      "size": 210,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        7,
+        6
+      ],
+      "sign": 1,
+      "chi": 2,
+      "signed_chi": 2,
+      "one_sided_edge_coefficient_sum": "12/7",
+      "groups": {
+        "between 1,1": {
+          "count": 6,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/14"
+        },
+        "between 1,2": {
+          "count": 16,
+          "representative_edge": [
+            0,
+            4
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "3/56"
+        },
+        "in 2 at 1": {
+          "count": 2,
+          "representative_edge": [
+            4,
+            5
+          ],
+          "marked_chi": 4,
+          "signed_coefficient": "3/7"
+        },
+        "between 2,2": {
+          "count": 4,
+          "representative_edge": [
+            4,
+            6
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-9/28"
+        }
+      }
+    },
+    "11114": {
+      "size": 420,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        4
+      ],
+      "sign": -1,
+      "chi": -2,
+      "signed_chi": 2,
+      "one_sided_edge_coefficient_sum": "15/14",
+      "groups": {
+        "between 1,1": {
+          "count": 6,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/14"
+        },
+        "between 1,4": {
+          "count": 16,
+          "representative_edge": [
+            0,
+            4
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "3/56"
+        },
+        "in 4 at 1": {
+          "count": 4,
+          "representative_edge": [
+            4,
+            5
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "3/56"
+        },
+        "in 4 at 2": {
+          "count": 2,
+          "representative_edge": [
+            4,
+            6
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-9/28"
+        }
+      }
+    },
+    "11123": {
+      "size": 1120,
+      "representative": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        6,
+        7,
+        5
+      ],
+      "sign": -1,
+      "chi": 1,
+      "signed_chi": -1,
+      "one_sided_edge_coefficient_sum": "27/14",
+      "groups": {
+        "between 1,1": {
+          "count": 3,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "9/56"
+        },
+        "between 1,2": {
+          "count": 6,
+          "representative_edge": [
+            0,
+            3
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-3/14"
+        },
+        "between 1,3": {
+          "count": 9,
+          "representative_edge": [
+            0,
+            5
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/28"
+        },
+        "in 2 at 1": {
+          "count": 1,
+          "representative_edge": [
+            3,
+            4
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "9/56"
+        },
+        "between 2,3": {
+          "count": 6,
+          "representative_edge": [
+            3,
+            5
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "9/56"
+        },
+        "in 3 at 1": {
+          "count": 3,
+          "representative_edge": [
+            5,
+            6
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-3/14"
+        }
+      }
+    },
+    "1115": {
+      "size": 1344,
+      "representative": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        3
+      ],
+      "sign": 1,
+      "chi": -1,
+      "signed_chi": -1,
+      "one_sided_edge_coefficient_sum": "75/56",
+      "groups": {
+        "between 1,1": {
+          "count": 3,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "-5/56"
+        },
+        "between 1,5": {
+          "count": 15,
+          "representative_edge": [
+            0,
+            3
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/28"
+        },
+        "in 5 at 1": {
+          "count": 5,
+          "representative_edge": [
+            3,
+            4
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-3/14"
+        },
+        "in 5 at 2": {
+          "count": 5,
+          "representative_edge": [
+            3,
+            5
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "9/56"
+        }
+      }
+    },
+    "11222": {
+      "size": 420,
+      "representative": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ],
+      "sign": -1,
+      "chi": 0,
+      "signed_chi": 0,
+      "one_sided_edge_coefficient_sum": "3/2",
+      "groups": {
+        "between 1,1": {
+          "count": 1,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 6,
+          "signed_coefficient": "-3/4"
+        },
+        "between 1,2": {
+          "count": 12,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "1/8"
+        },
+        "in 2 at 1": {
+          "count": 3,
+          "representative_edge": [
+            2,
+            3
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-1/4"
+        },
+        "between 2,2": {
+          "count": 12,
+          "representative_edge": [
+            2,
+            4
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        }
+      }
+    },
+    "1124": {
+      "size": 2520,
+      "representative": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        6,
+        7,
+        4
+      ],
+      "sign": 1,
+      "chi": 0,
+      "signed_chi": 0,
+      "one_sided_edge_coefficient_sum": "5/4",
+      "groups": {
+        "between 1,1": {
+          "count": 1,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "1/4"
+        },
+        "between 1,2": {
+          "count": 4,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "1/8"
+        },
+        "between 1,4": {
+          "count": 8,
+          "representative_edge": [
+            0,
+            4
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "-1/8"
+        },
+        "in 2 at 1": {
+          "count": 1,
+          "representative_edge": [
+            2,
+            3
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-1/4"
+        },
+        "between 2,4": {
+          "count": 8,
+          "representative_edge": [
+            2,
+            4
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 4 at 1": {
+          "count": 4,
+          "representative_edge": [
+            4,
+            5
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "1/8"
+        },
+        "in 4 at 2": {
+          "count": 2,
+          "representative_edge": [
+            4,
+            6
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        }
+      }
+    },
+    "1133": {
+      "size": 1120,
+      "representative": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        6,
+        7,
+        5
+      ],
+      "sign": 1,
+      "chi": 2,
+      "signed_chi": 2,
+      "one_sided_edge_coefficient_sum": "27/28",
+      "groups": {
+        "between 1,1": {
+          "count": 1,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-9/28"
+        },
+        "between 1,3": {
+          "count": 12,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "3/56"
+        },
+        "in 3 at 1": {
+          "count": 6,
+          "representative_edge": [
+            2,
+            3
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "3/56"
+        },
+        "between 3,3": {
+          "count": 9,
+          "representative_edge": [
+            2,
+            5
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/14"
+        }
+      }
+    },
+    "116": {
+      "size": 3360,
+      "representative": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2
+      ],
+      "sign": -1,
+      "chi": 0,
+      "signed_chi": 0,
+      "one_sided_edge_coefficient_sum": "3/4",
+      "groups": {
+        "between 1,1": {
+          "count": 1,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "between 1,6": {
+          "count": 12,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 6 at 1": {
+          "count": 6,
+          "representative_edge": [
+            2,
+            3
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "1/8"
+        },
+        "in 6 at 2": {
+          "count": 6,
+          "representative_edge": [
+            2,
+            4
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 6 at 3": {
+          "count": 3,
+          "representative_edge": [
+            2,
+            5
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-1/4"
+        }
+      }
+    },
+    "1223": {
+      "size": 1680,
+      "representative": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        6,
+        7,
+        5
+      ],
+      "sign": 1,
+      "chi": -1,
+      "signed_chi": -1,
+      "one_sided_edge_coefficient_sum": "27/14",
+      "groups": {
+        "between 1,2": {
+          "count": 4,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-3/14"
+        },
+        "between 1,3": {
+          "count": 3,
+          "representative_edge": [
+            0,
+            5
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "2/7"
+        },
+        "in 2 at 1": {
+          "count": 2,
+          "representative_edge": [
+            1,
+            2
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "9/56"
+        },
+        "between 2,2": {
+          "count": 4,
+          "representative_edge": [
+            1,
+            3
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "9/56"
+        },
+        "between 2,3": {
+          "count": 12,
+          "representative_edge": [
+            1,
+            5
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "-5/56"
+        },
+        "in 3 at 1": {
+          "count": 3,
+          "representative_edge": [
+            5,
+            6
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/28"
+        }
+      }
+    },
+    "125": {
+      "size": 4032,
+      "representative": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        6,
+        7,
+        3
+      ],
+      "sign": -1,
+      "chi": -1,
+      "signed_chi": 1,
+      "one_sided_edge_coefficient_sum": "5/7",
+      "groups": {
+        "between 1,2": {
+          "count": 2,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "5/56"
+        },
+        "between 1,5": {
+          "count": 5,
+          "representative_edge": [
+            0,
+            3
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/28"
+        },
+        "in 2 at 1": {
+          "count": 1,
+          "representative_edge": [
+            1,
+            2
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "5/56"
+        },
+        "between 2,5": {
+          "count": 10,
+          "representative_edge": [
+            1,
+            3
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/28"
+        },
+        "in 5 at 1": {
+          "count": 5,
+          "representative_edge": [
+            3,
+            4
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/28"
+        },
+        "in 5 at 2": {
+          "count": 5,
+          "representative_edge": [
+            3,
+            5
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "5/56"
+        }
+      }
+    },
+    "134": {
+      "size": 3360,
+      "representative": [
+        0,
+        2,
+        3,
+        1,
+        5,
+        6,
+        7,
+        4
+      ],
+      "sign": -1,
+      "chi": 1,
+      "signed_chi": -1,
+      "one_sided_edge_coefficient_sum": "3/2",
+      "groups": {
+        "between 1,3": {
+          "count": 3,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-3/14"
+        },
+        "between 1,4": {
+          "count": 4,
+          "representative_edge": [
+            0,
+            4
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "9/56"
+        },
+        "in 3 at 1": {
+          "count": 3,
+          "representative_edge": [
+            1,
+            2
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/28"
+        },
+        "between 3,4": {
+          "count": 12,
+          "representative_edge": [
+            1,
+            4
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/28"
+        },
+        "in 4 at 1": {
+          "count": 4,
+          "representative_edge": [
+            4,
+            5
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-3/14"
+        },
+        "in 4 at 2": {
+          "count": 2,
+          "representative_edge": [
+            4,
+            6
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "9/56"
+        }
+      }
+    },
+    "17": {
+      "size": 5760,
+      "representative": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        1
+      ],
+      "sign": 1,
+      "chi": 0,
+      "signed_chi": 0,
+      "one_sided_edge_coefficient_sum": "7/8",
+      "groups": {
+        "between 1,7": {
+          "count": 7,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 7 at 1": {
+          "count": 7,
+          "representative_edge": [
+            1,
+            2
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 7 at 2": {
+          "count": 7,
+          "representative_edge": [
+            1,
+            3
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "-1/8"
+        },
+        "in 7 at 3": {
+          "count": 7,
+          "representative_edge": [
+            1,
+            4
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "1/8"
+        }
+      }
+    },
+    "2222": {
+      "size": 105,
+      "representative": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ],
+      "sign": 1,
+      "chi": 6,
+      "signed_chi": 6,
+      "one_sided_edge_coefficient_sum": "6/7",
+      "groups": {
+        "in 2 at 1": {
+          "count": 4,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-3/14"
+        },
+        "between 2,2": {
+          "count": 24,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "1/28"
+        }
+      }
+    },
+    "224": {
+      "size": 1260,
+      "representative": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        6,
+        7,
+        4
+      ],
+      "sign": -1,
+      "chi": 2,
+      "signed_chi": -2,
+      "one_sided_edge_coefficient_sum": "29/14",
+      "groups": {
+        "in 2 at 1": {
+          "count": 2,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/14"
+        },
+        "between 2,2": {
+          "count": 4,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-5/28"
+        },
+        "between 2,4": {
+          "count": 16,
+          "representative_edge": [
+            0,
+            4
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/14"
+        },
+        "in 4 at 1": {
+          "count": 4,
+          "representative_edge": [
+            4,
+            5
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "11/56"
+        },
+        "in 4 at 2": {
+          "count": 2,
+          "representative_edge": [
+            4,
+            6
+          ],
+          "marked_chi": 6,
+          "signed_coefficient": "-19/28"
+        }
+      }
+    },
+    "233": {
+      "size": 1120,
+      "representative": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        6,
+        7,
+        5
+      ],
+      "sign": -1,
+      "chi": -2,
+      "signed_chi": 2,
+      "one_sided_edge_coefficient_sum": "27/28",
+      "groups": {
+        "in 2 at 1": {
+          "count": 1,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-9/28"
+        },
+        "between 2,3": {
+          "count": 12,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "3/56"
+        },
+        "in 3 at 1": {
+          "count": 6,
+          "representative_edge": [
+            2,
+            3
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "3/56"
+        },
+        "between 3,3": {
+          "count": 9,
+          "representative_edge": [
+            2,
+            5
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/14"
+        }
+      }
+    },
+    "26": {
+      "size": 3360,
+      "representative": [
+        1,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2
+      ],
+      "sign": 1,
+      "chi": 0,
+      "signed_chi": 0,
+      "one_sided_edge_coefficient_sum": "3/2",
+      "groups": {
+        "in 2 at 1": {
+          "count": 1,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "between 2,6": {
+          "count": 12,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 6 at 1": {
+          "count": 6,
+          "representative_edge": [
+            2,
+            3
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "-1/8"
+        },
+        "in 6 at 2": {
+          "count": 6,
+          "representative_edge": [
+            2,
+            4
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "1/4"
+        },
+        "in 6 at 3": {
+          "count": 3,
+          "representative_edge": [
+            2,
+            5
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-1/4"
+        }
+      }
+    },
+    "35": {
+      "size": 2688,
+      "representative": [
+        1,
+        2,
+        0,
+        4,
+        5,
+        6,
+        7,
+        3
+      ],
+      "sign": 1,
+      "chi": -1,
+      "signed_chi": -1,
+      "one_sided_edge_coefficient_sum": "75/56",
+      "groups": {
+        "in 3 at 1": {
+          "count": 3,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "-5/56"
+        },
+        "between 3,5": {
+          "count": 15,
+          "representative_edge": [
+            0,
+            3
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "1/28"
+        },
+        "in 5 at 1": {
+          "count": 5,
+          "representative_edge": [
+            3,
+            4
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "9/56"
+        },
+        "in 5 at 2": {
+          "count": 5,
+          "representative_edge": [
+            3,
+            5
+          ],
+          "marked_chi": -2,
+          "signed_coefficient": "-3/14"
+        }
+      }
+    },
+    "44": {
+      "size": 1260,
+      "representative": [
+        1,
+        2,
+        3,
+        0,
+        5,
+        6,
+        7,
+        4
+      ],
+      "sign": 1,
+      "chi": 2,
+      "signed_chi": 2,
+      "one_sided_edge_coefficient_sum": "8/7",
+      "groups": {
+        "in 4 at 1": {
+          "count": 8,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 1,
+          "signed_coefficient": "3/56"
+        },
+        "in 4 at 2": {
+          "count": 4,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "5/28"
+        },
+        "between 4,4": {
+          "count": 16,
+          "representative_edge": [
+            0,
+            4
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "-1/14"
+        }
+      }
+    },
+    "8": {
+      "size": 5040,
+      "representative": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ],
+      "sign": -1,
+      "chi": 0,
+      "signed_chi": 0,
+      "one_sided_edge_coefficient_sum": "1",
+      "groups": {
+        "in 8 at 1": {
+          "count": 8,
+          "representative_edge": [
+            0,
+            1
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 8 at 2": {
+          "count": 8,
+          "representative_edge": [
+            0,
+            2
+          ],
+          "marked_chi": 0,
+          "signed_coefficient": "0"
+        },
+        "in 8 at 3": {
+          "count": 8,
+          "representative_edge": [
+            0,
+            3
+          ],
+          "marked_chi": -1,
+          "signed_coefficient": "1/8"
+        },
+        "in 8 at 4": {
+          "count": 4,
+          "representative_edge": [
+            0,
+            4
+          ],
+          "marked_chi": 2,
+          "signed_coefficient": "-1/4"
+        }
+      }
+    }
+  },
+  "oscillator": [
+    {
+      "u": "0.7",
+      "scaled_q": "0.0",
+      "Z": "0.29279477596580839812",
+      "benchmark": "0.29279477596580839812",
+      "trace_relative_error": "1.74588e-251",
+      "D": "0.0",
+      "closed_shell_D": "0.0",
+      "closed_shell_absolute_difference": "0.0",
+      "class_trace_and_conditional_numerator": {
+        "11111111": [
+          "1168.1318694902864",
+          "0.0"
+        ],
+        "1111112": [
+          "44.459555195864312",
+          "0.0"
+        ],
+        "111113": [
+          "3.5893748293291563",
+          "0.0"
+        ],
+        "111122": [
+          "1.6921480355438091",
+          "0.0"
+        ],
+        "11114": [
+          "0.37354442363089929",
+          "0.0"
+        ],
+        "11123": [
+          "0.13661300792421593",
+          "0.0"
+        ],
+        "1115": [
+          "0.043284276710710334",
+          "0.0"
+        ],
+        "11222": [
+          "0.06440381514345709",
+          "0.0"
+        ],
+        "1124": [
+          "0.014217246660492203",
+          "0.0"
+        ],
+        "1133": [
+          "0.011029244216274542",
+          "0.0"
+        ],
+        "116": [
+          "0.0052703971974852659",
+          "0.0"
+        ],
+        "1223": [
+          "0.0051995444392164435",
+          "0.0"
+        ],
+        "125": [
+          "0.0016474164773644955",
+          "0.0"
+        ],
+        "134": [
+          "0.001147807868988345",
+          "0.0"
+        ],
+        "17": [
+          "0.00065716419255156021",
+          "0.0"
+        ],
+        "2222": [
+          "0.0024512343588778207",
+          "0.0"
+        ],
+        "224": [
+          "0.00054111396079894971",
+          "0.0"
+        ],
+        "233": [
+          "0.00041977734261808254",
+          "0.0"
+        ],
+        "26": [
+          "0.00020059337582149003",
+          "0.0"
+        ],
+        "35": [
+          "0.00013300167334612199",
+          "0.0"
+        ],
+        "44": [
+          "0.0001194517845717427",
+          "0.0"
+        ],
+        "8": [
+          "8.2897234547505394e-5",
+          "0.0"
+        ]
+      }
+    },
+    {
+      "u": "0.7",
+      "scaled_q": "1.3",
+      "Z": "0.29279477596580839812",
+      "benchmark": "0.29279477596580839812",
+      "trace_relative_error": "1.74588e-251",
+      "D": "-0.061299066191898915889",
+      "closed_shell_D": "-0.20485456176395709129",
+      "closed_shell_absolute_difference": "0.143555",
+      "class_trace_and_conditional_numerator": {
+        "11111111": [
+          "1168.1318694902864",
+          "0.0"
+        ],
+        "1111112": [
+          "44.459555195864312",
+          "-0.88487892006411544"
+        ],
+        "111113": [
+          "3.5893748293291563",
+          "0.71257294399664483"
+        ],
+        "111122": [
+          "1.6921480355438091",
+          "0.41400678831767522"
+        ],
+        "11114": [
+          "0.37354442363089929",
+          "-0.12505339209511481"
+        ],
+        "11123": [
+          "0.13661300792421593",
+          "-0.13560208589857265"
+        ],
+        "1115": [
+          "0.043284276710710334",
+          "-0.18229996572165219"
+        ],
+        "11222": [
+          "0.06440381514345709",
+          "-0.41294349602992054"
+        ],
+        "1124": [
+          "0.014217246660492203",
+          "0.062203678948816696"
+        ],
+        "1133": [
+          "0.011029244216274542",
+          "0.085531279159465668"
+        ],
+        "116": [
+          "0.0052703971974852659",
+          "0.10597100368648744"
+        ],
+        "1223": [
+          "0.0051995444392164435",
+          "0.18573474292233287"
+        ],
+        "125": [
+          "0.0016474164773644955",
+          "0.079347650543561802"
+        ],
+        "134": [
+          "0.001147807868988345",
+          "-0.14690753113948044"
+        ],
+        "17": [
+          "0.00065716419255156021",
+          "-0.035952647795104377"
+        ],
+        "2222": [
+          "0.0024512343588778207",
+          "-0.43331633355651512"
+        ],
+        "224": [
+          "0.00054111396079894971",
+          "-0.0028502309822855174"
+        ],
+        "233": [
+          "0.00041977734261808254",
+          "-0.050818371724241593"
+        ],
+        "26": [
+          "0.00020059337582149003",
+          "-0.063299641742186189"
+        ],
+        "35": [
+          "0.00013300167334612199",
+          "-0.056704361581713431"
+        ],
+        "44": [
+          "0.0001194517845717427",
+          "0.27659957176068102"
+        ],
+        "8": [
+          "8.2897234547505394e-5",
+          "0.012621812404162694"
+        ]
+      }
+    },
+    {
+      "u": "10.0",
+      "scaled_q": "1.3",
+      "Z": "2.1963739238538556504e-72",
+      "benchmark": "2.1963739238538556504e-72",
+      "trace_relative_error": "9.80192e-227",
+      "D": "-0.2048529854111909337",
+      "closed_shell_D": "-0.20485456176395709129",
+      "closed_shell_absolute_difference": "1.57635e-6",
+      "class_trace_and_conditional_numerator": {
+        "11111111": [
+          "2.5089584274929962e-46",
+          "0.0"
+        ],
+        "1111112": [
+          "2.5082750813500418e-46",
+          "-5.2971530458709583e-5"
+        ],
+        "111113": [
+          "2.5079334548150686e-46",
+          "2.6486967749112283e-5"
+        ],
+        "111122": [
+          "2.5075919213249385e-46",
+          "2.825067013179249e-5"
+        ],
+        "11114": [
+          "2.5075918903137456e-46",
+          "3.5300670505016142e-6"
+        ],
+        "11123": [
+          "2.5072503878362161e-46",
+          "-5.2970244414601148e-6"
+        ],
+        "1115": [
+          "2.5072503723320276e-46",
+          "-1.7656067628232489e-5"
+        ],
+        "11222": [
+          "2.5069089473669948e-46",
+          "-2.4720047547397805e-5"
+        ],
+        "1124": [
+          "2.5069089163642482e-46",
+          "4.5276801636681286e-14"
+        ],
+        "1133": [
+          "2.5069089008642826e-46",
+          "5.2969871231628094e-6"
+        ],
+        "116": [
+          "2.506908900862875e-46",
+          "1.2359549600751593e-5"
+        ],
+        "1223": [
+          "2.5065675068991809e-46",
+          "1.2359832984427001e-5"
+        ],
+        "125": [
+          "2.5065674913992151e-46",
+          "3.904586490265394e-10"
+        ],
+        "134": [
+          "2.5065674759006569e-46",
+          "-1.2358988565817103e-5"
+        ],
+        "17": [
+          "2.5065674758999532e-46",
+          "-6.5460085586474944e-10"
+        ],
+        "2222": [
+          "2.506226159425533e-46",
+          "-2.8250941058298919e-5"
+        ],
+        "224": [
+          "2.5062261284312304e-46",
+          "1.7654559147413261e-5"
+        ],
+        "233": [
+          "2.5062261129354864e-46",
+          "-5.2969125603698803e-6"
+        ],
+        "26": [
+          "2.5062261129340792e-46",
+          "-1.2358427478800082e-5"
+        ],
+        "35": [
+          "2.5062260974376317e-46",
+          "8.8272477215584729e-6"
+        ],
+        "44": [
+          "2.5062260974369282e-46",
+          "7.0636686001461709e-6"
+        ],
+        "8": [
+          "2.5062260974369282e-46",
+          "3.3962838492765692e-14"
+        ]
+      }
+    },
+    {
+      "u": "40.0",
+      "scaled_q": "1.3",
+      "Z": "2.3208225941796007679e-287",
+      "benchmark": "2.3208225941796007679e-287",
+      "trace_relative_error": "1.53759e-148",
+      "D": "-0.20485456176395709114",
+      "closed_shell_D": "-0.20485456176395709129",
+      "closed_shell_absolute_difference": "1.47035e-19",
+      "class_trace_and_conditional_numerator": {
+        "11111111": [
+          "3.9474587518512651e-183",
+          "0.0"
+        ],
+        "1111112": [
+          "3.947458751851265e-183",
+          "-4.9565908828806877e-18"
+        ],
+        "111113": [
+          "3.947458751851265e-183",
+          "2.4782954414403439e-18"
+        ],
+        "111122": [
+          "3.9474587518512649e-183",
+          "2.6435151375363668e-18"
+        ],
+        "11114": [
+          "3.9474587518512649e-183",
+          "3.3043939219204584e-19"
+        ],
+        "11123": [
+          "3.9474587518512649e-183",
+          "-4.9565908828806877e-19"
+        ],
+        "1115": [
+          "3.9474587518512649e-183",
+          "-1.6521969609602292e-18"
+        ],
+        "11222": [
+          "3.9474587518512648e-183",
+          "-2.3130757453443209e-18"
+        ],
+        "1124": [
+          "3.9474587518512648e-183",
+          "3.7099334589582317e-53"
+        ],
+        "1133": [
+          "3.9474587518512648e-183",
+          "4.9565908828806877e-19"
+        ],
+        "116": [
+          "3.9474587518512648e-183",
+          "1.1565378726721605e-18"
+        ],
+        "1223": [
+          "3.9474587518512648e-183",
+          "1.1565378726721605e-18"
+        ],
+        "125": [
+          "3.9474587518512648e-183",
+          "3.4188953874709723e-36"
+        ],
+        "134": [
+          "3.9474587518512648e-183",
+          "-1.1565378726721605e-18"
+        ],
+        "17": [
+          "3.9474587518512648e-183",
+          "-5.7322796915680973e-36"
+        ],
+        "2222": [
+          "3.9474587518512647e-183",
+          "-2.6435151375363668e-18"
+        ],
+        "224": [
+          "3.9474587518512647e-183",
+          "1.6521969609602292e-18"
+        ],
+        "233": [
+          "3.9474587518512647e-183",
+          "-4.9565908828806877e-19"
+        ],
+        "26": [
+          "3.9474587518512647e-183",
+          "-1.1565378726721605e-18"
+        ],
+        "35": [
+          "3.9474587518512647e-183",
+          "8.2609848048011461e-19"
+        ],
+        "44": [
+          "3.9474587518512647e-183",
+          "6.6087878438409171e-19"
+        ],
+        "8": [
+          "3.9474587518512647e-183",
+          "2.7831719794508438e-53"
+        ]
+      }
+    },
+    {
+      "u": "40.0",
+      "scaled_q": "0.034625",
+      "Z": "2.3208225941796007679e-287",
+      "benchmark": "2.3208225941796007679e-287",
+      "trace_relative_error": "1.53759e-148",
+      "D": "-0.00025680889510765754067",
+      "closed_shell_D": "-0.00025680889510765753795",
+      "closed_shell_absolute_difference": "2.72447e-21",
+      "class_trace_and_conditional_numerator": {
+        "11111111": [
+          "3.9474587518512651e-183",
+          "0.0"
+        ],
+        "1111112": [
+          "3.947458751851265e-183",
+          "-8.1807747448025904e-21"
+        ],
+        "111113": [
+          "3.947458751851265e-183",
+          "4.0903873724012952e-21"
+        ],
+        "111122": [
+          "3.9474587518512649e-183",
+          "4.3630798638947149e-21"
+        ],
+        "11114": [
+          "3.9474587518512649e-183",
+          "5.4538498298683934e-22"
+        ],
+        "11123": [
+          "3.9474587518512649e-183",
+          "-8.1807747448025904e-22"
+        ],
+        "1115": [
+          "3.9474587518512649e-183",
+          "-2.7269249149341968e-21"
+        ],
+        "11222": [
+          "3.9474587518512648e-183",
+          "-3.8176948809078755e-21"
+        ],
+        "1124": [
+          "3.9474587518512648e-183",
+          "5.5063762025868279e-59"
+        ],
+        "1133": [
+          "3.9474587518512648e-183",
+          "8.1807747448025904e-22"
+        ],
+        "116": [
+          "3.9474587518512648e-183",
+          "1.9088474404539378e-21"
+        ],
+        "1223": [
+          "3.9474587518512648e-183",
+          "1.9088474404539378e-21"
+        ],
+        "125": [
+          "3.9474587518512648e-183",
+          "4.8276383225769477e-39"
+        ],
+        "134": [
+          "3.9474587518512648e-183",
+          "-1.9088474404539377e-21"
+        ],
+        "17": [
+          "3.9474587518512648e-183",
+          "-9.4610368374141019e-39"
+        ],
+        "2222": [
+          "3.9474587518512647e-183",
+          "-4.3630798638947149e-21"
+        ],
+        "224": [
+          "3.9474587518512647e-183",
+          "2.7269249149341968e-21"
+        ],
+        "233": [
+          "3.9474587518512647e-183",
+          "-8.1807747448025903e-22"
+        ],
+        "26": [
+          "3.9474587518512647e-183",
+          "-1.9088474404539377e-21"
+        ],
+        "35": [
+          "3.9474587518512647e-183",
+          "1.3634624574670984e-21"
+        ],
+        "44": [
+          "3.9474587518512647e-183",
+          "1.0907699659736787e-21"
+        ],
+        "8": [
+          "3.9474587518512647e-183",
+          "4.5935812694512774e-56"
+        ]
+      }
+    }
+  ],
+  "zero_temperature_fixed_X_check": {
+    "u": "40.0",
+    "scaled_q": "0.506623",
+    "Z": "2.3208225941796007679e-287",
+    "benchmark": "2.3208225941796007679e-287",
+    "trace_relative_error": "1.53759e-148",
+    "D": "-0.050703893650799296561",
+    "closed_shell_D": "-0.050703893650799296144",
+    "closed_shell_absolute_difference": "4.17004e-19",
+    "class_trace_and_conditional_numerator": {
+      "11111111": [
+        "3.9474587518512651e-183",
+        "0.0"
+      ],
+      "1111112": [
+        "3.947458751851265e-183",
+        "-1.541381769955101e-18"
+      ],
+      "111113": [
+        "3.947458751851265e-183",
+        "7.7069088497755053e-19"
+      ],
+      "111122": [
+        "3.9474587518512649e-183",
+        "8.2207027730938723e-19"
+      ],
+      "11114": [
+        "3.9474587518512649e-183",
+        "1.027587846636734e-19"
+      ],
+      "11123": [
+        "3.9474587518512649e-183",
+        "-1.5413817699551011e-19"
+      ],
+      "1115": [
+        "3.9474587518512649e-183",
+        "-5.1379392331836701e-19"
+      ],
+      "11222": [
+        "3.9474587518512648e-183",
+        "-7.1931149264571382e-19"
+      ],
+      "1124": [
+        "3.9474587518512648e-183",
+        "2.1501790518764535e-54"
+      ],
+      "1133": [
+        "3.9474587518512648e-183",
+        "1.5413817699551011e-19"
+      ],
+      "116": [
+        "3.9474587518512648e-183",
+        "3.5965574632285691e-19"
+      ],
+      "1223": [
+        "3.9474587518512648e-183",
+        "3.5965574632285691e-19"
+      ],
+      "125": [
+        "3.9474587518512648e-183",
+        "9.3283468800750287e-37"
+      ],
+      "134": [
+        "3.9474587518512648e-183",
+        "-3.5965574632285691e-19"
+      ],
+      "17": [
+        "3.9474587518512648e-183",
+        "-1.782602523719245e-36"
+      ],
+      "2222": [
+        "3.9474587518512647e-183",
+        "-8.2207027730938723e-19"
+      ],
+      "224": [
+        "3.9474587518512647e-183",
+        "5.1379392331836701e-19"
+      ],
+      "233": [
+        "3.9474587518512647e-183",
+        "-1.541381769955101e-19"
+      ],
+      "26": [
+        "3.9474587518512647e-183",
+        "-3.5965574632285691e-19"
+      ],
+      "35": [
+        "3.9474587518512647e-183",
+        "2.5689696165918351e-19"
+      ],
+      "44": [
+        "3.9474587518512647e-183",
+        "2.0551756932734681e-19"
+      ],
+      "8": [
+        "3.9474587518512647e-183",
+        "8.6550023052984915e-54"
+      ]
+    }
+  }
+}
